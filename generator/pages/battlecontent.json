@@ -25,5 +25,8 @@
     "ultimates"
   ],
   "body": "pages/battlecontent.body.html",
-  "og_image": "media/battlecontent/hero.webp"
+  "og_image": "media/battlecontent/hero.webp",
+  "styles": [
+    "css/pages/battlecontent.css"
+  ]
 }
