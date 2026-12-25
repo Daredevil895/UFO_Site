@@ -8,7 +8,6 @@
   "title": "UFO Database — партия UFO из Final Fantasy XIV",
   "description": "Сайт фри компании «UFO»: лучшая свалка нормальной и паранормальной инфы по Final Fantasy XIV.",
   "theme_color": "#090C14",
-  "eyebrow": "Партия UFO",
   "heading": "Лучшая свалка нормальной и паранормальной инфы по FFXIV",
   "lead": "Неофициальный русскоязычный справочник по Final Fantasy XIV от сообщества UFO.",
   "hero": {
@@ -31,12 +30,8 @@
     {
       "label": "Вступить к нам",
       "href": "https://discord.gg/eqnAdc523p",
-      "kind": "primary"
-    },
-    {
-      "label": "Смотреть разделы",
-      "href": "#explore",
-      "kind": "ghost"
+      "kind": "primary",
+      "icon": "discord"
     }
   ],
   "og_image": "media/home/hero.webp",
