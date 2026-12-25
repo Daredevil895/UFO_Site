@@ -1,0 +1,33 @@
+{
+  "layout": "guide",
+  "slug": "battlecontent/sphenes-burden",
+  "canonical": "/battlecontent/sphenes-burden",
+  "output": "site-next/battlecontent/sphenes-burden/index.html",
+  "asset_base": "/assets/",
+  "favicon": "icons/favicon.ico",
+  "title": "The Minstrel's Ballad: Sphene's Burden — Queen Eternal — UFO Database",
+  "description": "Механики и рейд-план: The Minstrel's Ballad: Sphene's Burden — Queen Eternal в Final Fantasy XIV (патч 7.1). Разбор боя, советы по прохождению и скриншоты.",
+  "theme_color": "#090C14",
+  "eyebrow": "",
+  "heading": "The Minstrel's Ballad: Sphene's Burden",
+  "lead": "Queen Eternal · патч 7.1 · экстрим-триал. Механики, рейд-план и скриншоты.",
+  "hero_actions": [],
+  "hero": {
+    "image": "media/battlecontent/sphenes-burden-shot1.webp",
+    "alt": "Queen Eternal — бой в The Minstrel's Ballad: Sphene's Burden, Final Fantasy XIV",
+    "width": 1200,
+    "height": 675,
+    "aspect": "1200 / 675",
+    "caption": "Final Fantasy XIV · The Minstrel's Ballad: Sphene's Burden"
+  },
+  "footer_links": [
+    "mechanics",
+    "strategy",
+    "screenshots"
+  ],
+  "body": "pages/battlecontent-sphenes-burden.body.html",
+  "og_image": "media/battlecontent/sphenes-burden-shot1.webp",
+  "styles": [
+    "css/pages/battlecontent.css"
+  ]
+}

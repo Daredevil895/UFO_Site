@@ -1,0 +1,33 @@
+{
+  "layout": "guide",
+  "slug": "battlecontent/m1s",
+  "canonical": "/battlecontent/m1s",
+  "output": "site-next/battlecontent/m1s/index.html",
+  "asset_base": "/assets/",
+  "favicon": "icons/favicon.ico",
+  "title": "AAC Light-heavyweight M1 (Savage) — Black Cat — UFO Database",
+  "description": "Механики и рейд-план: AAC Light-heavyweight M1 (Savage) — Black Cat в Final Fantasy XIV (патч 7.05). Разбор боя, советы по прохождению и скриншоты.",
+  "theme_color": "#090C14",
+  "eyebrow": "",
+  "heading": "AAC Light-heavyweight M1 (Savage)",
+  "lead": "Black Cat · патч 7.05 · саваж-рейд. Механики, рейд-план и скриншоты.",
+  "hero_actions": [],
+  "hero": {
+    "image": "media/battlecontent/m1s-shot1.webp",
+    "alt": "Black Cat — бой в AAC Light-heavyweight M1 (Savage), Final Fantasy XIV",
+    "width": 1200,
+    "height": 675,
+    "aspect": "1200 / 675",
+    "caption": "Final Fantasy XIV · AAC Light-heavyweight M1 (Savage)"
+  },
+  "footer_links": [
+    "mechanics",
+    "strategy",
+    "screenshots"
+  ],
+  "body": "pages/battlecontent-m1s.body.html",
+  "og_image": "media/battlecontent/m1s-shot1.webp",
+  "styles": [
+    "css/pages/battlecontent.css"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "layout": "guide",
+  "slug": "battlecontent/necrons-embrace",
+  "canonical": "/battlecontent/necrons-embrace",
+  "output": "site-next/battlecontent/necrons-embrace/index.html",
+  "asset_base": "/assets/",
+  "favicon": "icons/favicon.ico",
+  "title": "The Minstrel's Ballad: Necron's Embrace — Necron — UFO Database",
+  "description": "Механики и рейд-план: The Minstrel's Ballad: Necron's Embrace — Necron в Final Fantasy XIV (патч 7.3). Разбор боя, советы по прохождению и скриншоты.",
+  "theme_color": "#090C14",
+  "eyebrow": "",
+  "heading": "The Minstrel's Ballad: Necron's Embrace",
+  "lead": "Necron · патч 7.3 · экстрим-триал. Механики, рейд-план и скриншоты.",
+  "hero_actions": [],
+  "hero": {
+    "image": "media/battlecontent/necrons-embrace-shot1.webp",
+    "alt": "Necron — бой в The Minstrel's Ballad: Necron's Embrace, Final Fantasy XIV",
+    "width": 1200,
+    "height": 675,
+    "aspect": "1200 / 675",
+    "caption": "Final Fantasy XIV · The Minstrel's Ballad: Necron's Embrace"
+  },
+  "footer_links": [
+    "mechanics",
+    "strategy",
+    "screenshots"
+  ],
+  "body": "pages/battlecontent-necrons-embrace.body.html",
+  "og_image": "media/battlecontent/necrons-embrace-shot1.webp",
+  "styles": [
+    "css/pages/battlecontent.css"
+  ]
+}

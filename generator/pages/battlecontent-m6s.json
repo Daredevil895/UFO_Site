@@ -1,0 +1,33 @@
+{
+  "layout": "guide",
+  "slug": "battlecontent/m6s",
+  "canonical": "/battlecontent/m6s",
+  "output": "site-next/battlecontent/m6s/index.html",
+  "asset_base": "/assets/",
+  "favicon": "icons/favicon.ico",
+  "title": "AAC Cruiserweight M2 (Savage) — Sugar Riot — UFO Database",
+  "description": "Механики и рейд-план: AAC Cruiserweight M2 (Savage) — Sugar Riot в Final Fantasy XIV (патч 7.2). Разбор боя, советы по прохождению и скриншоты.",
+  "theme_color": "#090C14",
+  "eyebrow": "",
+  "heading": "AAC Cruiserweight M2 (Savage)",
+  "lead": "Sugar Riot · патч 7.2 · саваж-рейд. Механики, рейд-план и скриншоты.",
+  "hero_actions": [],
+  "hero": {
+    "image": "media/battlecontent/m6s-shot1.webp",
+    "alt": "Sugar Riot — бой в AAC Cruiserweight M2 (Savage), Final Fantasy XIV",
+    "width": 1200,
+    "height": 675,
+    "aspect": "1200 / 675",
+    "caption": "Final Fantasy XIV · AAC Cruiserweight M2 (Savage)"
+  },
+  "footer_links": [
+    "mechanics",
+    "strategy",
+    "screenshots"
+  ],
+  "body": "pages/battlecontent-m6s.body.html",
+  "og_image": "media/battlecontent/m6s-shot1.webp",
+  "styles": [
+    "css/pages/battlecontent.css"
+  ]
+}

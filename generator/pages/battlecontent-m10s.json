@@ -1,0 +1,33 @@
+{
+  "layout": "guide",
+  "slug": "battlecontent/m10s",
+  "canonical": "/battlecontent/m10s",
+  "output": "site-next/battlecontent/m10s/index.html",
+  "asset_base": "/assets/",
+  "favicon": "icons/favicon.ico",
+  "title": "AAC Heavyweight M2 (Savage) — Daring Devils: The Xtremes — UFO Database",
+  "description": "Механики и рейд-план: AAC Heavyweight M2 (Savage) — Daring Devils: The Xtremes в Final Fantasy XIV (патч 7.4). Разбор боя, советы по прохождению и скриншоты.",
+  "theme_color": "#090C14",
+  "eyebrow": "",
+  "heading": "AAC Heavyweight M2 (Savage)",
+  "lead": "Daring Devils: The Xtremes · патч 7.4 · саваж-рейд. Механики, рейд-план и скриншоты.",
+  "hero_actions": [],
+  "hero": {
+    "image": "media/battlecontent/m10s-shot1.webp",
+    "alt": "Daring Devils: The Xtremes — бой в AAC Heavyweight M2 (Savage), Final Fantasy XIV",
+    "width": 1200,
+    "height": 675,
+    "aspect": "1200 / 675",
+    "caption": "Final Fantasy XIV · AAC Heavyweight M2 (Savage)"
+  },
+  "footer_links": [
+    "mechanics",
+    "strategy",
+    "screenshots"
+  ],
+  "body": "pages/battlecontent-m10s.body.html",
+  "og_image": "media/battlecontent/m10s-shot1.webp",
+  "styles": [
+    "css/pages/battlecontent.css"
+  ]
+}

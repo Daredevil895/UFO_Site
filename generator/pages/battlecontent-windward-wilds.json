@@ -1,0 +1,32 @@
+{
+  "layout": "guide",
+  "slug": "battlecontent/windward-wilds",
+  "canonical": "/battlecontent/windward-wilds",
+  "output": "site-next/battlecontent/windward-wilds/index.html",
+  "asset_base": "/assets/",
+  "favicon": "icons/favicon.ico",
+  "title": "The Windward Wilds (Extreme) — Guardian Arkveld — UFO Database",
+  "description": "Механики и рейд-план: The Windward Wilds (Extreme) — Guardian Arkveld в Final Fantasy XIV (патч 7.35). Разбор боя, советы по прохождению и скриншоты.",
+  "theme_color": "#090C14",
+  "eyebrow": "",
+  "heading": "The Windward Wilds (Extreme)",
+  "lead": "Guardian Arkveld · патч 7.35 · экстрим-триал. Механики, рейд-план и скриншоты.",
+  "hero_actions": [],
+  "hero": {
+    "image": "media/battlecontent/windward-wilds-shot1.webp",
+    "alt": "Guardian Arkveld — бой в The Windward Wilds (Extreme), Final Fantasy XIV",
+    "width": 1200,
+    "height": 675,
+    "aspect": "1200 / 675",
+    "caption": "Final Fantasy XIV · The Windward Wilds (Extreme)"
+  },
+  "footer_links": [
+    "mechanics",
+    "strategy"
+  ],
+  "body": "pages/battlecontent-windward-wilds.body.html",
+  "og_image": "media/battlecontent/windward-wilds-shot1.webp",
+  "styles": [
+    "css/pages/battlecontent.css"
+  ]
+}

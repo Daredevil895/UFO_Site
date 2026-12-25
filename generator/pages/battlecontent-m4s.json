@@ -1,0 +1,33 @@
+{
+  "layout": "guide",
+  "slug": "battlecontent/m4s",
+  "canonical": "/battlecontent/m4s",
+  "output": "site-next/battlecontent/m4s/index.html",
+  "asset_base": "/assets/",
+  "favicon": "icons/favicon.ico",
+  "title": "AAC Light-heavyweight M4 (Savage) — Wicked Thunder — UFO Database",
+  "description": "Механики и рейд-план: AAC Light-heavyweight M4 (Savage) — Wicked Thunder в Final Fantasy XIV (патч 7.05). Разбор боя, советы по прохождению и скриншоты.",
+  "theme_color": "#090C14",
+  "eyebrow": "",
+  "heading": "AAC Light-heavyweight M4 (Savage)",
+  "lead": "Wicked Thunder · патч 7.05 · саваж-рейд. Механики, рейд-план и скриншоты.",
+  "hero_actions": [],
+  "hero": {
+    "image": "media/battlecontent/m4s-shot1.webp",
+    "alt": "Wicked Thunder — бой в AAC Light-heavyweight M4 (Savage), Final Fantasy XIV",
+    "width": 1200,
+    "height": 675,
+    "aspect": "1200 / 675",
+    "caption": "Final Fantasy XIV · AAC Light-heavyweight M4 (Savage)"
+  },
+  "footer_links": [
+    "mechanics",
+    "strategy",
+    "screenshots"
+  ],
+  "body": "pages/battlecontent-m4s.body.html",
+  "og_image": "media/battlecontent/m4s-shot1.webp",
+  "styles": [
+    "css/pages/battlecontent.css"
+  ]
+}

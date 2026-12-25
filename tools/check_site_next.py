@@ -15,10 +15,16 @@ DOMAIN = json.loads((ROOT / "generator" / "site.json").read_text(encoding="utf-8
 BASE_URL = f"https://{DOMAIN}"
 
 PAGES = [
-    "", "about", "battlecontent", "bozja", "casino", "collectables", "craftgathering",
-    "eureka", "extremes", "extremes2", "fashion", "fates", "grandcompany", "guidespve",
-    "housing", "hudguides", "hunt", "macro", "minions", "newbie", "occult", "pro-relics",
-    "relics", "sidequests", "sightseeing", "stats", "story", "submarines", "treasurehunt",
+    "", "about", "battlecontent", "bozja", "casino",
+    "collectables", "craftgathering", "eureka", "extremes", "extremes2",
+    "fashion", "fates", "grandcompany", "guidespve", "housing",
+    "hudguides", "hunt", "macro", "minions", "newbie",
+    "occult", "pro-relics", "relics", "sidequests", "sightseeing",
+    "stats", "story", "submarines", "treasurehunt", "battlecontent/worqor-lar-dor",
+    "battlecontent/everkeep", "battlecontent/sphenes-burden", "battlecontent/recollection", "battlecontent/necrons-embrace", "battlecontent/windward-wilds",
+    "battlecontent/hell-on-rails", "battlecontent/the-unmaking", "battlecontent/m1s", "battlecontent/m2s", "battlecontent/m3s",
+    "battlecontent/m4s", "battlecontent/m5s", "battlecontent/m6s", "battlecontent/m7s", "battlecontent/m8s",
+    "battlecontent/m9s", "battlecontent/m10s", "battlecontent/m11s", "battlecontent/m12s",
 ]
 
 FORBIDDEN = [

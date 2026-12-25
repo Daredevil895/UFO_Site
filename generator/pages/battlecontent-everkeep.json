@@ -1,0 +1,33 @@
+{
+  "layout": "guide",
+  "slug": "battlecontent/everkeep",
+  "canonical": "/battlecontent/everkeep",
+  "output": "site-next/battlecontent/everkeep/index.html",
+  "asset_base": "/assets/",
+  "favicon": "icons/favicon.ico",
+  "title": "Everkeep (Extreme) — Zoraal Ja — UFO Database",
+  "description": "Механики и рейд-план: Everkeep (Extreme) — Zoraal Ja в Final Fantasy XIV (патч 7.0). Разбор боя, советы по прохождению и скриншоты.",
+  "theme_color": "#090C14",
+  "eyebrow": "",
+  "heading": "Everkeep (Extreme)",
+  "lead": "Zoraal Ja · патч 7.0 · экстрим-триал. Механики, рейд-план и скриншоты.",
+  "hero_actions": [],
+  "hero": {
+    "image": "media/battlecontent/everkeep-shot1.webp",
+    "alt": "Zoraal Ja — бой в Everkeep (Extreme), Final Fantasy XIV",
+    "width": 1200,
+    "height": 675,
+    "aspect": "1200 / 675",
+    "caption": "Final Fantasy XIV · Everkeep (Extreme)"
+  },
+  "footer_links": [
+    "mechanics",
+    "strategy",
+    "screenshots"
+  ],
+  "body": "pages/battlecontent-everkeep.body.html",
+  "og_image": "media/battlecontent/everkeep-shot1.webp",
+  "styles": [
+    "css/pages/battlecontent.css"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "layout": "guide",
+  "slug": "battlecontent/the-unmaking",
+  "canonical": "/battlecontent/the-unmaking",
+  "output": "site-next/battlecontent/the-unmaking/index.html",
+  "asset_base": "/assets/",
+  "favicon": "icons/favicon.ico",
+  "title": "The Unmaking (Extreme) — Enuo — UFO Database",
+  "description": "Механики и рейд-план: The Unmaking (Extreme) — Enuo в Final Fantasy XIV (патч 7.5). Разбор боя, советы по прохождению и скриншоты.",
+  "theme_color": "#090C14",
+  "eyebrow": "",
+  "heading": "The Unmaking (Extreme)",
+  "lead": "Enuo · патч 7.5 · экстрим-триал. Механики, рейд-план и скриншоты.",
+  "hero_actions": [],
+  "hero": {
+    "image": "media/battlecontent/the-unmaking-shot1.webp",
+    "alt": "Enuo — бой в The Unmaking (Extreme), Final Fantasy XIV",
+    "width": 1200,
+    "height": 675,
+    "aspect": "1200 / 675",
+    "caption": "Final Fantasy XIV · The Unmaking (Extreme)"
+  },
+  "footer_links": [
+    "mechanics",
+    "strategy",
+    "screenshots"
+  ],
+  "body": "pages/battlecontent-the-unmaking.body.html",
+  "og_image": "media/battlecontent/the-unmaking-shot1.webp",
+  "styles": [
+    "css/pages/battlecontent.css"
+  ]
+}

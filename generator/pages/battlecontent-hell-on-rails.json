@@ -1,0 +1,33 @@
+{
+  "layout": "guide",
+  "slug": "battlecontent/hell-on-rails",
+  "canonical": "/battlecontent/hell-on-rails",
+  "output": "site-next/battlecontent/hell-on-rails/index.html",
+  "asset_base": "/assets/",
+  "favicon": "icons/favicon.ico",
+  "title": "Hell on Rails (Extreme) — Doomtrain — UFO Database",
+  "description": "Механики и рейд-план: Hell on Rails (Extreme) — Doomtrain в Final Fantasy XIV (патч 7.4). Разбор боя, советы по прохождению и скриншоты.",
+  "theme_color": "#090C14",
+  "eyebrow": "",
+  "heading": "Hell on Rails (Extreme)",
+  "lead": "Doomtrain · патч 7.4 · экстрим-триал. Механики, рейд-план и скриншоты.",
+  "hero_actions": [],
+  "hero": {
+    "image": "media/battlecontent/hell-on-rails-shot1.webp",
+    "alt": "Doomtrain — бой в Hell on Rails (Extreme), Final Fantasy XIV",
+    "width": 1200,
+    "height": 675,
+    "aspect": "1200 / 675",
+    "caption": "Final Fantasy XIV · Hell on Rails (Extreme)"
+  },
+  "footer_links": [
+    "mechanics",
+    "strategy",
+    "screenshots"
+  ],
+  "body": "pages/battlecontent-hell-on-rails.body.html",
+  "og_image": "media/battlecontent/hell-on-rails-shot1.webp",
+  "styles": [
+    "css/pages/battlecontent.css"
+  ]
+}
