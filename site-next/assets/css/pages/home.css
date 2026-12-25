@@ -270,7 +270,7 @@
 .home-community-copy {
   margin: 0;
   color: var(--text);
-  font-size: 1.4rem;
+  font-size: 29px;
   line-height: 1.6;
 }
 
@@ -287,7 +287,7 @@
 
 .home-community-media {
   max-width: 840px;
-  margin: 22px auto 0;
+  margin: 30px auto 0;
 }
 
 .home-community-media img {
@@ -296,6 +296,25 @@
   border: 1px solid var(--line);
   border-radius: var(--img-radius, 14px);
   background: #0C121C;
+}
+
+#explore .link-card-head {
+  flex-wrap: wrap;
+  row-gap: 2px;
+}
+
+#explore .link-card-head h3 {
+  flex: 1 1 100%;
+  font-size: 25px;
+}
+
+#explore .hub-link {
+  font-size: 19px;
+}
+
+#explore .link-card-count {
+  margin-left: auto;
+  font-size: 14px;
 }
 
 @media (max-width: 460px) {
