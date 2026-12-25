@@ -257,6 +257,10 @@
 
 /* ---------- Page blocks below the hero ---------- */
 
+.hub-main .hub-section-head h2 {
+  font-size: clamp(2.1rem, 3.2vw, 2.6rem);
+}
+
 .home-credits {
   margin-top: 0;
 }
@@ -270,7 +274,7 @@
 .home-community-copy {
   margin: 0;
   color: var(--text);
-  font-size: 29px;
+  font-size: 22px;
   line-height: 1.6;
 }
 
@@ -286,7 +290,7 @@
 }
 
 .home-community-media {
-  max-width: 840px;
+  max-width: 1040px;
   margin: 30px auto 0;
 }
 
