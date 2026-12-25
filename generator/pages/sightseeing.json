@@ -6,7 +6,7 @@
   "favicon": "icons/favicon.ico",
   "title": "Sightseeing Log — UFO Database",
   "description": "Висты и ссылки на гайды: где найти места из Sightseeing Log в Final Fantasy XIV по всем дополнениям.",
-  "eyebrow": "Исследователи UFO",
+  "eyebrow": "",
   "heading": "Sightseeing Log",
   "lead": "Где? Ищем места из сайтсинг-лога.",
   "hero": {
@@ -18,32 +18,6 @@
     "caption": "Sightseeing Log · Final Fantasy XIV"
   },
   "hero_actions": [],
-  "quick": {
-    "title": "Начать с главного",
-    "note": "Висты по дополнениям",
-    "items": [
-      {
-        "href": "#basics",
-        "title": "С чего начать",
-        "desc": "База знаний и трекер погоды"
-      },
-      {
-        "href": "#arr",
-        "title": "A Realm Reborn",
-        "desc": "Таблица, видео и прогноз погоды"
-      },
-      {
-        "href": "#endwalker",
-        "title": "Endwalker",
-        "desc": "Координаты, гайды и Radz-at-Han"
-      },
-      {
-        "href": "#dawntrail",
-        "title": "Dawntrail",
-        "desc": "Все координаты и Hunu'iliy Tower"
-      }
-    ]
-  },
   "footer_links": [
     "basics",
     "arr",

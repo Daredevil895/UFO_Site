@@ -7,7 +7,7 @@
   "title": "Оккульт Кресент — UFO Database",
   "description": "Гайд по Occult Crescent в Final Fantasy XIV: фантомные джобы, Knowledge и Phantom Level, дроп и валюты, советы, сюжетные квесты, голд фарм, релик, броня, билды и Форкед Тавер.",
   "theme_color": "#090C14",
-  "eyebrow": "Фармилы UFO",
+  "eyebrow": "",
   "heading": "Оккульт Кресент",
   "lead": "БУ! Испугался? Это я, гринд...",
   "hero": {
@@ -20,19 +20,7 @@
   },
   "og_image": "media/occult/hero.webp",
   "hero_actions": [],
-  "quick": {
-    "title": "Начать с главного",
-    "note": "6 ключевых разделов гайда",
-    "items": [
-      {"href": "#basics", "title": "Что такое Оккульт Кресент", "desc": "Инстанс, вход, реликтовая экипировка и базовые знания"},
-      {"href": "#phantom-jobs", "title": "Фантомные джобы", "desc": "13 джоб, скиллы, пассивки и инфографики"},
-      {"href": "#tips", "title": "Советы новичкам", "desc": "Что сделать в первую очередь на острове"},
-      {"href": "#gold-farm", "title": "Голд фарм", "desc": "Пачки, тактики и видео гайды"},
-      {"href": "#relic", "title": "Релик и броня", "desc": "Квесты, демиатмы, улучшения до +2"},
-      {"href": "#forked-tower", "title": "Форкед Тавер", "desc": "Рейд на 24–48 человек: вход, джобы, награды"}
-    ]
-  },
   "footer_section_title": "Гайд",
-  "footer_links": ["basics", "phantom-jobs", "gold-farm", "forked-tower"],
+  "footer_links": ["basics", "phantom-jobs", "gold-farm", "forked-tower", "authors"],
   "body": "pages/occult.body.html"
 }

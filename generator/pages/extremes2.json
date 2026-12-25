@@ -7,31 +7,10 @@
   "title": "Экстримы 5.0-6.0 — UFO Database",
   "description": "Гайды по экстремальным триалам Shadowbringers, Endwalker и Dawntrail: тексты и видео разборы.",
   "theme_color": "#090C14",
-  "eyebrow": "Рейдеры UFO · Extreme Trials",
+  "eyebrow": "",
   "heading": "Экстримы 5.0-6.0",
   "lead": "Список гайдов для последних дополнений Final Fantasy XIV.",
   "hero_actions": [],
-  "quick": {
-    "title": "Эпохи",
-    "note": "Гайды по триалам последних дополнений",
-    "items": [
-      {
-        "href": "#shadowbringers",
-        "title": "Shadowbringers",
-        "desc": "8 экстримов 5.0"
-      },
-      {
-        "href": "#endwalker",
-        "title": "Endwalker",
-        "desc": "7 экстримов 6.0"
-      },
-      {
-        "href": "#dawntrail",
-        "title": "Dawntrail",
-        "desc": "4 экстрима 7.0"
-      }
-    ]
-  },
   "footer_links": [
     "shadowbringers",
     "endwalker",

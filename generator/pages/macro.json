@@ -5,61 +5,16 @@
   "asset_base": "/assets/",
   "title": "Макросы — UFO Database",
   "description": "Макросы для Final Fantasy XIV: танкам, хилам, ПВП, крафт и сбор, HUD, мелочёвка и справочник по командам.",
-  "eyebrow": "Взлом пентагона вместе с UFO",
+  "eyebrow": "",
   "heading": "Макросы",
   "lead": "Don't use the Force, Luke, try macro!",
   "hero_actions": [],
-  "quick": {
-    "title": "Навигация",
-    "note": "Выберите группу макросов",
-    "items": [
-      {
-        "href": "#tanks",
-        "title": "Танкам",
-        "desc": "Ширк, щит на второго танка и неуязвимость вара"
-      },
-      {
-        "href": "#healers",
-        "title": "Хилам",
-        "desc": "Воскрешение со свифткастом, купол и атака по таргету таргета"
-      },
-      {
-        "href": "#pvp",
-        "title": "ПВП",
-        "desc": "Наведение мышки, фокус, метки и кавер паладина"
-      },
-      {
-        "href": "#crafting",
-        "title": "Крафт и сбор",
-        "desc": "Крафт ниже 80 уровня, макросы 90 уровня и ленивая рыбалка"
-      },
-      {
-        "href": "#hud",
-        "title": "HUD",
-        "desc": "Сортировка инвентаря и управление хотбарами"
-      },
-      {
-        "href": "#misc",
-        "title": "Мелочёвка",
-        "desc": "Фокус, спринт, смена классов, эмоции и другое"
-      },
-      {
-        "href": "#reference",
-        "title": "Справочник",
-        "desc": "Команды, цели, ограничения и ответы на вопросы"
-      },
-      {
-        "href": "#everyone",
-        "title": "Всем остальным",
-        "desc": "Наведение мышки, телепорты и напоминалки"
-      }
-    ]
-  },
   "footer_links": [
     "tanks",
     "pvp",
     "hotbar-panels",
-    "reference"
+    "reference",
+    "authors"
   ],
   "styles": [
     "css/pages/macro.css"

@@ -7,36 +7,10 @@
   "title": "Экстримы 2.0-4.0 — UFO Database",
   "description": "Гайды по экстремальным триалам A Realm Reborn, Heavensward и Stormblood: тексты, схемы и видео.",
   "theme_color": "#090C14",
-  "eyebrow": "Рейдеры UFO · Extreme Trials",
+  "eyebrow": "",
   "heading": "Экстримы 2.0-4.0",
   "lead": "Список гайдов для первых трёх дополнений Final Fantasy XIV.",
   "hero_actions": [],
-  "quick": {
-    "title": "Эпохи",
-    "note": "Гайды по триалам первых дополнений",
-    "items": [
-      {
-        "href": "#a-realm-reborn",
-        "title": "A Realm Reborn",
-        "desc": "8 экстримов 2.0"
-      },
-      {
-        "href": "#heavensward",
-        "title": "Heavensward",
-        "desc": "7 экстримов 3.0"
-      },
-      {
-        "href": "#stormblood",
-        "title": "Stormblood",
-        "desc": "8 экстримов 4.0"
-      },
-      {
-        "href": "#picture-guides",
-        "title": "Картинные гайды",
-        "desc": "Схемы и памятки"
-      }
-    ]
-  },
   "footer_links": [
     "a-realm-reborn",
     "heavensward",

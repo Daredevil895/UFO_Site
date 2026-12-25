@@ -6,7 +6,7 @@
   "favicon": "icons/favicon.ico",
   "title": "Дом моды — UFO Database",
   "description": "Помощь в создании гламуров: каталоги экипировки, журналы образов, моды и гайды по системе гламура в Final Fantasy XIV.",
-  "eyebrow": "Гламуры",
+  "eyebrow": "",
   "heading": "Дом моды",
   "lead": "Помощь в создании гламуров: каталоги, журналы и гайды для модных образов.",
   "hero": {
@@ -18,27 +18,6 @@
     "caption": "Дом моды · Final Fantasy XIV"
   },
   "hero_actions": [],
-  "quick": {
-    "title": "Начать с главного",
-    "note": "Куда смотреть за образами",
-    "items": [
-      {
-        "href": "#catalogs",
-        "title": "Каталоги и примерка",
-        "desc": "Базы гламуров, каталоги и 3D-предпросмотр"
-      },
-      {
-        "href": "#mods",
-        "title": "Моды и идеи",
-        "desc": "Моды, журналы и коллекции образов"
-      },
-      {
-        "href": "#guides",
-        "title": "На подиум, девочки!",
-        "desc": "Гайды по системе гламура и Fashion Report"
-      }
-    ]
-  },
   "footer_links": [
     "catalogs",
     "mods",

@@ -5,7 +5,7 @@
   "asset_base": "/assets/",
   "title": "Эврика! — UFO Database",
   "description": "Полный гайд по Эврике в Final Fantasy XIV: Anemos, Pagos, Pyros и Hydatos, Elemental Level, Magia Board, реликвии, светящаяся броня, логограммы, советы и ответы на вопросы.",
-  "eyebrow": "Фармилы UFO",
+  "eyebrow": "",
   "heading": "Эврика!",
   "lead": "Хотите почувствовать дух ММО старой школы с бесконечным гриндом? Желаете получить ништяки, о существовании которых большинство даже не догадывается? Мечтаете о светящейся броне? Тогда этот гайд для вас!",
   "meta": [
@@ -21,47 +21,12 @@
     "aspect": "1600 / 709",
     "caption": "Anemos · Pagos · Pyros · Hydatos"
   },
-  "quick": {
-    "title": "Начать с главного",
-    "note": "Шесть коротких переходов по гайду",
-    "items": [
-      {
-        "href": "#what",
-        "title": "Что такое Эврика?",
-        "desc": "Четыре инстанса и точка входа"
-      },
-      {
-        "href": "#basics",
-        "title": "Базовые знания",
-        "desc": "Правила группы, уровни и фейты"
-      },
-      {
-        "href": "#anemos",
-        "title": "Anemos",
-        "desc": "Первая зона, релик и маунт"
-      },
-      {
-        "href": "#pyros",
-        "title": "Pyros",
-        "desc": "Логос-экшены, рефлект и билды"
-      },
-      {
-        "href": "#hydatos",
-        "title": "Hydatos",
-        "desc": "Светящаяся броня и Арсенал"
-      },
-      {
-        "href": "#faq",
-        "title": "Вопросы и ответы",
-        "desc": "Кулдауны, погода и награды"
-      }
-    ]
-  },
   "footer_links": [
     "what",
     "basics",
     "anemos",
-    "faq"
+    "faq",
+    "authors"
   ],
   "styles": [
     "css/pages/eureka.css"

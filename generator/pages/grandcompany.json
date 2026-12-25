@@ -5,7 +5,7 @@
   "asset_base": "/assets/",
   "title": "Гранд Компани — UFO Database",
   "description": "Про Grand Company и сквадроны: как вступить, качать ранг, фармить компани силы и собирать боевой отряд.",
-  "eyebrow": "Основы · Grand Company",
+  "eyebrow": "",
   "heading": "Гранд Компани",
   "lead": "Товарищ майор, каким глазом я моргнул? Великие компании: зачем нужны ГК и как качать ранг.",
   "hero": {
@@ -17,37 +17,12 @@
     "caption": "Великие компании · Final Fantasy XIV"
   },
   "hero_actions": [],
-  "quick": {
-    "title": "Начать с главного",
-    "note": "Быстрые ссылки",
-    "items": [
-      {
-        "href": "#join",
-        "title": "Вступление",
-        "desc": "Как выбрать компанию"
-      },
-      {
-        "href": "#why",
-        "title": "Зачем нужна ГК",
-        "desc": "Сайдконтент и магазин"
-      },
-      {
-        "href": "#promotion",
-        "title": "Повышение ранга",
-        "desc": "Как получить звание"
-      },
-      {
-        "href": "#squadrons",
-        "title": "Сквадроны",
-        "desc": "Качалка и миссии"
-      }
-    ]
-  },
   "footer_links": [
     "join",
     "why",
     "company-seals",
-    "squadrons"
+    "squadrons",
+    "authors"
   ],
   "body": "pages/grandcompany.body.html",
   "og_image": "media/grandcompany/hero.webp"

@@ -5,7 +5,7 @@
   "asset_base": "/assets/",
   "title": "Бозжа — UFO Database",
   "description": "Большой гайд по Bozjan Field Operation в Final Fantasy XIV: Южный Фронт, Каструм Литоре, Делюбрум Регина, Заднор, лост экшены, реликвии и фарм.",
-  "eyebrow": "Фармилы UFO · Bozja",
+  "eyebrow": "",
   "heading": "Бозжа",
   "lead": "Джонни, я не чувствую ног! — Так у тебя их нет! Гайд по Bozjan Field Operation: Южный Фронт, Делюбрум Регина, Заднор и реликвии Сопротивления.",
   "hero": {
@@ -16,47 +16,12 @@
     "aspect": "1600 / 900",
     "caption": "Vengeful Eikon: The Queen · Final Fantasy XIV"
   },
-  "quick": {
-    "title": "Начать с главного",
-    "note": "Ключевые разделы большого гайда по Бозже",
-    "items": [
-      {
-        "href": "#basics",
-        "title": "Что такое Бозжа",
-        "desc": "Инстансы, скирмиши, критикалы и базовые правила"
-      },
-      {
-        "href": "#progression",
-        "title": "Ранги и лост экшены",
-        "desc": "Mettle, награды за ранги и работа с холстером"
-      },
-      {
-        "href": "#southern-front",
-        "title": "Южный Фронт",
-        "desc": "Карты зон, Каструм Литоре, дуэли и фарм"
-      },
-      {
-        "href": "#delubrum",
-        "title": "Делюбрум Регина",
-        "desc": "ДРН, ДРС и награды"
-      },
-      {
-        "href": "#zadnor",
-        "title": "Заднор и Далриада",
-        "desc": "Вторая зона, релик и финальный рейд"
-      },
-      {
-        "href": "#tips",
-        "title": "Советы",
-        "desc": "Что делать, чтобы не страдать"
-      }
-    ]
-  },
   "footer_links": [
     "basics",
     "southern-front",
     "delubrum",
-    "zadnor"
+    "zadnor",
+    "authors"
   ],
   "body": "pages/bozja.body.html",
   "og_image": "media/bozja/hero.webp"

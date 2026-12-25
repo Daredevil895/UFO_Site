@@ -239,47 +239,12 @@
 
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow">Ультимативный гайд · Player Stats</p>
           <h1><span class="h1-fit">Показатели игрока</span></h1>
           <p class="hero-lead">Гоша, за что ультимативный гайд по статам? Нихрена не понятно, но очень интересно.</p>
         </div>
       </div>
     </section>
 
-    <section class="quick-links" id="quick" aria-labelledby="quick-title">
-      <div class="wrap">
-        <div class="quick-head">
-          <p class="section-kicker" id="quick-title">Начать с главного</p>
-          <p class="quick-note">Основные показатели атаки</p>
-        </div>
-        <div class="quick-grid">
-          <a class="quick-card" href="#determination">
-            <span class="quick-num">01</span>
-            <strong>Determination</strong>
-            <span class="quick-desc">Решимость</span>
-            <span class="quick-arrow" aria-hidden="true">→</span>
-          </a>
-          <a class="quick-card" href="#critical-hit">
-            <span class="quick-num">02</span>
-            <strong>Critical Hit</strong>
-            <span class="quick-desc">Шанс и сила крита</span>
-            <span class="quick-arrow" aria-hidden="true">→</span>
-          </a>
-          <a class="quick-card" href="#direct-hit">
-            <span class="quick-num">03</span>
-            <strong>Direct Hit</strong>
-            <span class="quick-desc">Фиксированные +25%</span>
-            <span class="quick-arrow" aria-hidden="true">→</span>
-          </a>
-          <a class="quick-card" href="#speed">
-            <span class="quick-num">04</span>
-            <strong>Speed</strong>
-            <span class="quick-desc">Скорость атаки</span>
-            <span class="quick-arrow" aria-hidden="true">→</span>
-          </a>
-        </div>
-      </div>
-    </section>
 
 
     <div class="wrap article-layout">
@@ -293,7 +258,7 @@
           <li><a href="#critical-direct-hit">Critical Direct Hit</a></li>
           <li><a href="#tenacity">Tenacity (танковский атрибут)</a></li>
           <li><a href="#speed">Скорость атаки</a></li>
-          <li><a href="#authors">Автор и редактор</a></li>
+          <li><a href="#authors">Авторы</a></li>
         </ol>
       </aside>
 
@@ -308,12 +273,11 @@
             <li><a href="#critical-direct-hit">Critical Direct Hit</a></li>
             <li><a href="#tenacity">Tenacity (танковский атрибут)</a></li>
             <li><a href="#speed">Скорость атаки</a></li>
-            <li><a href="#authors">Автор и редактор</a></li>
+            <li><a href="#authors">Авторы</a></li>
           </ol>
         </details>
 
 <section class="section reveal" id="intro">
-  <p class="section-label">00 / Введение</p>
   <h2>Показатели атаки</h2>
   <p>Ультимативный гайд по статам Final Fantasy XIV: как работают брейкпоинты и что даёт каждый показатель. Ниже — формулы и числа для 100 уровня.</p>
   <figure class="article-figure">
@@ -323,7 +287,6 @@
 </section>
 
 <section class="section reveal" id="determination">
-  <p class="section-label">01 / Determination</p>
   <h2>Determination (решимость)</h2>
   <p><strong>Determination</strong> (решимость персонажа о3о) увеличивает исходящий урон и исцеление. Даёт дополнительный множитель урона для скиллов с гарантированным Direct Hit. Не влияет на простые Critical Hit и Direct Hit.</p>
   <p>У джоб нет бафов, повышающих Determination. Разогнать стат можно только с помощью шмота, материй и еды.</p>
@@ -340,7 +303,6 @@
 </section>
 
 <section class="section reveal" id="critical-hit">
-  <p class="section-label">02 / Critical Hit</p>
   <h2>Critical Hit (критический удар)</h2>
   <p><strong>Critical Hit Rate</strong> (шанс крита) — это вероятность нанести критический удар или исцеление. Базовая величина: 5% (без учёта статов и баффов). Чем выше Critical Hit Rate (CRIT), тем чаще будут криты.</p>
   <p><strong>Critical Hit Strength</strong> (сила крита / множитель) — это множитель урона/хила при срабатывании крита. База: 1.400× (то есть +40% урона). Чем выше Critical Hit, тем сильнее множитель.</p>
@@ -367,7 +329,6 @@
 </section>
 
 <section class="section reveal" id="direct-hit">
-  <p class="section-label">03 / Direct Hit</p>
   <h2>Direct Hit (прямое попадание)</h2>
   <p><strong>Direct Hit (DH)</strong> — отдельный параметр, дающий +25% урона (множитель 1.25×). Не влияет на лечение. Базовая величина: 0 (по умолчанию отсутствует у танков и хилов). Чем выше Direct Hit (DH), тем чаще будут прямые удары.</p>
   <p>Если способность наносит гарантированный DH, она получает дополнительный множитель урона, зависящий от DH (autoMult<sub>DH</sub>) и Determination (detMult). Вне зависимости от показателя атрибута, урон обычных скиллов увеличивается на 25%. Урон скиллов с гарантированным DH получает дополнительный множитель. Саппорты могут разогнать DH только с помощью материй, т.к. в их шмотках DH отсутствует как субстат.</p>
@@ -394,7 +355,6 @@
 </section>
 
 <section class="section reveal" id="critical-direct-hit">
-  <p class="section-label">04 / CDH</p>
   <h2>Critical Direct Hit</h2>
   <p>Крит и DH могут сработать одновременно, и в результате получится <strong>Critical Direct Hit (CDH)</strong>. Множитель Critical Direct Hit: критический урон × Direct Hit = 1.400 × 1.25 = 1.750×.</p>
   <p>CDH увеличивается в тандеме с силой критического удара. Например, при множителе крита 1.500×: CDH = 1.500 × 1.25 = 1.875×.</p>
@@ -414,7 +374,6 @@
 </section>
 
 <section class="section reveal" id="tenacity">
-  <p class="section-label">05 / Tenacity</p>
   <h2>Tenacity (танковский атрибут)</h2>
   <p><strong>Tenacity</strong> увеличивает исходящий урон и снижает входящий; увеличивает исходящее исцеление (не влияет на чужой хил); абсолютно бесполезный стат для других джоб.</p>
   <p>Танки могут увеличить Tenacity только за счёт статов в экипировке и еды. Понижение урона рассчитывается мультипликативно вместе с остальными митигейтами, т.е. митигейты не складываются, а перемножаются. Подробнее об этом в разделе защитных показателей.</p>
@@ -432,7 +391,6 @@
 </section>
 
 <section class="section reveal" id="speed">
-  <p class="section-label">06 / Speed</p>
   <h2>Скорость атаки</h2>
   <p><strong>Skill and Spell Speed</strong> уменьшает время глобального кулдауна (рекаст тайм); уменьшает время произнесения заклинаний (каст тайм); увеличивает силу автоатак, но не скорость автоатак; увеличивает силу дотов (damage over time) и хотов (heal over time), но не частоту тиков. Базовая скорость — 2.5.</p>
   <p>В игре нет бафов, напрямую влияющих на скорость атаки, кроме еды и статов в экипировке. Однако! Существует такой атрибут, как <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Haste_(Attribute)" target="_blank" rel="noopener noreferrer">Haste</a>. 1 Haste ускоряет GCD и автоатаки на 1%. Не влияет на доты и хоты. Это секретный модификатор, который не отображается в листе атрибутов персонажа.</p>
@@ -465,8 +423,7 @@
 </section>
 
 <section class="section reveal" id="authors">
-  <p class="section-label">07 / титры</p>
-  <h2>Автор и редактор</h2>
+  <h2>Авторы</h2>
     <div class="author-grid">
         <article class="author-card">
           <img class="author-avatar" src="/assets/media/stats/adagium-caelum.webp" alt="Аватар ADAGIUM CAELUM" width="84" height="96" loading="lazy">
@@ -511,6 +468,7 @@
             <li><a href="#critical-hit">Critical Hit (критический удар)</a></li>
             <li><a href="#direct-hit">Direct Hit (прямое попадание)</a></li>
             <li><a href="#speed">Скорость атаки</a></li>
+            <li><a href="#authors">Авторы</a></li>
           </ul>
         </div>
         <div>

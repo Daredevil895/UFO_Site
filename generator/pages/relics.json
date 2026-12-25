@@ -5,36 +5,10 @@
   "asset_base": "/assets/",
   "title": "Релики — UFO Database",
   "description": "Реликтовое оружие Final Fantasy XIV: Zodiac, Anima, Eurekan, Resistance, а также крафтерские и собирательские релики.",
-  "eyebrow": "Оружейники UFO · Relic Weapons",
+  "eyebrow": "",
   "heading": "Релики",
   "lead": "Оружейники UFO делаем релики. В помощь юным коллекционерам и любителям светящихся пушек.",
   "hero_actions": [],
-  "quick": {
-    "title": "Начать с главного",
-    "note": "Навигация по эпохам",
-    "items": [
-      {
-        "href": "#arr",
-        "title": "A Realm Reborn",
-        "desc": "Zodiac Weapons"
-      },
-      {
-        "href": "#heavensward",
-        "title": "Heavensward",
-        "desc": "Anima Weapons"
-      },
-      {
-        "href": "#stormblood",
-        "title": "Stormblood",
-        "desc": "Eurekan Weapons"
-      },
-      {
-        "href": "#shadowbringers",
-        "title": "Shadowbringers",
-        "desc": "Resistance Weapons"
-      }
-    ]
-  },
   "footer_links": [
     "arr",
     "heavensward",

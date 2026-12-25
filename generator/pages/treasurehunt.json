@@ -5,7 +5,7 @@
   "asset_base": "/assets/",
   "title": "Карты сокровищ — UFO Database",
   "description": "Гайд по картам сокровищ в Final Fantasy XIV: как разблокировать раскопку, добывать карты, фармить порталы и получать награды.",
-  "eyebrow": "Мародеры UFO · Копаем клады",
+  "eyebrow": "",
   "heading": "Карты сокровищ",
   "lead": "Где взять карты сокровищ, как фармить порталы и почему все сидят без деняк, хотя бегать карты можно бесконечно?",
   "hero": {
@@ -16,42 +16,12 @@
     "aspect": "1600 / 631",
     "caption": "Treasure Hunt · Final Fantasy XIV"
   },
-  "quick": {
-    "title": "Начать с главного",
-    "note": "Основные разделы гайда по картам сокровищ",
-    "items": [
-      {
-        "href": "#basics",
-        "title": "Основы",
-        "desc": "Что такое карты сокровищ"
-      },
-      {
-        "href": "#digging",
-        "title": "Раскопки",
-        "desc": "Квест, Decipher, Dig и группа"
-      },
-      {
-        "href": "#sources",
-        "title": "Где брать карты",
-        "desc": "Сбор, Wondrous Tails и ивенты"
-      },
-      {
-        "href": "#portals",
-        "title": "Порталы",
-        "desc": "Виды сокровищниц и мини-игры"
-      },
-      {
-        "href": "#profit",
-        "title": "Прибыль",
-        "desc": "Какие порталы фармить"
-      }
-    ]
-  },
   "footer_links": [
     "basics",
     "digging",
     "portals",
-    "profit"
+    "profit",
+    "authors"
   ],
   "body": "pages/treasurehunt.body.html",
   "og_image": "media/treasurehunt/hero.webp"

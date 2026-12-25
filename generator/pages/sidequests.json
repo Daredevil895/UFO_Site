@@ -6,41 +6,16 @@
   "favicon": "icons/favicon.ico",
   "title": "Сайдквесты — UFO Database",
   "description": "Крутые сайдквесты Final Fantasy XIV: жёлтые квесты с необычными наградами — миньоны, эмоции, гламур и предметы для чокобо.",
-  "eyebrow": "UFO Adventurers",
+  "eyebrow": "",
   "heading": "Крутые сайдквесты",
   "lead": "Про обычные жёлтые квесты с необычными наградами.",
   "hero_actions": [],
-  "quick": {
-    "title": "Начать с главного",
-    "note": "Самые полезные цепочки",
-    "items": [
-      {
-        "href": "#delivery-moogle",
-        "title": "Delivery Moogle Quests",
-        "desc": "Почтовые муглы и их награды"
-      },
-      {
-        "href": "#quest-minions",
-        "title": "Квестовые миньоны",
-        "desc": "Котёнок, кактуар, бобрик и кукурузыч"
-      },
-      {
-        "href": "#emotions",
-        "title": "Эмоции",
-        "desc": "Танцы, Haurchefant и снежки"
-      },
-      {
-        "href": "#more-glamour",
-        "title": "Больше гламура",
-        "desc": "Стильные награды за квесты"
-      }
-    ]
-  },
   "footer_links": [
     "delivery-moogle",
     "quest-minions",
     "emotions",
-    "more-glamour"
+    "more-glamour",
+    "authors"
   ],
   "body": "pages/sidequests.body.html",
   "og_image": "img/og-default.webp"

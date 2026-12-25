@@ -5,41 +5,16 @@
   "asset_base": "/assets/",
   "title": "Ультимативный гайд по реликам — UFO Database",
   "description": "Как быстро и одновременно делать несколько реликов: пошаговый гайд от фармил UFO.",
-  "eyebrow": "Фармилы UFO · Relic Weapons",
+  "eyebrow": "",
   "heading": "Ультимативный гайд по реликам",
   "lead": "Как быстро и одновременно делать несколько оружий. Много буков, нет картинок! Не для тех, кто делает релики первый раз!",
   "hero_actions": [],
-  "quick": {
-    "title": "Начать с главного",
-    "note": "Шаги конвейера",
-    "items": [
-      {
-        "href": "#basics",
-        "title": "Основные моменты",
-        "desc": "Правила параллельного фарма"
-      },
-      {
-        "href": "#step1",
-        "title": "Шаг 1",
-        "desc": "Фейты 60 уровня"
-      },
-      {
-        "href": "#step3",
-        "title": "Шаг 3",
-        "desc": "Александриты и свет"
-      },
-      {
-        "href": "#quests",
-        "title": "Все квесты ШБР",
-        "desc": "Как собрать конвейер"
-      }
-    ]
-  },
   "footer_links": [
     "basics",
     "step1",
     "step3",
-    "quests"
+    "quests",
+    "authors"
   ],
   "body": "pages/pro-relics.body.html",
   "og_image": "img/og-default.webp"

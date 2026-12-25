@@ -5,9 +5,10 @@
   "asset_base": "/assets/",
   "title": "Хант трейны — UFO Database",
   "description": "Гайд по хант трейнам в Final Fantasy XIV: как устроены поезда, ранги марок, награды, S и SS марки и как стать кондуктором.",
-  "eyebrow": "Гринд вместе с UFO · The Hunt",
+  "eyebrow": "",
   "heading": "Хант трейны",
   "lead": "Кто, с кем, когда, за сколько: как ездить в хант-поездах, фармить валюту и стать кондуктором.",
+  "hero_actions": [],
   "hero": {
     "image": "media/hunt/hero.webp",
     "alt": "Карта Эорзеи с отмеченными редкими монстрами",
@@ -16,47 +17,12 @@
     "aspect": "1021 / 552",
     "caption": "The Hunt · Final Fantasy XIV"
   },
-  "quick": {
-    "title": "Начать с главного",
-    "note": "Коротко о главном в гайде по хант трейнам",
-    "items": [
-      {
-        "href": "#trains",
-        "title": "Хант трейны",
-        "desc": "Что это такое и как сесть на поезд"
-      },
-      {
-        "href": "#unlock",
-        "title": "Открытие охоты",
-        "desc": "Квесты, Гранд Компани и ранги марок"
-      },
-      {
-        "href": "#ranks",
-        "title": "Ранги марок",
-        "desc": "B, A, S, SS и валюта хантов"
-      },
-      {
-        "href": "#rewards",
-        "title": "Награды",
-        "desc": "Зачем это нужно и что покупают в магазинах"
-      },
-      {
-        "href": "#s-ranks",
-        "title": "S и SS марки",
-        "desc": "Спавн, окна и призыв редких боссов"
-      },
-      {
-        "href": "#conductor",
-        "title": "Кондуктор",
-        "desc": "Макросы, скаутинг и карты"
-      }
-    ]
-  },
   "footer_links": [
     "trains",
     "ranks",
     "s-ranks",
-    "conductor"
+    "conductor",
+    "authors"
   ],
   "body": "pages/hunt.body.html",
   "og_image": "media/hunt/hero.webp"

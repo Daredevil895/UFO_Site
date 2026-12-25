@@ -6,7 +6,7 @@
   "favicon": "icons/favicon.ico",
   "title": "PVE гайды — UFO Database",
   "description": "Список энкаунтеров и руководства к ним: рулетки, экстримы, саважи и ультимейты в Final Fantasy XIV.",
-  "eyebrow": "Рейдеры UFO",
+  "eyebrow": "",
   "heading": "Боевые энкаунтеры",
   "lead": "Список энкаунтеров и руководства к ним — от рулеток до ультимейтов.",
   "hero": {
@@ -18,32 +18,6 @@
     "caption": "Боевой контент · Final Fantasy XIV"
   },
   "hero_actions": [],
-  "quick": {
-    "title": "Начать с главного",
-    "note": "Типы боевого контента",
-    "items": [
-      {
-        "href": "#roulettes",
-        "title": "Рулетки",
-        "desc": "Данжи, триалы, альянсы и нормал рейды"
-      },
-      {
-        "href": "#extremes",
-        "title": "Экстримы",
-        "desc": "Сложные триалы с маунтами и пушками"
-      },
-      {
-        "href": "#savages",
-        "title": "Саважи",
-        "desc": "Хай-энд рейды за топовой экипировкой"
-      },
-      {
-        "href": "#ultimates",
-        "title": "Ультимейты",
-        "desc": "Лучше не надо, там жесть"
-      }
-    ]
-  },
   "footer_links": [
     "roulettes",
     "extremes",
