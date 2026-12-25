@@ -1,0 +1,26 @@
+.article-figure--small img {
+  width: auto;
+  max-width: 100%;
+}
+
+
+.article-figure--example {
+  max-width: 460px;
+  margin: 26px auto;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--img-radius, 14px);
+  background: var(--surface);
+  box-shadow: var(--card-shadow, none);
+}
+
+.article-figure--example img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.article-figure--example figcaption {
+  justify-content: center;
+  margin-top: 10px;
+}

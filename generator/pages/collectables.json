@@ -1,0 +1,57 @@
+{
+  "layout": "guide",
+  "slug": "collectables",
+  "output": "site-next/collectables/index.html",
+  "asset_base": "/assets/",
+  "favicon": "icons/favicon.ico",
+  "title": "Collectables — UFO Database",
+  "description": "(Не)гайд про сбор и крафт коллектеблов: скрипы, рецепты, ноды, рыбалка и макросы.",
+  "theme_color": "#090C14",
+  "eyebrow": "Крафт и сбор · Collectables",
+  "heading": "Collectables",
+  "lead": "Фармим голду и прогораем вместе с UFO. Подкаст про эти ваши непонятные крафт и сбор.",
+  "hero": {
+    "image": "media/collectables/hero.webp",
+    "alt": "Обложка гайда по коллектеблам Final Fantasy XIV",
+    "width": 1600,
+    "height": 1200,
+    "aspect": "1600 / 1200",
+    "caption": "Фармим голду и прогораем вместе с UFO"
+  },
+  "hero_actions": [],
+  "quick": {
+    "title": "С чего начать",
+    "note": "От скрипов до рабочих макросов",
+    "items": [
+      {
+        "href": "#what",
+        "title": "Что и зачем",
+        "desc": "ЧаВО о коллектеблах"
+      },
+      {
+        "href": "#scrips",
+        "title": "Скрипы",
+        "desc": "Типы и цвета валюты"
+      },
+      {
+        "href": "#farm",
+        "title": "Фарм",
+        "desc": "Рецепты, ноды и доставки"
+      },
+      {
+        "href": "#no-craft",
+        "title": "Макросы",
+        "desc": "Когда ничего не получается"
+      }
+    ]
+  },
+  "footer_links": [
+    "what",
+    "scrips",
+    "farm",
+    "no-craft",
+    "credits"
+  ],
+  "body": "pages/collectables.body.html",
+  "og_image": "media/collectables/hero.webp"
+}

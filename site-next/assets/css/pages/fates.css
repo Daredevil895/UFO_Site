@@ -1,0 +1,47 @@
+/* rare FATE cards: reward icon beside the name and reward description */
+.fate-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.fate-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 14px 15px;
+  border: 1px solid var(--line);
+  border-radius: var(--card-radius, 14px);
+  background: var(--surface);
+}
+
+.fate-card img {
+  flex: 0 0 64px;
+  width: 64px;
+  height: 64px;
+  border-radius: 10px;
+  background: #0C121C;
+  object-fit: contain;
+}
+
+.fate-card-body {
+  min-width: 0;
+}
+
+.fate-card h3 {
+  margin: 0 0 6px;
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+.fate-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+@media (max-width: 760px) {
+  .fate-grid { grid-template-columns: 1fr; }
+}

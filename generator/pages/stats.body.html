@@ -1,0 +1,174 @@
+<section class="section reveal" id="intro">
+  <p class="section-label">00 / Введение</p>
+  <h2>Показатели атаки</h2>
+  <p>Ультимативный гайд по статам Final Fantasy XIV: как работают брейкпоинты и что даёт каждый показатель. Ниже — формулы и числа для 100 уровня.</p>
+  <figure class="article-figure">
+    <img src="${asset_base}media/stats/stats-meme.webp" alt="Мем с графиком распределения: стоит ли качать критический удар и прямое попадание" width="803" height="488" loading="lazy">
+    <figcaption>Советую всем не просто бис открыть, а понять, как работают брейкпоинты, и посмотреть еду сразу на тир.</figcaption>
+  </figure>
+</section>
+
+<section class="section reveal" id="determination">
+  <p class="section-label">01 / Determination</p>
+  <h2>Determination (решимость)</h2>
+  <p><strong>Determination</strong> (решимость персонажа о3о) увеличивает исходящий урон и исцеление. Даёт дополнительный множитель урона для скиллов с гарантированным Direct Hit. Не влияет на простые Critical Hit и Direct Hit.</p>
+  <p>У джоб нет бафов, повышающих Determination. Разогнать стат можно только с помощью шмота, материй и еды.</p>
+  <h3>Формула</h3>
+  <div class="formula-block math" data-tex="f(\text{DET}) = \left\lfloor \frac{140 \times (\text{DET} - \text{Level}_{\text{Lv, MAIN}})}{\text{Level}_{\text{Lv, DIV}}} + 1000 \right\rfloor">f(DET) = ⌊ (140 × (DET − Level<sub>Lv, MAIN</sub>)) / Level<sub>Lv, DIV</sub> + 1000 ⌋</div>
+  <p>Для расчёта прироста к урону на 100 уровне используются следующие показатели:</p>
+  <ul class="facts-list">
+    <li>DET — значение атрибута персонажа</li>
+    <li>Коэффициент: 140</li>
+    <li>Level<sub>Lv, MAIN</sub> (базовое значение главного стата на голом персонаже): 440</li>
+    <li>Level<sub>Lv, DIV</sub> (дивизор от разработчика): 2780</li>
+  </ul>
+  <p>На 100 уровне урон увеличивается на 0.1% за каждые 19–29 очков (2780 / 140).</p>
+</section>
+
+<section class="section reveal" id="critical-hit">
+  <p class="section-label">02 / Critical Hit</p>
+  <h2>Critical Hit (критический удар)</h2>
+  <p><strong>Critical Hit Rate</strong> (шанс крита) — это вероятность нанести критический удар или исцеление. Базовая величина: 5% (без учёта статов и баффов). Чем выше Critical Hit Rate (CRIT), тем чаще будут криты.</p>
+  <p><strong>Critical Hit Strength</strong> (сила крита / множитель) — это множитель урона/хила при срабатывании крита. База: 1.400× (то есть +40% урона). Чем выше Critical Hit, тем сильнее множитель.</p>
+  <p>Не считая статов в экипировке, крит можно увеличить с помощью следующих бафов:</p>
+  <ul>
+    <li>Devilment (+20% к криту от дэнсера)</li>
+    <li>Battle Litany (+10% к криту от драгуна)</li>
+    <li>Chain Stratagem (+10% к криту от школяра)</li>
+    <li>Wanderer's Minuet (+2% к криту от барда)</li>
+    <li>еда на крит</li>
+  </ul>
+  <h3>Формулы</h3>
+  <div class="formula-block math" data-tex="P(\text{CRIT}) = \left\lfloor \frac{200 \times (\text{CRIT} - \text{Level}_{\text{Lv, SUB}})}{\text{Level}_{\text{Lv, DIV}}} + 50 \right\rfloor \div 10">P(CRIT) = ⌊ (200 × (CRIT − Level<sub>Lv, SUB</sub>)) / Level<sub>Lv, DIV</sub> + 50 ⌋ ÷ 10</div>
+  <div class="formula-block math" data-tex="f(\text{CRIT}) = 1400 + \left\lfloor \frac{200 \times (\text{CRIT} - \text{Level}_{\text{Lv, SUB}})}{\text{Level}_{\text{Lv, DIV}}} \right\rfloor">f(CRIT) = 1400 + ⌊ (200 × (CRIT − Level<sub>Lv, SUB</sub>)) / Level<sub>Lv, DIV</sub> ⌋</div>
+  <p>Для расчёта крита на 100 уровне используются следующие показатели:</p>
+  <ul class="facts-list">
+    <li>CRIT — значение атрибута персонажа</li>
+    <li>Коэффициент: 200</li>
+    <li>Базовый шанс крита: 50</li>
+    <li>Level<sub>Lv, SUB</sub> (базовое значение субстатов на голом персонаже): 420</li>
+    <li>Level<sub>Lv, DIV</sub> (дивизор от разработчика): 2780</li>
+  </ul>
+  <p>На 100 уровне шанс крита увеличивается на 0.1% за каждые 13–14 очков (2780 / 200). В отличие от Direct Hit, атрибут Critical Hit влияет на оба значения — и на шанс крита, и на его силу, т.к. значение Direct Hit влияет только на шанс нанести фиксированные +25% урона.</p>
+</section>
+
+<section class="section reveal" id="direct-hit">
+  <p class="section-label">03 / Direct Hit</p>
+  <h2>Direct Hit (прямое попадание)</h2>
+  <p><strong>Direct Hit (DH)</strong> — отдельный параметр, дающий +25% урона (множитель 1.25×). Не влияет на лечение. Базовая величина: 0 (по умолчанию отсутствует у танков и хилов). Чем выше Direct Hit (DH), тем чаще будут прямые удары.</p>
+  <p>Если способность наносит гарантированный DH, она получает дополнительный множитель урона, зависящий от DH (autoMult<sub>DH</sub>) и Determination (detMult). Вне зависимости от показателя атрибута, урон обычных скиллов увеличивается на 25%. Урон скиллов с гарантированным DH получает дополнительный множитель. Саппорты могут разогнать DH только с помощью материй, т.к. в их шмотках DH отсутствует как субстат.</p>
+  <p>DH можно увеличить с помощью следующих бафов:</p>
+  <ul>
+    <li>Devilment (+20% к DH)</li>
+    <li>Battle Voice (+10% к DH)</li>
+    <li>Army's Paeon (+10% к DH)</li>
+    <li>еда на DH</li>
+  </ul>
+  <h3>Формулы</h3>
+  <div class="formula-block math" data-tex="p(\text{DH}) = \left\lfloor \frac{550 \times (\text{DH} - \text{Level}_{\text{Lv, SUB}})}{\text{Level}_{\text{Lv, DIV}}} \right\rfloor \div 10">p(DH) = ⌊ (550 × (DH − Level<sub>Lv, SUB</sub>)) / Level<sub>Lv, DIV</sub> ⌋ ÷ 10</div>
+  <div class="formula-block math" data-tex="\text{autoMult}(\text{DH}) = \left\lfloor \frac{140 \times (\text{DH} - \text{Level}_{\text{Lv, SUB}})}{\text{Level}_{\text{Lv, DIV}}} \right\rfloor \div 10">autoMult(DH) = ⌊ (140 × (DH − Level<sub>Lv, SUB</sub>)) / Level<sub>Lv, DIV</sub> ⌋ ÷ 10</div>
+  <div class="formula-block math" data-tex="\text{Multiplier} = (1 + \text{autoMult}_{\text{DH}} + \text{detMult})">Multiplier = (1 + autoMult<sub>DH</sub> + detMult)</div>
+  <p>Пример: autoMult<sub>DH</sub> = 1.010 (+1.0% урона), detMult = 1.005 (+0.5% урона). Итог: 1 + 0.010 + 0.005 = 1.015×.</p>
+  <p>Для расчёта DH на 100 уровне используются следующие показатели:</p>
+  <ul class="facts-list">
+    <li>DH — значение атрибута персонажа</li>
+    <li>Коэффициент: 550</li>
+    <li>Level<sub>Lv, SUB</sub> (базовое значение субстатов на голом персонаже): 420</li>
+    <li>Level<sub>Lv, DIV</sub> (дивизор от): 2780</li>
+  </ul>
+  <p>На 100 уровне шанс прямого удара увеличивается на 0.1% за каждые 5–6 очков (2780 / 550). DH может сработать вместе с критом → Critical Direct Hit (CDH).</p>
+</section>
+
+<section class="section reveal" id="critical-direct-hit">
+  <p class="section-label">04 / CDH</p>
+  <h2>Critical Direct Hit</h2>
+  <p>Крит и DH могут сработать одновременно, и в результате получится <strong>Critical Direct Hit (CDH)</strong>. Множитель Critical Direct Hit: критический урон × Direct Hit = 1.400 × 1.25 = 1.750×.</p>
+  <p>CDH увеличивается в тандеме с силой критического удара. Например, при множителе крита 1.500×: CDH = 1.500 × 1.25 = 1.875×.</p>
+  <p>У некоторых джоб есть способности с гарантированным Critical Direct Hit:</p>
+  <ul>
+    <li>Reassemble (машинист)</li>
+    <li>Inner Release (вар)</li>
+    <li>Hammer Stamp (пиктомансер)</li>
+    <li>и т.п.</li>
+  </ul>
+  <h3>Почему именно крит?</h3>
+  <ul>
+    <li>Двойная выгода: растёт и шанс, и множитель крита (в отличие от Direct Hit, который даёт только шанс).</li>
+    <li>Синергия с гарантированными критами: чем больше у класса способностей с гарантированными CH или CDH, тем полезнее крит.</li>
+    <li>(Не)линейный рост эффективности: чем больше крит, тем сильнее каждый следующий пункт влияет на урон (какая-то хуйня, можно попроще?).</li>
+  </ul>
+</section>
+
+<section class="section reveal" id="tenacity">
+  <p class="section-label">05 / Tenacity</p>
+  <h2>Tenacity (танковский атрибут)</h2>
+  <p><strong>Tenacity</strong> увеличивает исходящий урон и снижает входящий; увеличивает исходящее исцеление (не влияет на чужой хил); абсолютно бесполезный стат для других джоб.</p>
+  <p>Танки могут увеличить Tenacity только за счёт статов в экипировке и еды. Понижение урона рассчитывается мультипликативно вместе с остальными митигейтами, т.е. митигейты не складываются, а перемножаются. Подробнее об этом в разделе защитных показателей.</p>
+  <h3>Формулы</h3>
+  <div class="formula-block math" data-tex="f_{+}(\text{TNC}) = 1000 + \left\lfloor \frac{112 \times (\text{TNC} - \text{Level}_{\text{Lv, SUB}})}{\text{Level}_{\text{Lv, DIV}}} \right\rfloor">f₊(TNC) = 1000 + ⌊ (112 × (TNC − Level<sub>Lv, SUB</sub>)) / Level<sub>Lv, DIV</sub> ⌋</div>
+  <div class="formula-block math" data-tex="f_{-}(\text{TNC}) = 1000 - \left\lfloor \frac{200 \times (\text{TNC} - \text{Level}_{\text{Lv, SUB}})}{\text{Level}_{\text{Lv, DIV}}} \right\rfloor">f₋(TNC) = 1000 − ⌊ (200 × (TNC − Level<sub>Lv, SUB</sub>)) / Level<sub>Lv, DIV</sub> ⌋</div>
+  <p>Для расчёта формул на 100 уровне используются следующие показатели:</p>
+  <ul class="facts-list">
+    <li>Коэффициент для исходящих урона и хила: 112</li>
+    <li>Коэффициент для входящего урона: 200</li>
+    <li>Level<sub>Lv, SUB</sub> (базовое значение субстатов на голом персонаже): 420</li>
+    <li>Level<sub>Lv, DIV</sub> (дивизор от разработчика): 2780</li>
+  </ul>
+  <p>На 100 уровне Tenacity увеличивает исходящий урон на 0.1% за каждые 24–25 очков (2780 / 112) и понижает входящий урон на 0.1% за каждые 13–14 очков (2780 / 200).</p>
+</section>
+
+<section class="section reveal" id="speed">
+  <p class="section-label">06 / Speed</p>
+  <h2>Скорость атаки</h2>
+  <p><strong>Skill and Spell Speed</strong> уменьшает время глобального кулдауна (рекаст тайм); уменьшает время произнесения заклинаний (каст тайм); увеличивает силу автоатак, но не скорость автоатак; увеличивает силу дотов (damage over time) и хотов (heal over time), но не частоту тиков. Базовая скорость — 2.5.</p>
+  <p>В игре нет бафов, напрямую влияющих на скорость атаки, кроме еды и статов в экипировке. Однако! Существует такой атрибут, как <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Haste_(Attribute)" target="_blank" rel="noopener noreferrer">Haste</a>. 1 Haste ускоряет GCD и автоатаки на 1%. Не влияет на доты и хоты. Это секретный модификатор, который не отображается в листе атрибутов персонажа.</p>
+  <p>Также у некоторых джоб есть способности и бафы, понижающие задержку между GCD и/или автоатаками:</p>
+  <ul>
+    <li>Army's Paeon барда (ускоряет все атаки, в т.ч. автоатаки, на 16%)</li>
+    <li>Riddle of Wind монка (ускоряет только автоатаки на 50%)</li>
+    <li>Баф вайпера Swiftscaled (ускоряет все атаки на 15%)</li>
+    <li>и т.д.</li>
+  </ul>
+  <h3>Формулы</h3>
+  <div class="formula-block math" data-tex="f(\text{GCD}) = \left\lfloor \frac{\text{GCD} \times \left(1000 + \left\lceil \frac{130 \times (\text{Level}_{\text{Lv, SUB}} - \text{Speed})}{\text{Level}_{\text{Lv, DIV}}} \right\rceil \right)}{10^6} \right\rfloor">f(GCD) = ⌊ GCD × (1000 + ⌈ (130 × (Level<sub>Lv, SUB</sub> − Speed)) / Level<sub>Lv, DIV</sub> ⌉) / 10<sup>6</sup> ⌋</div>
+  <div class="formula-block math" data-tex="f(\text{SPD}) = \frac{1000 + \left\lfloor \frac{130 \times (\text{Speed} - \text{Level}_{\text{Lv, SUB}})}{\text{Level}_{\text{Lv, DIV}}} \right\rfloor}{1000}">f(SPD) = (1000 + ⌊ (130 × (Speed − Level<sub>Lv, SUB</sub>)) / Level<sub>Lv, DIV</sub> ⌋) / 1000</div>
+  <div class="formula-block math" data-tex="f(\text{SPD}) = \left\lceil \frac{\text{Recast Time} \times (100 - \text{Haste})}{10} \right\rceil">f(SPD) = ⌈ (Recast Time × (100 − Haste)) / 10 ⌉</div>
+  <p>Для расчёта формул на 100 уровне используются следующие показатели:</p>
+  <ul class="facts-list">
+    <li>Speed — значение Skill Speed или Spell Speed персонажа</li>
+    <li>Коэффициент: 130</li>
+    <li>Level<sub>Lv, SUB</sub> (базовое значение субстатов на голом персонаже): 420</li>
+    <li>Level<sub>Lv, DIV</sub> (дивизор от разработчика): 2780</li>
+  </ul>
+  <p>На 100 уровне SPS или SKS увеличивают скорость атаки на 0.01 секунды за каждые 5 тиров скорости. 1 тир скорости равен 21–22 очкам.</p>
+  <h3>Почему не надо пихать все материи в СКС</h3>
+  <ul>
+    <li>Скорость атаки не влияет на кулдаун abilities (oGCD) и затрагивает только weaponskills и spells (GCD). Соответственно, если у класса много oGCD, он получает мало профита.</li>
+    <li>Слишком высокая скорость может нарушить цикличность ротации из-за различий в кулданах. От этого страдают саммонеры, у которых Бахамут появляется раньше, чем откатывается их баф на урон.</li>
+    <li>Некоторые классы стремятся к конкретному значению рекаста для оптимизации урона. В частности, больные риперы с фреймлоком в 60 фпс.</li>
+    <li>Высокая скорость атаки достигается за счёт жертвования другими субстатами, из-за чего польза такой жертвы может быть сомнительна. Выгода зависит от класса, билда и даже конкретного боя. Например, Drowdaro сделал на варе 2.45 в M7S, чтобы эффективнее доджить босса и не терять аптайм.</li>
+  </ul>
+</section>
+
+<section class="section reveal" id="authors">
+  <p class="section-label">07 / титры</p>
+  <h2>Автор и редактор</h2>
+    <div class="author-grid">
+        <article class="author-card">
+          <img class="author-avatar" src="${asset_base}media/stats/adagium-caelum.webp" alt="Аватар ADAGIUM CAELUM" width="84" height="96" loading="lazy">
+          <div class="author-body">
+            <p class="author-role">Автор</p>
+            <h3 class="author-name">ADAGIUM CAELUM</h3>
+            <p class="author-note">Пока не пришлёт свою аватарку, тут будет рыба.</p>
+          </div>
+        </article>
+        <article class="author-card">
+          <img class="author-avatar" src="${asset_base}media/stats/mind-dweller.webp" alt="Аватар MIND DWELLER" width="84" height="96" loading="lazy">
+          <div class="author-body">
+            <p class="author-role">Редактор</p>
+            <h3 class="author-name">MIND DWELLER</h3>
+            <p class="author-note">Делает вид, что всё понимает.</p>
+          </div>
+        </article>
+  </div>
+</section>

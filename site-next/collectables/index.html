@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Collectables — UFO Database</title>
+  <meta name="description" content="(Не)гайд про сбор и крафт коллектеблов: скрипы, рецепты, ноды, рыбалка и макросы.">
+  <meta name="robots" content="nofollow">
+  <link rel="canonical" href="https://ufo.daredevil895.top/collectables">
+  <meta property="og:title" content="Collectables — UFO Database">
+  <meta property="og:description" content="(Не)гайд про сбор и крафт коллектеблов: скрипы, рецепты, ноды, рыбалка и макросы.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ufo.daredevil895.top/collectables">
+  <meta property="og:image" content="https://ufo.daredevil895.top/assets/media/collectables/hero.webp">
+  <meta name="theme-color" content="#090C14">
+  <link rel="icon" href="/assets/icons/favicon.ico">
+  <link rel="stylesheet" href="/assets/css/fonts.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/theme-journal.css">
+  <link rel="stylesheet" href="/assets/css/theme-journal-dark.css">
+
+
+  <script>
+    (function () {
+      var theme = 'light';
+      try {
+        var saved = window.localStorage.getItem('ufo-reading-theme');
+        if (saved === 'dark' || saved === 'light') theme = saved;
+      } catch (e) {}
+      document.documentElement.dataset.theme = theme;
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+</head>
+<body class="theme-journal">
+  <a class="skip-link" href="#content">К содержанию</a>
+  <div class="read-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="UFO Database — на главную">
+        <img class="brand-logo" src="/assets/img/logo-ufo.png" alt="" width="46" height="46">
+        <span class="brand-text">
+          <strong>UFO</strong>
+          <small>Database</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <div class="nav-item" data-nav-item>
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="nav-menu-1">Основы<svg class="nav-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="nav-dropdown nav-dropdown--wide" id="nav-menu-1">
+            <div class="nav-dropdown-inner">
+              <a href="/newbie"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3" /> <path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4" /> <path d="M5 21h14" /></svg></span><span class="nav-label">Советы новичкам</span></a>
+              <a href="/sidequests"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 12h-5" /> <path d="M15 8h-5" /> <path d="M19 17V5a2 2 0 0 0-2-2H4" /> <path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg></span><span class="nav-label">Крутые сайдквесты</span></a>
+              <a href="/craftgathering"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 12-9.373 9.373a1 1 0 0 1-3.001-3L12 9" /> <path d="m18 15 4-4" /> <path d="m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172v-.344a2 2 0 0 0-.586-1.414l-1.657-1.657A6 6 0 0 0 12.516 3H9l1.243 1.243A6 6 0 0 1 12 8.485V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5" /></svg></span><span class="nav-label">Крафт и сбор</span></a>
+              <a href="/grandcompany"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></svg></span><span class="nav-label">Гранд Компани</span></a>
+              <a href="/relics"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 3 8 9l4 13 4-13-2.5-6" /> <path d="M17 3a2 2 0 0 1 1.6.8l3 4a2 2 0 0 1 .013 2.382l-7.99 10.986a2 2 0 0 1-3.247 0l-7.99-10.986A2 2 0 0 1 2.4 7.8l2.998-3.997A2 2 0 0 1 7 3z" /> <path d="M2 9h20" /></svg></span><span class="nav-label">Релики</span></a>
+              <a href="/fashion"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23" /></svg></span><span class="nav-label">Гламуры</span></a>
+              <a href="/minions"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2" /> <circle cx="18" cy="8" r="2" /> <circle cx="20" cy="16" r="2" /> <path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045q-.64-2.065-2.7-2.705A3.5 3.5 0 0 1 5.5 10Z" /></svg></span><span class="nav-label">Миньоны</span></a>
+              <a href="/casino"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="12" height="12" x="2" y="10" rx="2" ry="2" /> <path d="m17.92 14 3.5-3.5a2.24 2.24 0 0 0 0-3l-5-4.92a2.24 2.24 0 0 0-3 0L10 6" /> <path d="M6 18h.01" /> <path d="M10 14h.01" /> <path d="M15 6h.01" /> <path d="M18 9h.01" /></svg></span><span class="nav-label">Казино</span></a>
+              <a href="/treasurehunt"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" /> <path d="M15 5.764v15" /> <path d="M9 3.236v15" /></svg></span><span class="nav-label">Карты сокровищ</span></a>
+              <a href="/housing"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /> <path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg></span><span class="nav-label">Хаусинг</span></a>
+              <a href="/submarines"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v16" /> <path d="m19 13 2-1a9 9 0 0 1-18 0l2 1" /> <path d="M9 11h6" /> <circle cx="12" cy="4" r="2" /></svg></span><span class="nav-label">Подлодки</span></a>
+              <a href="/macro"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19h8" /> <path d="m4 17 6-6-6-6" /></svg></span><span class="nav-label">Макросы</span></a>
+              <a href="/sightseeing"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m10.065 12.493-6.18 1.318a.934.934 0 0 1-1.108-.702l-.537-2.15a1.07 1.07 0 0 1 .691-1.265l13.504-4.44" /> <path d="m13.56 11.747 4.332-.924" /> <path d="m16 21-3.105-6.21" /> <path d="M16.485 5.94a2 2 0 0 1 1.455-2.425l1.09-.272a1 1 0 0 1 1.212.727l1.515 6.06a1 1 0 0 1-.727 1.213l-1.09.272a2 2 0 0 1-2.425-1.455z" /> <path d="m6.158 8.633 1.114 4.456" /> <path d="m8 21 3.105-6.21" /> <circle cx="12" cy="13" r="2" /></svg></span><span class="nav-label">Sightseeing Log</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item" data-nav-item>
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="nav-menu-2">PVE<svg class="nav-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="nav-dropdown nav-dropdown--wide" id="nav-menu-2">
+            <div class="nav-dropdown-inner">
+              <a href="/guidespve"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m13 19 6-6" /> <path d="M14.5 17.5 3.586 6.586A2 2 0 0 1 3 5.172V3h2.172a2 2 0 0 1 1.414.586L17.5 14.5" /> <path d="m14.828 6.172 2.586-2.586A2 2 0 0 1 18.828 3H21v2.172a2 2 0 0 1-.586 1.414l-2.586 2.586" /> <path d="m16 16 4 4" /> <path d="m19 21 2-2" /> <path d="m5 14 4 4" /> <path d="m5 21-2-2" /> <path d="M7.5 16.5 4 20" /></svg></span><span class="nav-label">Выпрямление рук</span></a>
+              <a href="/battlecontent"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /> <circle cx="12" cy="12" r="6" /> <circle cx="12" cy="12" r="2" /></svg></span><span class="nav-label">Энкаунтеры</span></a>
+              <a href="/fates"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /></svg></span><span class="nav-label">Редкие фейты</span></a>
+              <a href="/hunt"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19.07 4.93A10 10 0 0 0 6.99 3.34" /> <path d="M4 6h.01" /> <path d="M2.29 9.62a10 10 0 1 0 19.02-1.27" /> <path d="M16.24 7.76a6 6 0 1 0-8.01 8.91" /> <path d="M12 18h.01" /> <path d="M17.99 11.66a6 6 0 0 1-2.22 5.01" /> <circle cx="12" cy="12" r="2" /> <path d="m13.41 10.59 5.66-5.66" /></svg></span><span class="nav-label">Хант трейны</span></a>
+              <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3530318784" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 21H2" /> <path d="M10 3H7a2 2 0 0 0-2 2v16" /> <path d="M14 12h.01" /> <path d="M19 21V5a2 2 0 0 0-1.675-1.974l-6.163-1.013A1 1 0 0 0 10 3v18a1 1 0 0 0 1.124.992z" /> <path d="M22 21h-3" /></svg></span><span class="nav-label">Дип данжи</span></a>
+              <a href="/eureka"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12q2.5 2 5 0t5 0 5 0 5 0" /> <path d="M2 19q2.5 2 5 0t5 0 5 0 5 0" /> <path d="M2 5q2.5 2 5 0t5 0 5 0 5 0" /></svg></span><span class="nav-label">Эврика</span></a>
+              <a href="/bozja"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528" /></svg></span><span class="nav-label">Бозжа</span></a>
+              <a href="/occult"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg></span><span class="nav-label">Оккульт Кресент</span></a>
+              <a href="/stats"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2" /> <line x1="8" x2="16" y1="6" y2="6" /> <line x1="16" x2="16" y1="14" y2="18" /> <path d="M16 10h.01" /> <path d="M12 10h.01" /> <path d="M8 10h.01" /> <path d="M12 14h.01" /> <path d="M8 14h.01" /> <path d="M12 18h.01" /> <path d="M8 18h.01" /></svg></span><span class="nav-label">Игровые статы</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item" data-nav-item>
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="nav-menu-3">Ссылки<svg class="nav-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="nav-dropdown nav-dropdown--wide" id="nav-menu-3">
+            <div class="nav-dropdown-inner">
+              <a href="https://universalis.app/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16" /> <path d="m19 9-5 5-4-4-3 3" /></svg></span><span class="nav-label">Обзор цен маркета</span></a>
+              <a href="https://www.garlandtools.org/db/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3" /> <path d="M3 5v14a9 3 0 0 0 18 0V5" /> <path d="M3 12a9 3 0 0 0 18 0" /></svg></span><span class="nav-label">База данных итемов</span></a>
+              <a href="https://faloop.app/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></svg></span><span class="nav-label">Трекер S-ок и фейтов</span></a>
+              <a href="https://ffxivteamcraft.com/currency-spending" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.744 17.736a6 6 0 1 1-7.48-7.48" /> <path d="M15 6h1v4" /> <path d="m6.134 14.768.866-.5 2 3.464" /> <circle cx="16" cy="8" r="6" /></svg></span><span class="nav-label">Куда слить валюту</span></a>
+              <a href="https://ffxivcollect.com/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" /> <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" /> <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" /> <path d="M4 22h16" /> <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" /> <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></svg></span><span class="nav-label">FF Collect</span></a>
+              <a href="https://lalachievements.com/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /> <circle cx="12" cy="8" r="6" /></svg></span><span class="nav-label">Lalachievements</span></a>
+              <a href="https://docs.google.com/spreadsheets/d/1mUyCzlzDmdXMwaSTUgWXtEA45oJNn-iB4_bVM43zf58/edit#gid=2064513493" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="6" x2="10" y1="11" y2="11" /> <line x1="8" x2="8" y1="9" y2="13" /> <line x1="15" x2="15.01" y1="12" y2="12" /> <line x1="18" x2="18.01" y1="10" y2="10" /> <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59l-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258q-.01-.075-.017-.151A4 4 0 0 0 17.32 5" /></svg></span><span class="nav-label">Faux Hollows</span></a>
+              <a href="https://ffxivchocobo.com/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" /> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" /> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" /> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" /> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" /></svg></span><span class="nav-label">Покраска чокобо</span></a>
+              <a href="https://www.fflogs.com/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16" /> <path d="M18 17V9" /> <path d="M13 17V5" /> <path d="M8 17v-3" /></svg></span><span class="nav-label">FF Logs</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item" data-nav-item>
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="nav-menu-4">Сюжет<svg class="nav-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="nav-dropdown nav-dropdown--wide" id="nav-menu-4">
+            <div class="nav-dropdown-inner">
+              <a href="/story"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg></span><span class="nav-label">Перевод и пересказ</span></a>
+              <a href="https://vk.com/@fromfinalfantasyfan" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.086 18.412A2 2 0 0 1 12.67 19H5v-7.672a2 2 0 0 1 .586-1.414L11.75 3.75a6 6 0 1 1 8.49 8.49z" /> <path d="M16 8 2 22" /> <path d="M17.488 15H9" /></svg></span><span class="nav-label">Перевод новелл</span></a>
+              <a href="https://vk.com/@ffxivunite" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18h-5" /> <path d="M18 14h-8" /> <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2" /> <rect width="8" height="4" x="10" y="6" rx="1" /></svg></span><span class="nav-label">Статьи от FFXIV Unite</span></a>
+              <a href="https://vk.com/wall-92596910_2134" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" /></svg></span><span class="nav-label">О драконах</span></a>
+              <a href="https://vk.com/wall-92596910_7806" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></svg></span><span class="nav-label">Рыцари Ишгарда</span></a>
+              <a href="https://vk.com/wall-92596910_5120" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="5" x="2" y="3" rx="1" /> <path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8" /> <path d="M10 12h4" /></svg></span><span class="nav-label">Легаси версия</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item" data-nav-item>
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="nav-menu-5">Теории<svg class="nav-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="nav-dropdown nav-dropdown--wide" id="nav-menu-5">
+            <div class="nav-dropdown-inner">
+              <a href="https://www.reddit.com/r/ffxiv/comments/3n28il/any_good_fantheories_for_ffxiv/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /> <path d="M9 18h6" /> <path d="M10 22h4" /></svg></span><span class="nav-label">Фанатские теории</span></a>
+              <a href="https://www.reddit.com/r/ffxiv/comments/3d9xhu/foreshadowing_or_just_me_over_thinking_it/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" /> <path d="M12 9v6" /> <path d="M16 15v6" /> <path d="M16 3v6" /> <path d="M3 15h18" /> <path d="M3 9h18" /> <path d="M8 15v6" /> <path d="M8 3v6" /></svg></span><span class="nav-label">Пролом 4-ой стены</span></a>
+              <a href="https://www.reddit.com/r/ffxiv/comments/hs0fi5/the_iceberg_of_final_fantasy_14_secrets_and/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4.557 12.585 3.161 3.1a1 1 0 0 0 1.475-.082l1.835-2.248a1 1 0 0 1 1.49-.068l1.407 1.438a1 1 0 0 0 1.347.076l3.821-3.114" /> <path d="M9.895 2.553a1 1 0 0 0-1.777-.021l-.06.135-6 17A1 1 0 0 0 3.001 21h18a1 1 0 0 0 .941-1.336l-5-14a1 1 0 0 0-1.717-.296l-1.208 1.993a1 1 0 0 1-1.752-.067z" /></svg></span><span class="nav-label">Конспирологический айсберг</span></a>
+              <a href="https://www.reddit.com/r/ffxiv/comments/hskzt7/explanation_of_the_terms_in_the_iceberg_of_final/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" /> <path d="M7 11h10" /> <path d="M7 15h6" /> <path d="M7 7h8" /></svg></span><span class="nav-label">Его объяснение</span></a>
+              <a href="https://www.reddit.com/r/FanTheories/comments/23lus8/all_final_fantasy_games_exist_in_a_tightly/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.341 6.484A10 10 0 0 1 10.266 21.85" /> <path d="M3.659 17.516A10 10 0 0 1 13.74 2.152" /> <circle cx="12" cy="12" r="3" /> <circle cx="19" cy="5" r="2" /> <circle cx="5" cy="19" r="2" /></svg></span><span class="nav-label">Мультивселенная FF</span></a>
+              <a href="https://www.reddit.com/r/ffxiv/comments/jmzjtk/the_ffxiv_optimization_iceberg/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v2" /> <path d="M12 2v2" /> <path d="M17 20v2" /> <path d="M17 2v2" /> <path d="M2 12h2" /> <path d="M2 17h2" /> <path d="M2 7h2" /> <path d="M20 12h2" /> <path d="M20 17h2" /> <path d="M20 7h2" /> <path d="M7 20v2" /> <path d="M7 2v2" /> <rect x="4" y="4" width="16" height="16" rx="2" /> <rect x="8" y="8" width="8" height="8" rx="1" /></svg></span><span class="nav-label">Айсберг оптимизации</span></a>
+            </div>
+          </div>
+        </div>
+        <a href="/about">О нас</a>
+        <a href="/">На главную</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="theme-switch" role="group" aria-label="Тема чтения">
+          <button type="button" data-theme-choice="light" aria-pressed="true" aria-label="Светлая тема">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/>
+            </svg>
+            <span class="theme-switch-label">Светлая</span>
+          </button>
+          <button type="button" data-theme-choice="dark" aria-pressed="false" aria-label="Тёмная тема">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"/>
+            </svg>
+            <span class="theme-switch-label">Тёмная</span>
+          </button>
+        </div>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">
+          <span class="menu-toggle-bars" aria-hidden="true"></span>
+          <span>Меню</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильная навигация" hidden>
+      <details class="mobile-group">
+        <summary>Основы</summary>
+        <div class="mobile-subnav">
+          <a href="/newbie"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3" /> <path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4" /> <path d="M5 21h14" /></svg></span><span class="nav-label">Советы новичкам</span></a>
+          <a href="/sidequests"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 12h-5" /> <path d="M15 8h-5" /> <path d="M19 17V5a2 2 0 0 0-2-2H4" /> <path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg></span><span class="nav-label">Крутые сайдквесты</span></a>
+          <a href="/craftgathering"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 12-9.373 9.373a1 1 0 0 1-3.001-3L12 9" /> <path d="m18 15 4-4" /> <path d="m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172v-.344a2 2 0 0 0-.586-1.414l-1.657-1.657A6 6 0 0 0 12.516 3H9l1.243 1.243A6 6 0 0 1 12 8.485V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5" /></svg></span><span class="nav-label">Крафт и сбор</span></a>
+          <a href="/grandcompany"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></svg></span><span class="nav-label">Гранд Компани</span></a>
+          <a href="/relics"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 3 8 9l4 13 4-13-2.5-6" /> <path d="M17 3a2 2 0 0 1 1.6.8l3 4a2 2 0 0 1 .013 2.382l-7.99 10.986a2 2 0 0 1-3.247 0l-7.99-10.986A2 2 0 0 1 2.4 7.8l2.998-3.997A2 2 0 0 1 7 3z" /> <path d="M2 9h20" /></svg></span><span class="nav-label">Релики</span></a>
+          <a href="/fashion"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23" /></svg></span><span class="nav-label">Гламуры</span></a>
+          <a href="/minions"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2" /> <circle cx="18" cy="8" r="2" /> <circle cx="20" cy="16" r="2" /> <path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045q-.64-2.065-2.7-2.705A3.5 3.5 0 0 1 5.5 10Z" /></svg></span><span class="nav-label">Миньоны</span></a>
+          <a href="/casino"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="12" height="12" x="2" y="10" rx="2" ry="2" /> <path d="m17.92 14 3.5-3.5a2.24 2.24 0 0 0 0-3l-5-4.92a2.24 2.24 0 0 0-3 0L10 6" /> <path d="M6 18h.01" /> <path d="M10 14h.01" /> <path d="M15 6h.01" /> <path d="M18 9h.01" /></svg></span><span class="nav-label">Казино</span></a>
+          <a href="/treasurehunt"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" /> <path d="M15 5.764v15" /> <path d="M9 3.236v15" /></svg></span><span class="nav-label">Карты сокровищ</span></a>
+          <a href="/housing"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /> <path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg></span><span class="nav-label">Хаусинг</span></a>
+          <a href="/submarines"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v16" /> <path d="m19 13 2-1a9 9 0 0 1-18 0l2 1" /> <path d="M9 11h6" /> <circle cx="12" cy="4" r="2" /></svg></span><span class="nav-label">Подлодки</span></a>
+          <a href="/macro"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19h8" /> <path d="m4 17 6-6-6-6" /></svg></span><span class="nav-label">Макросы</span></a>
+          <a href="/sightseeing"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m10.065 12.493-6.18 1.318a.934.934 0 0 1-1.108-.702l-.537-2.15a1.07 1.07 0 0 1 .691-1.265l13.504-4.44" /> <path d="m13.56 11.747 4.332-.924" /> <path d="m16 21-3.105-6.21" /> <path d="M16.485 5.94a2 2 0 0 1 1.455-2.425l1.09-.272a1 1 0 0 1 1.212.727l1.515 6.06a1 1 0 0 1-.727 1.213l-1.09.272a2 2 0 0 1-2.425-1.455z" /> <path d="m6.158 8.633 1.114 4.456" /> <path d="m8 21 3.105-6.21" /> <circle cx="12" cy="13" r="2" /></svg></span><span class="nav-label">Sightseeing Log</span></a>
+        </div>
+      </details>
+      <details class="mobile-group">
+        <summary>PVE</summary>
+        <div class="mobile-subnav">
+          <a href="/guidespve"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m13 19 6-6" /> <path d="M14.5 17.5 3.586 6.586A2 2 0 0 1 3 5.172V3h2.172a2 2 0 0 1 1.414.586L17.5 14.5" /> <path d="m14.828 6.172 2.586-2.586A2 2 0 0 1 18.828 3H21v2.172a2 2 0 0 1-.586 1.414l-2.586 2.586" /> <path d="m16 16 4 4" /> <path d="m19 21 2-2" /> <path d="m5 14 4 4" /> <path d="m5 21-2-2" /> <path d="M7.5 16.5 4 20" /></svg></span><span class="nav-label">Выпрямление рук</span></a>
+          <a href="/battlecontent"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /> <circle cx="12" cy="12" r="6" /> <circle cx="12" cy="12" r="2" /></svg></span><span class="nav-label">Энкаунтеры</span></a>
+          <a href="/fates"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /></svg></span><span class="nav-label">Редкие фейты</span></a>
+          <a href="/hunt"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19.07 4.93A10 10 0 0 0 6.99 3.34" /> <path d="M4 6h.01" /> <path d="M2.29 9.62a10 10 0 1 0 19.02-1.27" /> <path d="M16.24 7.76a6 6 0 1 0-8.01 8.91" /> <path d="M12 18h.01" /> <path d="M17.99 11.66a6 6 0 0 1-2.22 5.01" /> <circle cx="12" cy="12" r="2" /> <path d="m13.41 10.59 5.66-5.66" /></svg></span><span class="nav-label">Хант трейны</span></a>
+          <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3530318784" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 21H2" /> <path d="M10 3H7a2 2 0 0 0-2 2v16" /> <path d="M14 12h.01" /> <path d="M19 21V5a2 2 0 0 0-1.675-1.974l-6.163-1.013A1 1 0 0 0 10 3v18a1 1 0 0 0 1.124.992z" /> <path d="M22 21h-3" /></svg></span><span class="nav-label">Дип данжи</span></a>
+          <a href="/eureka"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12q2.5 2 5 0t5 0 5 0 5 0" /> <path d="M2 19q2.5 2 5 0t5 0 5 0 5 0" /> <path d="M2 5q2.5 2 5 0t5 0 5 0 5 0" /></svg></span><span class="nav-label">Эврика</span></a>
+          <a href="/bozja"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528" /></svg></span><span class="nav-label">Бозжа</span></a>
+          <a href="/occult"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg></span><span class="nav-label">Оккульт Кресент</span></a>
+          <a href="/stats"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2" /> <line x1="8" x2="16" y1="6" y2="6" /> <line x1="16" x2="16" y1="14" y2="18" /> <path d="M16 10h.01" /> <path d="M12 10h.01" /> <path d="M8 10h.01" /> <path d="M12 14h.01" /> <path d="M8 14h.01" /> <path d="M12 18h.01" /> <path d="M8 18h.01" /></svg></span><span class="nav-label">Игровые статы</span></a>
+        </div>
+      </details>
+      <details class="mobile-group">
+        <summary>Ссылки</summary>
+        <div class="mobile-subnav">
+          <a href="https://universalis.app/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16" /> <path d="m19 9-5 5-4-4-3 3" /></svg></span><span class="nav-label">Обзор цен маркета</span></a>
+          <a href="https://www.garlandtools.org/db/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3" /> <path d="M3 5v14a9 3 0 0 0 18 0V5" /> <path d="M3 12a9 3 0 0 0 18 0" /></svg></span><span class="nav-label">База данных итемов</span></a>
+          <a href="https://faloop.app/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></svg></span><span class="nav-label">Трекер S-ок и фейтов</span></a>
+          <a href="https://ffxivteamcraft.com/currency-spending" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.744 17.736a6 6 0 1 1-7.48-7.48" /> <path d="M15 6h1v4" /> <path d="m6.134 14.768.866-.5 2 3.464" /> <circle cx="16" cy="8" r="6" /></svg></span><span class="nav-label">Куда слить валюту</span></a>
+          <a href="https://ffxivcollect.com/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" /> <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" /> <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" /> <path d="M4 22h16" /> <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" /> <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></svg></span><span class="nav-label">FF Collect</span></a>
+          <a href="https://lalachievements.com/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /> <circle cx="12" cy="8" r="6" /></svg></span><span class="nav-label">Lalachievements</span></a>
+          <a href="https://docs.google.com/spreadsheets/d/1mUyCzlzDmdXMwaSTUgWXtEA45oJNn-iB4_bVM43zf58/edit#gid=2064513493" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="6" x2="10" y1="11" y2="11" /> <line x1="8" x2="8" y1="9" y2="13" /> <line x1="15" x2="15.01" y1="12" y2="12" /> <line x1="18" x2="18.01" y1="10" y2="10" /> <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59l-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258q-.01-.075-.017-.151A4 4 0 0 0 17.32 5" /></svg></span><span class="nav-label">Faux Hollows</span></a>
+          <a href="https://ffxivchocobo.com/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" /> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" /> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" /> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" /> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" /></svg></span><span class="nav-label">Покраска чокобо</span></a>
+          <a href="https://www.fflogs.com/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16" /> <path d="M18 17V9" /> <path d="M13 17V5" /> <path d="M8 17v-3" /></svg></span><span class="nav-label">FF Logs</span></a>
+        </div>
+      </details>
+      <details class="mobile-group">
+        <summary>Сюжет</summary>
+        <div class="mobile-subnav">
+          <a href="/story"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg></span><span class="nav-label">Перевод и пересказ</span></a>
+          <a href="https://vk.com/@fromfinalfantasyfan" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.086 18.412A2 2 0 0 1 12.67 19H5v-7.672a2 2 0 0 1 .586-1.414L11.75 3.75a6 6 0 1 1 8.49 8.49z" /> <path d="M16 8 2 22" /> <path d="M17.488 15H9" /></svg></span><span class="nav-label">Перевод новелл</span></a>
+          <a href="https://vk.com/@ffxivunite" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18h-5" /> <path d="M18 14h-8" /> <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2" /> <rect width="8" height="4" x="10" y="6" rx="1" /></svg></span><span class="nav-label">Статьи от FFXIV Unite</span></a>
+          <a href="https://vk.com/wall-92596910_2134" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" /></svg></span><span class="nav-label">О драконах</span></a>
+          <a href="https://vk.com/wall-92596910_7806" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></svg></span><span class="nav-label">Рыцари Ишгарда</span></a>
+          <a href="https://vk.com/wall-92596910_5120" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="5" x="2" y="3" rx="1" /> <path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8" /> <path d="M10 12h4" /></svg></span><span class="nav-label">Легаси версия</span></a>
+        </div>
+      </details>
+      <details class="mobile-group">
+        <summary>Теории</summary>
+        <div class="mobile-subnav">
+          <a href="https://www.reddit.com/r/ffxiv/comments/3n28il/any_good_fantheories_for_ffxiv/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /> <path d="M9 18h6" /> <path d="M10 22h4" /></svg></span><span class="nav-label">Фанатские теории</span></a>
+          <a href="https://www.reddit.com/r/ffxiv/comments/3d9xhu/foreshadowing_or_just_me_over_thinking_it/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" /> <path d="M12 9v6" /> <path d="M16 15v6" /> <path d="M16 3v6" /> <path d="M3 15h18" /> <path d="M3 9h18" /> <path d="M8 15v6" /> <path d="M8 3v6" /></svg></span><span class="nav-label">Пролом 4-ой стены</span></a>
+          <a href="https://www.reddit.com/r/ffxiv/comments/hs0fi5/the_iceberg_of_final_fantasy_14_secrets_and/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4.557 12.585 3.161 3.1a1 1 0 0 0 1.475-.082l1.835-2.248a1 1 0 0 1 1.49-.068l1.407 1.438a1 1 0 0 0 1.347.076l3.821-3.114" /> <path d="M9.895 2.553a1 1 0 0 0-1.777-.021l-.06.135-6 17A1 1 0 0 0 3.001 21h18a1 1 0 0 0 .941-1.336l-5-14a1 1 0 0 0-1.717-.296l-1.208 1.993a1 1 0 0 1-1.752-.067z" /></svg></span><span class="nav-label">Конспирологический айсберг</span></a>
+          <a href="https://www.reddit.com/r/ffxiv/comments/hskzt7/explanation_of_the_terms_in_the_iceberg_of_final/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" /> <path d="M7 11h10" /> <path d="M7 15h6" /> <path d="M7 7h8" /></svg></span><span class="nav-label">Его объяснение</span></a>
+          <a href="https://www.reddit.com/r/FanTheories/comments/23lus8/all_final_fantasy_games_exist_in_a_tightly/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.341 6.484A10 10 0 0 1 10.266 21.85" /> <path d="M3.659 17.516A10 10 0 0 1 13.74 2.152" /> <circle cx="12" cy="12" r="3" /> <circle cx="19" cy="5" r="2" /> <circle cx="5" cy="19" r="2" /></svg></span><span class="nav-label">Мультивселенная FF</span></a>
+          <a href="https://www.reddit.com/r/ffxiv/comments/jmzjtk/the_ffxiv_optimization_iceberg/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v2" /> <path d="M12 2v2" /> <path d="M17 20v2" /> <path d="M17 2v2" /> <path d="M2 12h2" /> <path d="M2 17h2" /> <path d="M2 7h2" /> <path d="M20 12h2" /> <path d="M20 17h2" /> <path d="M20 7h2" /> <path d="M7 20v2" /> <path d="M7 2v2" /> <rect x="4" y="4" width="16" height="16" rx="2" /> <rect x="8" y="8" width="8" height="8" rx="1" /></svg></span><span class="nav-label">Айсберг оптимизации</span></a>
+        </div>
+      </details>
+      <a href="/about">О нас</a>
+      <a href="/">На главную</a>
+    </nav>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="stars stars--far" data-parallax="0.05"></div>
+        <div class="stars stars--near" data-parallax="0.1"></div>
+        <div class="hero-glow" data-parallax="0.14"></div>
+        <div class="orbit orbit--one" data-parallax="0.07"></div>
+        <div class="orbit orbit--two" data-parallax="0.12"></div>
+      </div>
+
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Крафт и сбор · Collectables</p>
+          <h1><span class="h1-fit">Collectables</span></h1>
+          <p class="hero-lead">Фармим голду и прогораем вместе с UFO. Подкаст про эти ваши непонятные крафт и сбор.</p>
+        </div>
+
+        <figure class="hero-art" data-parallax="0.045">
+          <div class="hero-art-frame">
+            <img src="/assets/media/collectables/hero.webp" alt="Обложка гайда по коллектеблам Final Fantasy XIV" width="1600" height="1200" fetchpriority="high" style="aspect-ratio: 1600 / 1200">
+          </div>
+          <figcaption>
+            <span>Фармим голду и прогораем вместе с UFO</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="quick-links" id="quick" aria-labelledby="quick-title">
+      <div class="wrap">
+        <div class="quick-head">
+          <p class="section-kicker" id="quick-title">С чего начать</p>
+          <p class="quick-note">От скрипов до рабочих макросов</p>
+        </div>
+        <div class="quick-grid">
+          <a class="quick-card" href="#what">
+            <span class="quick-num">01</span>
+            <strong>Что и зачем</strong>
+            <span class="quick-desc">ЧаВО о коллектеблах</span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="#scrips">
+            <span class="quick-num">02</span>
+            <strong>Скрипы</strong>
+            <span class="quick-desc">Типы и цвета валюты</span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="#farm">
+            <span class="quick-num">03</span>
+            <strong>Фарм</strong>
+            <span class="quick-desc">Рецепты, ноды и доставки</span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="#no-craft">
+            <span class="quick-num">04</span>
+            <strong>Макросы</strong>
+            <span class="quick-desc">Когда ничего не получается</span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+    <div class="wrap article-layout">
+      <aside class="toc" aria-label="Содержание гайда">
+        <p class="toc-title">Содержание</p>
+        <ol>
+          <li><a href="#what">Какие нафиг коллектеблы</a></li>
+          <li><a href="#scrips">Какие скрипы бывают?</a></li>
+          <li><a href="#farm">Что в итоге делать?</a></li>
+          <li><a href="#profit">В чём профит?</a></li>
+          <li><a href="#no-craft">НИЧЕГО НЕ ПОЛУЧАЕТСЯ :(</a></li>
+          <li><a href="#gather-fish">Сбор и рыбалка</a></li>
+          <li><a href="#credits">Автор и помощь</a></li>
+        </ol>
+      </aside>
+
+      <article class="article">
+        <details class="mobile-toc">
+          <summary>Содержание гайда</summary>
+          <ol>
+            <li><a href="#what">Какие нафиг коллектеблы</a></li>
+            <li><a href="#scrips">Какие скрипы бывают?</a></li>
+            <li><a href="#farm">Что в итоге делать?</a></li>
+            <li><a href="#profit">В чём профит?</a></li>
+            <li><a href="#no-craft">НИЧЕГО НЕ ПОЛУЧАЕТСЯ :(</a></li>
+            <li><a href="#gather-fish">Сбор и рыбалка</a></li>
+            <li><a href="#credits">Автор и помощь</a></li>
+          </ol>
+        </details>
+
+<section class="section reveal" id="what">
+  <p class="section-label">01 / ЧАВО</p>
+  <h2>Какие нафиг коллектеблы</h2>
+  <p class="lead">Подкаст про эти ваши непонятные крафт и сбор.</p>
+  <div class="link-grid">
+    <article class="link-card">
+      <div class="link-card-head"><h3>Для начала</h3><span class="link-card-count">3 ссылки</span></div>
+      <ul class="link-list">
+        <li><a class="hub-link" href="https://ffxiv.gamerescape.com/wiki/Scrip_Exchange" target="_blank" rel="noopener noreferrer"><span class="link-label">Расположение эксченджеров</span></a></li>
+        <li><a class="hub-link" href="https://www.icy-veins.com/ffxiv/crafting-doh-master-books-guide" target="_blank" rel="noopener noreferrer"><span class="link-label">Книжки мастер рецептов</span></a></li>
+        <li><a class="hub-link" href="https://www.icy-veins.com/ffxiv/dol-tomes-of-regional-folklore-for-botanist-fisher-and-miner" target="_blank" rel="noopener noreferrer"><span class="link-label">Книжки с локальными нодами</span></a></li>
+      </ul>
+    </article>
+  </div>
+
+  <h3>Зачем это всё?</h3>
+  <p>Чтоб зарабатывать и тратить <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Scrips" target="_blank" rel="noopener noreferrer">скрипы</a>. Скрипы нужны для покупки:</p>
+  <ul>
+    <li>шмота (чтоб не брать его с аука и не крафтить самому);</li>
+    <li>книжек с <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Master_Recipe_Tomes" target="_blank" rel="noopener noreferrer">Мастер Рецептами</a> (если скрипы крафтерские), в которых хранятся рецепты крафтового шмота, еды, поток, редких гламуров, хаусинг итемов и т.п.;</li>
+    <li>книжек с <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Tomes_of_Regional_Folklore" target="_blank" rel="noopener noreferrer">Региональным Фольклором</a> (если скрипы собирательские), чтобы открыть доступ к редким тайм-нодам и спотам для сбора (и ловли) уникальных предметов;</li>
+    <li>ресов, наживок и прочей ерунды, которую нельзя ни собрать, ни купить у простого вендора, ни найти где-то в мире, а только купить за скрипы или перекупить за гили на маркетборде.</li>
+  </ul>
+  <p>Если рецепты или ноды отсутствуют в логе, значит, они могут быть залочены определённой книжкой, а не только уровнем профессии. Если ресурс не доступен для крафта или сбора, но все книжки у вас есть и вообще вы крутые, значит, ресурс покупается за скрипы. Так и работает. Скрипы.</p>
+
+  <h3>Где посмотреть?</h3>
+  <p>Нужно найти NPC <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Scrip_Exchange" target="_blank" rel="noopener noreferrer">Scrip Exchange</a>. Обычно он стоит рядом с NPC <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Collectable_Appraiser" target="_blank" rel="noopener noreferrer">Collectable Appraiser</a>, который выдаёт скрипы в обмен на <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Collectables" target="_blank" rel="noopener noreferrer">коллектеблы</a>. Сладкую парочку можно обнаружить в любой из трёх начальных столиц или крупном городе дополнения, типа Идильшира (ХС) или Солюшен Найна (ДТ), но в каждом DLC их придётся открывать отдельным квестом. Чаще всего они тусят на какой-нибудь рыночной улочке с кучей палаток или в крупных залах с торговцами.</p>
+  <p>Если НПС не доступны, проверьте, выполнили ли вы стартовые квесты <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Inscrutable_Tastes" target="_blank" rel="noopener noreferrer">Inscrutable Tastes</a> и <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Go_West,_Craftsman" target="_blank" rel="noopener noreferrer">Go West, Craftsman</a> в Мор Доне. Как было упомянуто выше, для всех дополнений есть отдельные квесты по разблокировке местных барыг. По дефолту доступны только столичные и Мордоховские.</p>
+
+  <h3>Где взять коллектеблы?</h3>
+  <p>Достать или скрафтить руками (только своими!). Разумеется, вы должны понимать, что в говношмоте это будет тяжело, и желательно иметь какую-нибудь еду или <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Cordial" target="_blank" rel="noopener noreferrer">кордиалы</a>. Качество предметов влияет на их стоимость, и непись не принимает предметы низкого качества (увы, такие только на выброс). «Докрафтить», переделать или как-то улучшить уже готовый итем тоже нельзя.</p>
+  <p>Полный список крафтерских коллектеблов: <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Collectables/Crafted" target="_blank" rel="noopener noreferrer">Collectables/Crafted</a>. Здесь можно выбрать коллектеблы под свой уровень и класс: <a class="inline" href="https://ffxivteamcraft.com/collectables/CRP" target="_blank" rel="noopener noreferrer">Teamcraft</a>. Выбираете джобу, ищете рецепты и крафтите их в игре с помощью макроса или вручную. Проще всего посмотреть список коллектеблов в самой финалке у апрайзера или в крафтерском логе. Макросы берите на сайтах, типа <a class="inline" href="https://ffxivteamcraft.com/rotation-folder/1Kxzi9Ndp5SZuUg5V4k1" target="_blank" rel="noopener noreferrer">Тимкрафта</a> или <a class="inline" href="https://www.ffxivmacro.com/Macros/Crafting" target="_blank" rel="noopener noreferrer">FFXIV Macro</a>. Ресурсы покупаете на ауке или добываете сами. Готовые предметы сдаёте апрайзеру, он оценивает их качество в скрипах.</p>
+  <p>Полный список собирательских: <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Collectables/Gathered" target="_blank" rel="noopener noreferrer">Collectables/Gathered</a>. Меню сбора может показаться страшным, но в <a class="inline" href="https://guides.ffxivteamcraft.com/guide/gathering-collectable-guide" target="_blank" rel="noopener noreferrer">данном гайде</a> всё объяснено в картинках. Если коротко: усиливаете зелёного мужика (у которого 200 коробок) фиолетовым мужиком с глазом и повторяете, пока есть ГП. Этим вы набьёте ноду приличное качество. Тыкайте на мужика с разенганом (150 коробок), если он подсвечивается. Если хотите гэмблить, жмите на рандомного розового мужика (100-300 коробок). Зачем нужны другие мужики — не спрашивайте. Как добьёте качество коробками, копайте через Collect. Сильно качеством не увлекайтесь, а то нод исчезнет до того, как вы его раскопаете. Если осталась 1 попытка, то в любом случае Collect. Можете устроить доп попытку для сбора или повышения качества, если нажмёте на Solid Reason или седого деда. Что-то добыли? Превосходно.</p>
+  <p>Коллекционные рыбы: <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Fishing_Collectables" target="_blank" rel="noopener noreferrer">Fishing Collectables</a>. Рыбачить тяжело, ребят.</p>
+</section>
+
+<section class="section reveal" id="scrips">
+  <p class="section-label">02 / Валюты</p>
+  <h2>Какие скрипы бывают?</h2>
+  <p>Скрипы делятся по двум категориям:</p>
+  <ul>
+    <li>типу (<a class="inline" href="https://ffxivgillionaire.com/collectables-master-recipe-guide" target="_blank" rel="noopener noreferrer">крафтерские</a> или <a class="inline" href="https://ffxivgillionaire.com/collectables-regional-folklore" target="_blank" rel="noopener noreferrer">собирательские</a>);</li>
+    <li>цвету (оранжевые или фиолетовые).</li>
+  </ul>
+  <p>Крафтерские скрипы добываются путём сдачи скрафченных коллектеблов (внезапно!). Крафтите с душой и набиваете максимальное качество (quality) — получаете много скрипов. Крафтите спустя рукава — вообще ничего не получаете. Коллектеблы отличаются по уровню и требуют разных материалов, так что создавать надо или самые высокие по лвлу и брать качеством, или самые простые и брать количеством.</p>
+  <p>Собирательские скрипы добываются так же, но система сбора коллектеблов уже иная — их нужно копать, повышая качество нода. Может показаться, что собирать сложнее, чем крафтить, потому что макросов нет и идёт жесткая привязка к количеству доступных GP. И да, порой оно действительно так.</p>
+  <p>Цвет скрипов лишь показывает, что вы делаете: актуалочку 100 лвла или всё, что уровнем ниже. Оранжевые скрипы за 100 лвл нужны для покупки актуальных предметов на крафт, наживок, 12-й материи, различных токенов. Фиолетовые необходимы для книжек с рецептами, нечётных материй для пентамелда и материалов на релики. Да, даже с 100 уровнем крафтеров и собирателей придётся фармить фиол скрипы.</p>
+</section>
+
+<section class="section reveal" id="farm">
+  <p class="section-label">03 / Практика</p>
+  <h2>Что в итоге делать?</h2>
+  <p><em>Иди работай. (с) Геральт</em></p>
+  <p>Качайте мирные профы и начинайте фармить. Зарабатывать скрипы можно уже во время левелинга, ведь прокачка на коллектеблах максимально понятная и прибыльная.</p>
+  <p>Для быстрого фарма крафтерских фиол скрипов докачайте кулинара и штампуйте <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Rarefied_Sykon_Bavarois" target="_blank" rel="noopener noreferrer">Sykon Bavarois</a> или <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Rarefied_Stuffed_Peppers" target="_blank" rel="noopener noreferrer">Stuffed Peppers</a>. На низких уровнях подойдёт <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Rarefied_Lemonade" target="_blank" rel="noopener noreferrer">Lemonade</a> (80 лвл). Вообще за все предметы ниже 80 лвла дают одинаковое количество валюты, так что ищите самый дешёвый по себестоимости рецепт. Для оранж скрипов — <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Rarefied_Tacos_de_Carne_Asada" target="_blank" rel="noopener noreferrer">Tacos de Carne Asada</a>.</p>
+  <p>Собирательские скрипы проще всего заработать, летая по тайм нодам. Разработайте маршрут, воспользовавшись любым удобным <a class="inline" href="https://www.ffxiv-gathering.com/all.php" target="_blank" rel="noopener noreferrer">трекером</a>. За рыбалку дают больше, но там и степень вовлечённости выше. Разобраться в актуальной ротации поможет <a class="inline" href="https://youtu.be/8Ihd1JNj2Fc" target="_blank" rel="noopener noreferrer">видео инструкция</a>. Существуют гайды от <a class="inline" href="https://guides.ffxivteamcraft.com/guide/scrip-farming-guide" target="_blank" rel="noopener noreferrer">Тимкрафта</a> и от <a class="inline" href="https://www.icy-veins.com/ffxiv/scrip-farming" target="_blank" rel="noopener noreferrer">Айсивейнс</a>, там вы найдёте рабочие варианты.</p>
+  <p>Надоело фармить? Выполняйте еженедельные <a class="inline" href="https://guides.ffxivteamcraft.com/guide/custom-deliveries" target="_blank" rel="noopener noreferrer">кастом деливерис</a>, там тоже отсыпают скрипы. Кастомные доставки открываются у различных неписей после выполнения их квестов. Любителям рыбалки подойдёт океаническая ловля. Чем больше очков заработаете, тем больше скрипов получите. На 100 уровне рыбака дают и фиол, и оранж скрипы.</p>
+</section>
+
+<section class="section reveal" id="profit">
+  <p class="section-label">04 / Profit</p>
+  <h2>В чём профит?</h2>
+  <p>Можно поднять денег на:</p>
+  <ul>
+    <li>материях;</li>
+    <li><a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Mount_Token" target="_blank" rel="noopener noreferrer">маунт токенах</a>;</li>
+    <li>ресах для реликов (если чекать спрос);</li>
+    <li>обычных ресах (если они требуются в актуальных рецептах);</li>
+    <li>наживках;</li>
+    <li>да на чём угодно, что можно толкнуть на ауке.</li>
+  </ul>
+  <p>Самое важное — вы получите доступ ко всем нодам и рецептам, приобретя книжки. Напоминаю, что для покупки <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Specialist_System" target="_blank" rel="noopener noreferrer">камней специалиста</a>, крафтерских <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Crafter%27s_Delineation" target="_blank" rel="noopener noreferrer">делинейшенов</a> и продвинутых <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Crafter%27s_Grace" target="_blank" rel="noopener noreferrer">свитков опыта</a> тоже нужны скрипы. Помимо этого, в магазинах есть фурнитура, музыка, прикольный шмот и т.п.</p>
+</section>
+
+<section class="section reveal" id="no-craft">
+  <p class="section-label">05 / Макросы</p>
+  <h2>НИЧЕГО НЕ ПОЛУЧАЕТСЯ :(</h2>
+  <p>Если функция коллектеблов успешно разблокирована, торговцы найдены и проблем с прокачкой нет, то худшее уже позади. Для успешного крафта нужны шмот, подходящий уровню, еда и соответствующий макрос. Самый простой вариант — прокачаться до 100 уровня и фигачить коллектеблы через Trained Eye, заполняющий качество на максимум. В таком случае даже гир особо не роляет. Пример макро:</p>
+  <div class="macro-card">
+    <div class="macro-head"><span>Trained Eye · простой вариант</span><button class="copy-btn" type="button" data-copy="#macro-casual">Скопировать</button></div>
+    <pre id="macro-casual"><code>/ac "Trained Eye" &lt;wait.3&gt;
+/ac Groundwork &lt;wait.3&gt;
+/ac Groundwork &lt;wait.3&gt;
+/e Готово, ёпты. &lt;se.12&gt;</code></pre>
+  </div>
+  <blockquote>
+    <p>Сколько нужно высших математических образований и в каком колене надо быть потомственной гадалкой, чтобы понять, как работает нормальный крафт? (с) Фольт<br>Достаточно уметь читать и копировать макросы, ы.</p>
+  </blockquote>
+  <p>Нафармив фиол скрипы, можно заняться покупкой актуального шмота и мелдом, и только потом пытаться делать актуальные коллектеблы через макросы того же <a class="inline" href="https://ashe10.home.blog/patch-7-0x-macros/" target="_blank" rel="noopener noreferrer">Ashe10</a>. Он пишет, какие статы нужны для каждого макроса. Дал Бог Trial Synthesis, даст и high quality item. Пример макро:</p>
+  <div class="macro-card">
+    <div class="macro-head"><span>Ashe10 · актуальные коллектеблы</span><button class="copy-btn" type="button" data-copy="#macro-ashe">Скопировать</button></div>
+    <pre id="macro-ashe"><code>/ac "Muscle Memory" &lt;wait.3&gt;
+/ac "Manipulation" &lt;wait.2&gt;
+/ac "Waste Not II" &lt;wait.2&gt;
+/ac "Groundwork" &lt;wait.3&gt;
+/ac "Delicate Synthesis" &lt;wait.3&gt;
+/ac "Final Appraisal" &lt;wait.2&gt;
+/ac "Delicate Synthesis" &lt;wait.3&gt;
+/ac "Preparatory Touch" &lt;wait.3&gt;
+/ac "Preparatory Touch" &lt;wait.3&gt;
+/ac "Innovation" &lt;wait.2&gt;
+/ac "Preparatory Touch" &lt;wait.3&gt;
+/ac "Preparatory Touch" &lt;wait.3&gt;
+/ac "Great Strides" &lt;wait.2&gt;
+/ac "Byregot's Blessing" &lt;wait.3&gt;
+/ac "Groundwork" &lt;wait.3&gt;
+/e Готовы, ёпты &lt;se.9&gt;</code></pre>
+  </div>
+  <div class="note note--field">
+    <p class="note-title">Совет</p>
+    <p>Проще всего упороться в одну джобу и с помощью неё поднять скрипы и одеть другие мирные профы. Рекомендую простые рецепты кулинара с дешёвыми расходниками. Какой-нибудь кожевник на его фоне обойдётся очень дорого, т.к. на кожу высокий ценник.</p>
+  </div>
+</section>
+
+<section class="section reveal" id="gather-fish">
+  <p class="section-label">06 / Сбор и рыбалка</p>
+  <h2>Сбор и рыбалка</h2>
+  <p>Для сбора важно разогнать GP и запастись кордиалами. Существуют ноды, доступные 24/7 (anytime) — на них можно потренировать ротацию и оформить стартовый капитал скрипов. Постоянные ноды дают меньше скрипов, но зато никуда не исчезают. Копать временные ноды по-прежнему выгоднее, т.к. очки GP у вас не резиновые, а на кордиалах есть кулдаун. Если GP всё равно не хватает, то следует сбавить аппетиты и просто собирать на скорость, жмакая по мужикам с коробками чисто для получения приемлемого качества.</p>
+  <div class="image-grid image-grid--3">
+    <figure><img src="/assets/media/collectables/gather-1.webp" alt="Пример меню сбора коллектеблов" loading="lazy" width="743" height="314"><figcaption>Меню сбора · 1</figcaption></figure>
+    <figure><img src="/assets/media/collectables/gather-2.webp" alt="Пример меню сбора коллектеблов" loading="lazy" width="780" height="327"><figcaption>Меню сбора · 2</figcaption></figure>
+    <figure><img src="/assets/media/collectables/gather-3.webp" alt="Пример меню сбора коллектеблов" loading="lazy" width="884" height="391"><figcaption>Меню сбора · 3</figcaption></figure>
+  </div>
+  <p>В случае с рыбалкой дела обстоят интереснее, тут нужны удача и секретные технологии рыбной ловли. Поймав нужную рыбу, используйте Prize Catch для ужирнения следующей рыбы и Identical Cast, чтоб выловить такую же. Даже не пытайтесь даблхукить. При ловле гарпуном надо стриггерить определённый баф, чтобы в следующих кустах заспавнилась коллекционная рыба. Лучше посмотреть <a class="inline" href="https://youtu.be/Ti8shyGJ4CI" target="_blank" rel="noopener noreferrer">видео гайд</a> или поискать другие туториалы на ютубе. А, и не забудьте включить пассивку Collect!</p>
+  <p>Если лень подобным заниматься, помогут кастомки и океаническая рыбалка. Просто не забывайте о еженедельных доставках, и скрипы нафармят сами себя.</p>
+</section>
+
+<section class="section reveal" id="credits">
+  <p class="section-label">07 / Автор</p>
+  <h2>Автор и помощь</h2>
+    <div class="author-grid">
+        <article class="author-card">
+          <img class="author-avatar" src="/assets/media/collectables/author.webp" alt="Аватар MIND DWELLER" width="84" height="96" loading="lazy">
+          <div class="author-body">
+            <p class="author-role">Автор</p>
+            <h3 class="author-name">MIND DWELLER</h3>
+            <p class="author-note">Помянем этого человека</p>
+          </div>
+        </article>
+  </div>
+  <p>Нужна помощь с макросом? <a class="inline" href="https://discord.gg/eqnAdc523p" target="_blank" rel="noopener noreferrer">Попросить макрос</a> в нашем дискорде.</p>
+</section>
+      </article>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="/" aria-label="UFO Database — на главную">
+            <img class="brand-logo" src="/assets/img/logo-ufo.png" alt="" width="46" height="46">
+            <span class="brand-text">
+              <strong>UFO</strong>
+              <small>Database</small>
+            </span>
+          </a>
+          <p>Неофициальный русскоязычный справочник по Final Fantasy XIV. Собрано сообществом UFO с серверов Louisoix, Cerberus, Spriggan, Phantom, Twintania и Zodiark.</p>
+        </div>
+        <div>
+          <p class="footer-title">Гайд</p>
+          <ul class="footer-links">
+            <li><a href="#what">Какие нафиг коллектеблы</a></li>
+            <li><a href="#scrips">Какие скрипы бывают?</a></li>
+            <li><a href="#farm">Что в итоге делать?</a></li>
+            <li><a href="#no-craft">НИЧЕГО НЕ ПОЛУЧАЕТСЯ :(</a></li>
+            <li><a href="#credits">Автор и помощь</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">Сообщество</p>
+          <ul class="footer-links">
+            <li><a href="/">На главную</a></li>
+            <li><a href="/about">О нас</a></li>
+            <li><a href="#top">Наверх ↑</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 UFO Database</span>
+        <a href="#top">Вернуться к началу ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/page.js" defer></script>
+
+</body>
+</html>

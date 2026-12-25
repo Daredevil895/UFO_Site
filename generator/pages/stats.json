@@ -1,0 +1,48 @@
+{
+  "layout": "guide",
+  "slug": "stats",
+  "output": "site-next/stats/index.html",
+  "asset_base": "/assets/",
+  "title": "Показатели игрока — UFO Database",
+  "description": "Ультимативный гайд по статам Final Fantasy XIV: Determination, Critical Hit, Direct Hit, Tenacity и Speed с формулами на 100 уровне.",
+  "eyebrow": "Ультимативный гайд · Player Stats",
+  "heading": "Показатели игрока",
+  "lead": "Гоша, за что ультимативный гайд по статам? Нихрена не понятно, но очень интересно.",
+  "hero_actions": [],
+  "quick": {
+    "title": "Начать с главного",
+    "note": "Основные показатели атаки",
+    "items": [
+      {
+        "href": "#determination",
+        "title": "Determination",
+        "desc": "Решимость"
+      },
+      {
+        "href": "#critical-hit",
+        "title": "Critical Hit",
+        "desc": "Шанс и сила крита"
+      },
+      {
+        "href": "#direct-hit",
+        "title": "Direct Hit",
+        "desc": "Фиксированные +25%"
+      },
+      {
+        "href": "#speed",
+        "title": "Speed",
+        "desc": "Скорость атаки"
+      }
+    ]
+  },
+  "footer_links": [
+    "determination",
+    "critical-hit",
+    "direct-hit",
+    "speed"
+  ],
+  "body": "pages/stats.body.html",
+  "extra_head": "  <link rel=\"stylesheet\" href=\"/assets/katex/katex.min.css\">",
+  "extra_scripts": "  <script src=\"/assets/katex/katex.min.js\" defer></script>\n  <script src=\"/assets/js/math.js\" defer></script>",
+  "og_image": "img/og-default.webp"
+}

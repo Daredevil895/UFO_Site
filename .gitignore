@@ -1,0 +1,10 @@
+target/
+.idea/
+*.iml
+.DS_Store
+
+# Legacy Tilda mirror (not part of the public repository)
+site/
+
+# Internal QA reports
+findings-*.md

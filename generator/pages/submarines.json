@@ -1,0 +1,58 @@
+{
+  "layout": "guide",
+  "slug": "submarines",
+  "output": "site-next/submarines/index.html",
+  "asset_base": "/assets/",
+  "title": "Подлодки — UFO Database",
+  "description": "Гайд по подлодкам и дирижаблям в Final Fantasy XIV: постройка, эксплуатация, маршруты, билды и заработок.",
+  "eyebrow": "Фармим голду вместе с UFO · Подлодки",
+  "heading": "Подлодки и дирижабли",
+  "lead": "Зачем людям ФК: как построить, прокачать и отправить подлодки за стабильным доходом.",
+  "hero": {
+    "image": "media/submarines/hero.webp",
+    "alt": "Мастерская с чертежами подводной лодки и дирижабля",
+    "width": 1600,
+    "height": 432,
+    "aspect": "1600 / 432",
+    "caption": "Workshop · Final Fantasy XIV"
+  },
+  "quick": {
+    "title": "Начать с главного",
+    "note": "Коротко о главном в гайде по подлодкам",
+    "items": [
+      {
+        "href": "#basics",
+        "title": "Это база",
+        "desc": "11 советов по постройке и прокачке"
+      },
+      {
+        "href": "#operation",
+        "title": "Эксплуатация",
+        "desc": "Отправка, сбор лута и ремонт"
+      },
+      {
+        "href": "#routes",
+        "title": "Маршруты",
+        "desc": "Правила клуба подлодок и прокачка"
+      },
+      {
+        "href": "#builds",
+        "title": "Фарм-билды",
+        "desc": "Как читать таблицы и выбирать маршрут"
+      },
+      {
+        "href": "#links",
+        "title": "Полезные ссылки",
+        "desc": "Калькуляторы, таблицы и дискорд"
+      }
+    ]
+  },
+  "footer_links": [
+    "basics",
+    "operation",
+    "routes",
+    "builds"
+  ],
+  "body": "pages/submarines.body.html",
+  "og_image": "media/submarines/hero.webp"
+}

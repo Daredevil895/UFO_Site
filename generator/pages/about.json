@@ -1,0 +1,55 @@
+{
+  "layout": "guide",
+  "slug": "about",
+  "output": "site-next/about/index.html",
+  "asset_base": "/assets/",
+  "favicon": "icons/favicon.ico",
+  "title": "О нас — UFO Database",
+  "description": "Про гильдию UFO: кто мы, где находятся наши дома, чем мы занимаемся и как попасть в наш Discord.",
+  "eyebrow": "Кто мы?",
+  "heading": "О нас",
+  "lead": "Фри компани United Funny Objects из Final Fantasy XIV на дата-центрах Chaos и Light.",
+  "hero_actions": [],
+  "quick": {
+    "title": "Начать с главного",
+    "note": "Коротко о гильдии UFO",
+    "items": [
+      {
+        "href": "#who",
+        "title": "Кто мы?",
+        "desc": "Серверы, склад и гильдейские бафы"
+      },
+      {
+        "href": "#where",
+        "title": "Где мы?",
+        "desc": "Адреса наших домов и что внутри"
+      },
+      {
+        "href": "#why",
+        "title": "Зачем мы?",
+        "desc": "Контент, статики и блайнд проги"
+      },
+      {
+        "href": "#discord",
+        "title": "Discord",
+        "desc": "Куда идти за скриншотами и советами"
+      }
+    ]
+  },
+  "footer_links": [
+    "who",
+    "where",
+    "why",
+    "discord"
+  ],
+  "body": "pages/about.body.html",
+  "og_image": "media/about/hero.webp",
+  "hero": {
+    "image": "media/about/hero.webp",
+    "alt": "Коллаж из мемов, скриншотов и цитат сообщества UFO",
+    "width": 1600,
+    "height": 900,
+    "aspect": "16 / 9",
+    "caption": "Мемы и скриншоты сообщества UFO"
+  }
+}

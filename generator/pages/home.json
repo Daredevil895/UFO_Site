@@ -1,0 +1,55 @@
+{
+  "layout": "home",
+  "slug": "",
+  "canonical": "/",
+  "output": "site-next/index.html",
+  "asset_base": "/assets/",
+  "favicon": "icons/favicon.ico",
+  "title": "UFO Database — партия UFO из Final Fantasy XIV",
+  "description": "Сайт фри компании «UFO»: лучшая свалка нормальной и паранормальной инфы по Final Fantasy XIV.",
+  "theme_color": "#090C14",
+  "eyebrow": "Партия UFO",
+  "heading": "Лучшая свалка нормальной и паранормальной инфы по FFXIV",
+  "lead": "Неофициальный русскоязычный справочник по Final Fantasy XIV от сообщества UFO.",
+  "hero": {
+    "image": "media/home/hero.webp",
+    "alt": "Летающая тарелка освещает лучом света маленького пришельца на фоне звёздного неба",
+    "width": 1600,
+    "height": 900,
+    "aspect": "16 / 9",
+    "caption": "Партия UFO · Final Fantasy XIV"
+  },
+  "meta": [
+    "Louisoix",
+    "Cerberus",
+    "Spriggan",
+    "Phantom",
+    "Twintania",
+    "Zodiark"
+  ],
+  "hero_actions": [
+    {
+      "label": "Вступить к нам",
+      "href": "https://discord.gg/eqnAdc523p",
+      "kind": "primary"
+    },
+    {
+      "label": "Смотреть разделы",
+      "href": "#explore",
+      "kind": "ghost"
+    }
+  ],
+  "og_image": "media/home/hero.webp",
+  "footer_section_title": "Разделы",
+  "footer_links": [
+    "party",
+    "explore",
+    "community",
+    "credits"
+  ],
+  "styles": [
+    "css/pages/home.css"
+  ],
+  "body": "pages/home.body.html",
+  "extra_scripts": "  <script src=\"/assets/js/home-scene.bundle.js\" defer></script>"
+}

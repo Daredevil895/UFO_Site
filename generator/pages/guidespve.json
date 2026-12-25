@@ -1,0 +1,44 @@
+{
+  "layout": "guide",
+  "slug": "guidespve",
+  "output": "site-next/guidespve/index.html",
+  "asset_base": "/assets/",
+  "favicon": "icons/favicon.ico",
+  "title": "ПВЕ: выпрямление рук — UFO Database",
+  "description": "Подборка гайдов для рейдеров и фанатов ПВЕ: боевая система, ротация, механики боссов, статы, ДПС метр и логи FFXIV.",
+  "eyebrow": "Рейдеры UFO",
+  "heading": "Как сбросить клешни и начать дамажить",
+  "lead": "Подборка гайдов для рейдеров и фанатов ПВЕ.",
+  "hero_actions": [],
+  "quick": {
+    "title": "Начать с главного",
+    "note": "Три шага к высокому ДПС",
+    "items": [
+      {
+        "href": "#basics",
+        "title": "Боевая система",
+        "desc": "Слайдкасты, митигейшен и боевые статы"
+      },
+      {
+        "href": "#rotation",
+        "title": "Ротация и механики",
+        "desc": "Кнопки, маркеры боссов и таргетинг"
+      },
+      {
+        "href": "#analysis",
+        "title": "Инструменты и разбор",
+        "desc": "ДПС метр, FF Logs и FFXIV Analysis"
+      }
+    ]
+  },
+  "footer_links": [
+    "basics",
+    "rotation",
+    "analysis"
+  ],
+  "styles": [
+    "css/pages/guidespve.css"
+  ],
+  "body": "pages/guidespve.body.html",
+  "og_image": "img/og-default.webp"
+}

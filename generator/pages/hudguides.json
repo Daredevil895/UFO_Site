@@ -1,0 +1,38 @@
+{
+  "layout": "hub",
+  "slug": "hudguides",
+  "output": "site-next/hudguides/index.html",
+  "asset_base": "/assets/",
+  "favicon": "icons/favicon.ico",
+  "title": "Настройки игры — UFO Database",
+  "description": "Как играть с комфортом: настройка HUD, повышение FPS, Character Configuration и дополнительные советы по Final Fantasy XIV.",
+  "theme_color": "#090C14",
+  "eyebrow": "Механики UFO",
+  "heading": "Как играть с комфортом",
+  "lead": "И чтобы не щипало глазки (♡°▽°♡)",
+  "footer_section_title": "Гайды",
+  "footer_links": [
+    {
+      "label": "HUD для самых маленьких",
+      "href": "#hud-basics"
+    },
+    {
+      "label": "Настройка HUD от Арт Радио",
+      "href": "#hud-art-radio"
+    },
+    {
+      "label": "Повышаем ФПС внутри игры",
+      "href": "#fps"
+    },
+    {
+      "label": "Character Configuration",
+      "href": "#character-config"
+    },
+    {
+      "label": "Дополнительные советы",
+      "href": "#extra-tips"
+    }
+  ],
+  "body": "pages/hudguides.body.html",
+  "og_image": "img/og-default.webp"
+}

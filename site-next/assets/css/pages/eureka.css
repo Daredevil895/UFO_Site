@@ -1,0 +1,21 @@
+/* Page-specific tweaks for /eureka: narrow memes and author cards. */
+
+.article .hub-panel {
+  margin-bottom: 26px;
+}
+
+.eureka-narrow {
+  max-width: 430px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.eureka-medium {
+  max-width: 540px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.eureka-fairy {
+  max-width: 240px;
+}

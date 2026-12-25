@@ -1,0 +1,1120 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Эврика! — UFO Database</title>
+  <meta name="description" content="Полный гайд по Эврике в Final Fantasy XIV: Anemos, Pagos, Pyros и Hydatos, Elemental Level, Magia Board, реликвии, светящаяся броня, логограммы, советы и ответы на вопросы.">
+  <meta name="robots" content="nofollow">
+  <link rel="canonical" href="https://ufo.daredevil895.top/eureka">
+  <meta property="og:title" content="Эврика! — UFO Database">
+  <meta property="og:description" content="Полный гайд по Эврике в Final Fantasy XIV: Anemos, Pagos, Pyros и Hydatos, Elemental Level, Magia Board, реликвии, светящаяся броня, логограммы, советы и ответы на вопросы.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ufo.daredevil895.top/eureka">
+  <meta property="og:image" content="https://ufo.daredevil895.top/assets/media/eureka/hero.webp">
+  <meta name="theme-color" content="#090C14">
+  <link rel="icon" href="/assets/icons/favicon.ico">
+  <link rel="stylesheet" href="/assets/css/fonts.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/theme-journal.css">
+  <link rel="stylesheet" href="/assets/css/theme-journal-dark.css">
+  <link rel="stylesheet" href="/assets/css/pages/eureka.css">
+
+  <script>
+    (function () {
+      var theme = 'light';
+      try {
+        var saved = window.localStorage.getItem('ufo-reading-theme');
+        if (saved === 'dark' || saved === 'light') theme = saved;
+      } catch (e) {}
+      document.documentElement.dataset.theme = theme;
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+</head>
+<body class="theme-journal">
+  <a class="skip-link" href="#content">К содержанию</a>
+  <div class="read-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="UFO Database — на главную">
+        <img class="brand-logo" src="/assets/img/logo-ufo.png" alt="" width="46" height="46">
+        <span class="brand-text">
+          <strong>UFO</strong>
+          <small>Database</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <div class="nav-item" data-nav-item>
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="nav-menu-1">Основы<svg class="nav-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="nav-dropdown nav-dropdown--wide" id="nav-menu-1">
+            <div class="nav-dropdown-inner">
+              <a href="/newbie"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3" /> <path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4" /> <path d="M5 21h14" /></svg></span><span class="nav-label">Советы новичкам</span></a>
+              <a href="/sidequests"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 12h-5" /> <path d="M15 8h-5" /> <path d="M19 17V5a2 2 0 0 0-2-2H4" /> <path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg></span><span class="nav-label">Крутые сайдквесты</span></a>
+              <a href="/craftgathering"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 12-9.373 9.373a1 1 0 0 1-3.001-3L12 9" /> <path d="m18 15 4-4" /> <path d="m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172v-.344a2 2 0 0 0-.586-1.414l-1.657-1.657A6 6 0 0 0 12.516 3H9l1.243 1.243A6 6 0 0 1 12 8.485V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5" /></svg></span><span class="nav-label">Крафт и сбор</span></a>
+              <a href="/grandcompany"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></svg></span><span class="nav-label">Гранд Компани</span></a>
+              <a href="/relics"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 3 8 9l4 13 4-13-2.5-6" /> <path d="M17 3a2 2 0 0 1 1.6.8l3 4a2 2 0 0 1 .013 2.382l-7.99 10.986a2 2 0 0 1-3.247 0l-7.99-10.986A2 2 0 0 1 2.4 7.8l2.998-3.997A2 2 0 0 1 7 3z" /> <path d="M2 9h20" /></svg></span><span class="nav-label">Релики</span></a>
+              <a href="/fashion"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23" /></svg></span><span class="nav-label">Гламуры</span></a>
+              <a href="/minions"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2" /> <circle cx="18" cy="8" r="2" /> <circle cx="20" cy="16" r="2" /> <path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045q-.64-2.065-2.7-2.705A3.5 3.5 0 0 1 5.5 10Z" /></svg></span><span class="nav-label">Миньоны</span></a>
+              <a href="/casino"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="12" height="12" x="2" y="10" rx="2" ry="2" /> <path d="m17.92 14 3.5-3.5a2.24 2.24 0 0 0 0-3l-5-4.92a2.24 2.24 0 0 0-3 0L10 6" /> <path d="M6 18h.01" /> <path d="M10 14h.01" /> <path d="M15 6h.01" /> <path d="M18 9h.01" /></svg></span><span class="nav-label">Казино</span></a>
+              <a href="/treasurehunt"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" /> <path d="M15 5.764v15" /> <path d="M9 3.236v15" /></svg></span><span class="nav-label">Карты сокровищ</span></a>
+              <a href="/housing"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /> <path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg></span><span class="nav-label">Хаусинг</span></a>
+              <a href="/submarines"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v16" /> <path d="m19 13 2-1a9 9 0 0 1-18 0l2 1" /> <path d="M9 11h6" /> <circle cx="12" cy="4" r="2" /></svg></span><span class="nav-label">Подлодки</span></a>
+              <a href="/macro"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19h8" /> <path d="m4 17 6-6-6-6" /></svg></span><span class="nav-label">Макросы</span></a>
+              <a href="/sightseeing"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m10.065 12.493-6.18 1.318a.934.934 0 0 1-1.108-.702l-.537-2.15a1.07 1.07 0 0 1 .691-1.265l13.504-4.44" /> <path d="m13.56 11.747 4.332-.924" /> <path d="m16 21-3.105-6.21" /> <path d="M16.485 5.94a2 2 0 0 1 1.455-2.425l1.09-.272a1 1 0 0 1 1.212.727l1.515 6.06a1 1 0 0 1-.727 1.213l-1.09.272a2 2 0 0 1-2.425-1.455z" /> <path d="m6.158 8.633 1.114 4.456" /> <path d="m8 21 3.105-6.21" /> <circle cx="12" cy="13" r="2" /></svg></span><span class="nav-label">Sightseeing Log</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item is-current" data-nav-item>
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="nav-menu-2">PVE<svg class="nav-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="nav-dropdown nav-dropdown--wide" id="nav-menu-2">
+            <div class="nav-dropdown-inner">
+              <a href="/guidespve"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m13 19 6-6" /> <path d="M14.5 17.5 3.586 6.586A2 2 0 0 1 3 5.172V3h2.172a2 2 0 0 1 1.414.586L17.5 14.5" /> <path d="m14.828 6.172 2.586-2.586A2 2 0 0 1 18.828 3H21v2.172a2 2 0 0 1-.586 1.414l-2.586 2.586" /> <path d="m16 16 4 4" /> <path d="m19 21 2-2" /> <path d="m5 14 4 4" /> <path d="m5 21-2-2" /> <path d="M7.5 16.5 4 20" /></svg></span><span class="nav-label">Выпрямление рук</span></a>
+              <a href="/battlecontent"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /> <circle cx="12" cy="12" r="6" /> <circle cx="12" cy="12" r="2" /></svg></span><span class="nav-label">Энкаунтеры</span></a>
+              <a href="/fates"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /></svg></span><span class="nav-label">Редкие фейты</span></a>
+              <a href="/hunt"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19.07 4.93A10 10 0 0 0 6.99 3.34" /> <path d="M4 6h.01" /> <path d="M2.29 9.62a10 10 0 1 0 19.02-1.27" /> <path d="M16.24 7.76a6 6 0 1 0-8.01 8.91" /> <path d="M12 18h.01" /> <path d="M17.99 11.66a6 6 0 0 1-2.22 5.01" /> <circle cx="12" cy="12" r="2" /> <path d="m13.41 10.59 5.66-5.66" /></svg></span><span class="nav-label">Хант трейны</span></a>
+              <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3530318784" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 21H2" /> <path d="M10 3H7a2 2 0 0 0-2 2v16" /> <path d="M14 12h.01" /> <path d="M19 21V5a2 2 0 0 0-1.675-1.974l-6.163-1.013A1 1 0 0 0 10 3v18a1 1 0 0 0 1.124.992z" /> <path d="M22 21h-3" /></svg></span><span class="nav-label">Дип данжи</span></a>
+              <a href="/eureka" aria-current="page"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12q2.5 2 5 0t5 0 5 0 5 0" /> <path d="M2 19q2.5 2 5 0t5 0 5 0 5 0" /> <path d="M2 5q2.5 2 5 0t5 0 5 0 5 0" /></svg></span><span class="nav-label">Эврика</span></a>
+              <a href="/bozja"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528" /></svg></span><span class="nav-label">Бозжа</span></a>
+              <a href="/occult"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg></span><span class="nav-label">Оккульт Кресент</span></a>
+              <a href="/stats"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2" /> <line x1="8" x2="16" y1="6" y2="6" /> <line x1="16" x2="16" y1="14" y2="18" /> <path d="M16 10h.01" /> <path d="M12 10h.01" /> <path d="M8 10h.01" /> <path d="M12 14h.01" /> <path d="M8 14h.01" /> <path d="M12 18h.01" /> <path d="M8 18h.01" /></svg></span><span class="nav-label">Игровые статы</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item" data-nav-item>
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="nav-menu-3">Ссылки<svg class="nav-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="nav-dropdown nav-dropdown--wide" id="nav-menu-3">
+            <div class="nav-dropdown-inner">
+              <a href="https://universalis.app/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16" /> <path d="m19 9-5 5-4-4-3 3" /></svg></span><span class="nav-label">Обзор цен маркета</span></a>
+              <a href="https://www.garlandtools.org/db/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3" /> <path d="M3 5v14a9 3 0 0 0 18 0V5" /> <path d="M3 12a9 3 0 0 0 18 0" /></svg></span><span class="nav-label">База данных итемов</span></a>
+              <a href="https://faloop.app/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></svg></span><span class="nav-label">Трекер S-ок и фейтов</span></a>
+              <a href="https://ffxivteamcraft.com/currency-spending" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.744 17.736a6 6 0 1 1-7.48-7.48" /> <path d="M15 6h1v4" /> <path d="m6.134 14.768.866-.5 2 3.464" /> <circle cx="16" cy="8" r="6" /></svg></span><span class="nav-label">Куда слить валюту</span></a>
+              <a href="https://ffxivcollect.com/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" /> <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" /> <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" /> <path d="M4 22h16" /> <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" /> <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></svg></span><span class="nav-label">FF Collect</span></a>
+              <a href="https://lalachievements.com/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /> <circle cx="12" cy="8" r="6" /></svg></span><span class="nav-label">Lalachievements</span></a>
+              <a href="https://docs.google.com/spreadsheets/d/1mUyCzlzDmdXMwaSTUgWXtEA45oJNn-iB4_bVM43zf58/edit#gid=2064513493" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="6" x2="10" y1="11" y2="11" /> <line x1="8" x2="8" y1="9" y2="13" /> <line x1="15" x2="15.01" y1="12" y2="12" /> <line x1="18" x2="18.01" y1="10" y2="10" /> <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59l-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258q-.01-.075-.017-.151A4 4 0 0 0 17.32 5" /></svg></span><span class="nav-label">Faux Hollows</span></a>
+              <a href="https://ffxivchocobo.com/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" /> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" /> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" /> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" /> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" /></svg></span><span class="nav-label">Покраска чокобо</span></a>
+              <a href="https://www.fflogs.com/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16" /> <path d="M18 17V9" /> <path d="M13 17V5" /> <path d="M8 17v-3" /></svg></span><span class="nav-label">FF Logs</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item" data-nav-item>
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="nav-menu-4">Сюжет<svg class="nav-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="nav-dropdown nav-dropdown--wide" id="nav-menu-4">
+            <div class="nav-dropdown-inner">
+              <a href="/story"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg></span><span class="nav-label">Перевод и пересказ</span></a>
+              <a href="https://vk.com/@fromfinalfantasyfan" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.086 18.412A2 2 0 0 1 12.67 19H5v-7.672a2 2 0 0 1 .586-1.414L11.75 3.75a6 6 0 1 1 8.49 8.49z" /> <path d="M16 8 2 22" /> <path d="M17.488 15H9" /></svg></span><span class="nav-label">Перевод новелл</span></a>
+              <a href="https://vk.com/@ffxivunite" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18h-5" /> <path d="M18 14h-8" /> <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2" /> <rect width="8" height="4" x="10" y="6" rx="1" /></svg></span><span class="nav-label">Статьи от FFXIV Unite</span></a>
+              <a href="https://vk.com/wall-92596910_2134" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" /></svg></span><span class="nav-label">О драконах</span></a>
+              <a href="https://vk.com/wall-92596910_7806" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></svg></span><span class="nav-label">Рыцари Ишгарда</span></a>
+              <a href="https://vk.com/wall-92596910_5120" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="5" x="2" y="3" rx="1" /> <path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8" /> <path d="M10 12h4" /></svg></span><span class="nav-label">Легаси версия</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item" data-nav-item>
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="nav-menu-5">Теории<svg class="nav-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="nav-dropdown nav-dropdown--wide" id="nav-menu-5">
+            <div class="nav-dropdown-inner">
+              <a href="https://www.reddit.com/r/ffxiv/comments/3n28il/any_good_fantheories_for_ffxiv/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /> <path d="M9 18h6" /> <path d="M10 22h4" /></svg></span><span class="nav-label">Фанатские теории</span></a>
+              <a href="https://www.reddit.com/r/ffxiv/comments/3d9xhu/foreshadowing_or_just_me_over_thinking_it/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" /> <path d="M12 9v6" /> <path d="M16 15v6" /> <path d="M16 3v6" /> <path d="M3 15h18" /> <path d="M3 9h18" /> <path d="M8 15v6" /> <path d="M8 3v6" /></svg></span><span class="nav-label">Пролом 4-ой стены</span></a>
+              <a href="https://www.reddit.com/r/ffxiv/comments/hs0fi5/the_iceberg_of_final_fantasy_14_secrets_and/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4.557 12.585 3.161 3.1a1 1 0 0 0 1.475-.082l1.835-2.248a1 1 0 0 1 1.49-.068l1.407 1.438a1 1 0 0 0 1.347.076l3.821-3.114" /> <path d="M9.895 2.553a1 1 0 0 0-1.777-.021l-.06.135-6 17A1 1 0 0 0 3.001 21h18a1 1 0 0 0 .941-1.336l-5-14a1 1 0 0 0-1.717-.296l-1.208 1.993a1 1 0 0 1-1.752-.067z" /></svg></span><span class="nav-label">Конспирологический айсберг</span></a>
+              <a href="https://www.reddit.com/r/ffxiv/comments/hskzt7/explanation_of_the_terms_in_the_iceberg_of_final/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" /> <path d="M7 11h10" /> <path d="M7 15h6" /> <path d="M7 7h8" /></svg></span><span class="nav-label">Его объяснение</span></a>
+              <a href="https://www.reddit.com/r/FanTheories/comments/23lus8/all_final_fantasy_games_exist_in_a_tightly/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.341 6.484A10 10 0 0 1 10.266 21.85" /> <path d="M3.659 17.516A10 10 0 0 1 13.74 2.152" /> <circle cx="12" cy="12" r="3" /> <circle cx="19" cy="5" r="2" /> <circle cx="5" cy="19" r="2" /></svg></span><span class="nav-label">Мультивселенная FF</span></a>
+              <a href="https://www.reddit.com/r/ffxiv/comments/jmzjtk/the_ffxiv_optimization_iceberg/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v2" /> <path d="M12 2v2" /> <path d="M17 20v2" /> <path d="M17 2v2" /> <path d="M2 12h2" /> <path d="M2 17h2" /> <path d="M2 7h2" /> <path d="M20 12h2" /> <path d="M20 17h2" /> <path d="M20 7h2" /> <path d="M7 20v2" /> <path d="M7 2v2" /> <rect x="4" y="4" width="16" height="16" rx="2" /> <rect x="8" y="8" width="8" height="8" rx="1" /></svg></span><span class="nav-label">Айсберг оптимизации</span></a>
+            </div>
+          </div>
+        </div>
+        <a href="/about">О нас</a>
+        <a href="/">На главную</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="theme-switch" role="group" aria-label="Тема чтения">
+          <button type="button" data-theme-choice="light" aria-pressed="true" aria-label="Светлая тема">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/>
+            </svg>
+            <span class="theme-switch-label">Светлая</span>
+          </button>
+          <button type="button" data-theme-choice="dark" aria-pressed="false" aria-label="Тёмная тема">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"/>
+            </svg>
+            <span class="theme-switch-label">Тёмная</span>
+          </button>
+        </div>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">
+          <span class="menu-toggle-bars" aria-hidden="true"></span>
+          <span>Меню</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильная навигация" hidden>
+      <details class="mobile-group">
+        <summary>Основы</summary>
+        <div class="mobile-subnav">
+          <a href="/newbie"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3" /> <path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4" /> <path d="M5 21h14" /></svg></span><span class="nav-label">Советы новичкам</span></a>
+          <a href="/sidequests"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 12h-5" /> <path d="M15 8h-5" /> <path d="M19 17V5a2 2 0 0 0-2-2H4" /> <path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg></span><span class="nav-label">Крутые сайдквесты</span></a>
+          <a href="/craftgathering"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 12-9.373 9.373a1 1 0 0 1-3.001-3L12 9" /> <path d="m18 15 4-4" /> <path d="m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172v-.344a2 2 0 0 0-.586-1.414l-1.657-1.657A6 6 0 0 0 12.516 3H9l1.243 1.243A6 6 0 0 1 12 8.485V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5" /></svg></span><span class="nav-label">Крафт и сбор</span></a>
+          <a href="/grandcompany"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></svg></span><span class="nav-label">Гранд Компани</span></a>
+          <a href="/relics"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 3 8 9l4 13 4-13-2.5-6" /> <path d="M17 3a2 2 0 0 1 1.6.8l3 4a2 2 0 0 1 .013 2.382l-7.99 10.986a2 2 0 0 1-3.247 0l-7.99-10.986A2 2 0 0 1 2.4 7.8l2.998-3.997A2 2 0 0 1 7 3z" /> <path d="M2 9h20" /></svg></span><span class="nav-label">Релики</span></a>
+          <a href="/fashion"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23" /></svg></span><span class="nav-label">Гламуры</span></a>
+          <a href="/minions"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2" /> <circle cx="18" cy="8" r="2" /> <circle cx="20" cy="16" r="2" /> <path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045q-.64-2.065-2.7-2.705A3.5 3.5 0 0 1 5.5 10Z" /></svg></span><span class="nav-label">Миньоны</span></a>
+          <a href="/casino"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="12" height="12" x="2" y="10" rx="2" ry="2" /> <path d="m17.92 14 3.5-3.5a2.24 2.24 0 0 0 0-3l-5-4.92a2.24 2.24 0 0 0-3 0L10 6" /> <path d="M6 18h.01" /> <path d="M10 14h.01" /> <path d="M15 6h.01" /> <path d="M18 9h.01" /></svg></span><span class="nav-label">Казино</span></a>
+          <a href="/treasurehunt"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" /> <path d="M15 5.764v15" /> <path d="M9 3.236v15" /></svg></span><span class="nav-label">Карты сокровищ</span></a>
+          <a href="/housing"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /> <path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg></span><span class="nav-label">Хаусинг</span></a>
+          <a href="/submarines"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v16" /> <path d="m19 13 2-1a9 9 0 0 1-18 0l2 1" /> <path d="M9 11h6" /> <circle cx="12" cy="4" r="2" /></svg></span><span class="nav-label">Подлодки</span></a>
+          <a href="/macro"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19h8" /> <path d="m4 17 6-6-6-6" /></svg></span><span class="nav-label">Макросы</span></a>
+          <a href="/sightseeing"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m10.065 12.493-6.18 1.318a.934.934 0 0 1-1.108-.702l-.537-2.15a1.07 1.07 0 0 1 .691-1.265l13.504-4.44" /> <path d="m13.56 11.747 4.332-.924" /> <path d="m16 21-3.105-6.21" /> <path d="M16.485 5.94a2 2 0 0 1 1.455-2.425l1.09-.272a1 1 0 0 1 1.212.727l1.515 6.06a1 1 0 0 1-.727 1.213l-1.09.272a2 2 0 0 1-2.425-1.455z" /> <path d="m6.158 8.633 1.114 4.456" /> <path d="m8 21 3.105-6.21" /> <circle cx="12" cy="13" r="2" /></svg></span><span class="nav-label">Sightseeing Log</span></a>
+        </div>
+      </details>
+      <details class="mobile-group">
+        <summary>PVE</summary>
+        <div class="mobile-subnav">
+          <a href="/guidespve"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m13 19 6-6" /> <path d="M14.5 17.5 3.586 6.586A2 2 0 0 1 3 5.172V3h2.172a2 2 0 0 1 1.414.586L17.5 14.5" /> <path d="m14.828 6.172 2.586-2.586A2 2 0 0 1 18.828 3H21v2.172a2 2 0 0 1-.586 1.414l-2.586 2.586" /> <path d="m16 16 4 4" /> <path d="m19 21 2-2" /> <path d="m5 14 4 4" /> <path d="m5 21-2-2" /> <path d="M7.5 16.5 4 20" /></svg></span><span class="nav-label">Выпрямление рук</span></a>
+          <a href="/battlecontent"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /> <circle cx="12" cy="12" r="6" /> <circle cx="12" cy="12" r="2" /></svg></span><span class="nav-label">Энкаунтеры</span></a>
+          <a href="/fates"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /></svg></span><span class="nav-label">Редкие фейты</span></a>
+          <a href="/hunt"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19.07 4.93A10 10 0 0 0 6.99 3.34" /> <path d="M4 6h.01" /> <path d="M2.29 9.62a10 10 0 1 0 19.02-1.27" /> <path d="M16.24 7.76a6 6 0 1 0-8.01 8.91" /> <path d="M12 18h.01" /> <path d="M17.99 11.66a6 6 0 0 1-2.22 5.01" /> <circle cx="12" cy="12" r="2" /> <path d="m13.41 10.59 5.66-5.66" /></svg></span><span class="nav-label">Хант трейны</span></a>
+          <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3530318784" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 21H2" /> <path d="M10 3H7a2 2 0 0 0-2 2v16" /> <path d="M14 12h.01" /> <path d="M19 21V5a2 2 0 0 0-1.675-1.974l-6.163-1.013A1 1 0 0 0 10 3v18a1 1 0 0 0 1.124.992z" /> <path d="M22 21h-3" /></svg></span><span class="nav-label">Дип данжи</span></a>
+          <a href="/eureka" aria-current="page"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12q2.5 2 5 0t5 0 5 0 5 0" /> <path d="M2 19q2.5 2 5 0t5 0 5 0 5 0" /> <path d="M2 5q2.5 2 5 0t5 0 5 0 5 0" /></svg></span><span class="nav-label">Эврика</span></a>
+          <a href="/bozja"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528" /></svg></span><span class="nav-label">Бозжа</span></a>
+          <a href="/occult"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg></span><span class="nav-label">Оккульт Кресент</span></a>
+          <a href="/stats"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2" /> <line x1="8" x2="16" y1="6" y2="6" /> <line x1="16" x2="16" y1="14" y2="18" /> <path d="M16 10h.01" /> <path d="M12 10h.01" /> <path d="M8 10h.01" /> <path d="M12 14h.01" /> <path d="M8 14h.01" /> <path d="M12 18h.01" /> <path d="M8 18h.01" /></svg></span><span class="nav-label">Игровые статы</span></a>
+        </div>
+      </details>
+      <details class="mobile-group">
+        <summary>Ссылки</summary>
+        <div class="mobile-subnav">
+          <a href="https://universalis.app/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16" /> <path d="m19 9-5 5-4-4-3 3" /></svg></span><span class="nav-label">Обзор цен маркета</span></a>
+          <a href="https://www.garlandtools.org/db/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3" /> <path d="M3 5v14a9 3 0 0 0 18 0V5" /> <path d="M3 12a9 3 0 0 0 18 0" /></svg></span><span class="nav-label">База данных итемов</span></a>
+          <a href="https://faloop.app/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></svg></span><span class="nav-label">Трекер S-ок и фейтов</span></a>
+          <a href="https://ffxivteamcraft.com/currency-spending" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.744 17.736a6 6 0 1 1-7.48-7.48" /> <path d="M15 6h1v4" /> <path d="m6.134 14.768.866-.5 2 3.464" /> <circle cx="16" cy="8" r="6" /></svg></span><span class="nav-label">Куда слить валюту</span></a>
+          <a href="https://ffxivcollect.com/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" /> <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" /> <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" /> <path d="M4 22h16" /> <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" /> <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></svg></span><span class="nav-label">FF Collect</span></a>
+          <a href="https://lalachievements.com/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /> <circle cx="12" cy="8" r="6" /></svg></span><span class="nav-label">Lalachievements</span></a>
+          <a href="https://docs.google.com/spreadsheets/d/1mUyCzlzDmdXMwaSTUgWXtEA45oJNn-iB4_bVM43zf58/edit#gid=2064513493" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="6" x2="10" y1="11" y2="11" /> <line x1="8" x2="8" y1="9" y2="13" /> <line x1="15" x2="15.01" y1="12" y2="12" /> <line x1="18" x2="18.01" y1="10" y2="10" /> <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59l-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258q-.01-.075-.017-.151A4 4 0 0 0 17.32 5" /></svg></span><span class="nav-label">Faux Hollows</span></a>
+          <a href="https://ffxivchocobo.com/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" /> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" /> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" /> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" /> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" /></svg></span><span class="nav-label">Покраска чокобо</span></a>
+          <a href="https://www.fflogs.com/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16" /> <path d="M18 17V9" /> <path d="M13 17V5" /> <path d="M8 17v-3" /></svg></span><span class="nav-label">FF Logs</span></a>
+        </div>
+      </details>
+      <details class="mobile-group">
+        <summary>Сюжет</summary>
+        <div class="mobile-subnav">
+          <a href="/story"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg></span><span class="nav-label">Перевод и пересказ</span></a>
+          <a href="https://vk.com/@fromfinalfantasyfan" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.086 18.412A2 2 0 0 1 12.67 19H5v-7.672a2 2 0 0 1 .586-1.414L11.75 3.75a6 6 0 1 1 8.49 8.49z" /> <path d="M16 8 2 22" /> <path d="M17.488 15H9" /></svg></span><span class="nav-label">Перевод новелл</span></a>
+          <a href="https://vk.com/@ffxivunite" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18h-5" /> <path d="M18 14h-8" /> <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2" /> <rect width="8" height="4" x="10" y="6" rx="1" /></svg></span><span class="nav-label">Статьи от FFXIV Unite</span></a>
+          <a href="https://vk.com/wall-92596910_2134" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" /></svg></span><span class="nav-label">О драконах</span></a>
+          <a href="https://vk.com/wall-92596910_7806" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></svg></span><span class="nav-label">Рыцари Ишгарда</span></a>
+          <a href="https://vk.com/wall-92596910_5120" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="5" x="2" y="3" rx="1" /> <path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8" /> <path d="M10 12h4" /></svg></span><span class="nav-label">Легаси версия</span></a>
+        </div>
+      </details>
+      <details class="mobile-group">
+        <summary>Теории</summary>
+        <div class="mobile-subnav">
+          <a href="https://www.reddit.com/r/ffxiv/comments/3n28il/any_good_fantheories_for_ffxiv/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /> <path d="M9 18h6" /> <path d="M10 22h4" /></svg></span><span class="nav-label">Фанатские теории</span></a>
+          <a href="https://www.reddit.com/r/ffxiv/comments/3d9xhu/foreshadowing_or_just_me_over_thinking_it/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" /> <path d="M12 9v6" /> <path d="M16 15v6" /> <path d="M16 3v6" /> <path d="M3 15h18" /> <path d="M3 9h18" /> <path d="M8 15v6" /> <path d="M8 3v6" /></svg></span><span class="nav-label">Пролом 4-ой стены</span></a>
+          <a href="https://www.reddit.com/r/ffxiv/comments/hs0fi5/the_iceberg_of_final_fantasy_14_secrets_and/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4.557 12.585 3.161 3.1a1 1 0 0 0 1.475-.082l1.835-2.248a1 1 0 0 1 1.49-.068l1.407 1.438a1 1 0 0 0 1.347.076l3.821-3.114" /> <path d="M9.895 2.553a1 1 0 0 0-1.777-.021l-.06.135-6 17A1 1 0 0 0 3.001 21h18a1 1 0 0 0 .941-1.336l-5-14a1 1 0 0 0-1.717-.296l-1.208 1.993a1 1 0 0 1-1.752-.067z" /></svg></span><span class="nav-label">Конспирологический айсберг</span></a>
+          <a href="https://www.reddit.com/r/ffxiv/comments/hskzt7/explanation_of_the_terms_in_the_iceberg_of_final/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" /> <path d="M7 11h10" /> <path d="M7 15h6" /> <path d="M7 7h8" /></svg></span><span class="nav-label">Его объяснение</span></a>
+          <a href="https://www.reddit.com/r/FanTheories/comments/23lus8/all_final_fantasy_games_exist_in_a_tightly/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.341 6.484A10 10 0 0 1 10.266 21.85" /> <path d="M3.659 17.516A10 10 0 0 1 13.74 2.152" /> <circle cx="12" cy="12" r="3" /> <circle cx="19" cy="5" r="2" /> <circle cx="5" cy="19" r="2" /></svg></span><span class="nav-label">Мультивселенная FF</span></a>
+          <a href="https://www.reddit.com/r/ffxiv/comments/jmzjtk/the_ffxiv_optimization_iceberg/" class="is-external" target="_blank" rel="noopener noreferrer"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v2" /> <path d="M12 2v2" /> <path d="M17 20v2" /> <path d="M17 2v2" /> <path d="M2 12h2" /> <path d="M2 17h2" /> <path d="M2 7h2" /> <path d="M20 12h2" /> <path d="M20 17h2" /> <path d="M20 7h2" /> <path d="M7 20v2" /> <path d="M7 2v2" /> <rect x="4" y="4" width="16" height="16" rx="2" /> <rect x="8" y="8" width="8" height="8" rx="1" /></svg></span><span class="nav-label">Айсберг оптимизации</span></a>
+        </div>
+      </details>
+      <a href="/about">О нас</a>
+      <a href="/">На главную</a>
+    </nav>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="stars stars--far" data-parallax="0.05"></div>
+        <div class="stars stars--near" data-parallax="0.1"></div>
+        <div class="hero-glow" data-parallax="0.14"></div>
+        <div class="orbit orbit--one" data-parallax="0.07"></div>
+        <div class="orbit orbit--two" data-parallax="0.12"></div>
+      </div>
+
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Фармилы UFO</p>
+          <h1>Эврика!</h1>
+          <p class="hero-lead">Хотите почувствовать дух ММО старой школы с бесконечным гриндом? Желаете получить ништяки, о существовании которых большинство даже не догадывается? Мечтаете о светящейся броне? Тогда этот гайд для вас!</p>
+          <ul class="hero-meta" aria-label="Кратко о странице">
+            <li>4 инстанса</li>
+            <li>Anemos → Hydatos</li>
+            <li>13 разделов</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#what">Читать гайд</a>
+            <a class="btn btn-ghost" href="#quick">Быстрые ссылки</a>
+          </div>
+        </div>
+
+        <figure class="hero-art" data-parallax="0.045">
+          <div class="hero-art-frame">
+            <img src="/assets/media/eureka/hero.webp" alt="Пять персонажей медитируют на светящихся сферах над водой" width="1600" height="709" fetchpriority="high" style="aspect-ratio: 1600 / 709">
+          </div>
+          <figcaption>
+            <span>Anemos · Pagos · Pyros · Hydatos</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="quick-links" id="quick" aria-labelledby="quick-title">
+      <div class="wrap">
+        <div class="quick-head">
+          <p class="section-kicker" id="quick-title">Начать с главного</p>
+          <p class="quick-note">Шесть коротких переходов по гайду</p>
+        </div>
+        <div class="quick-grid">
+          <a class="quick-card" href="#what">
+            <span class="quick-num">01</span>
+            <strong>Что такое Эврика?</strong>
+            <span class="quick-desc">Четыре инстанса и точка входа</span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="#basics">
+            <span class="quick-num">02</span>
+            <strong>Базовые знания</strong>
+            <span class="quick-desc">Правила группы, уровни и фейты</span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="#anemos">
+            <span class="quick-num">03</span>
+            <strong>Anemos</strong>
+            <span class="quick-desc">Первая зона, релик и маунт</span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="#pyros">
+            <span class="quick-num">04</span>
+            <strong>Pyros</strong>
+            <span class="quick-desc">Логос-экшены, рефлект и билды</span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="#hydatos">
+            <span class="quick-num">05</span>
+            <strong>Hydatos</strong>
+            <span class="quick-desc">Светящаяся броня и Арсенал</span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="#faq">
+            <span class="quick-num">06</span>
+            <strong>Вопросы и ответы</strong>
+            <span class="quick-desc">Кулдауны, погода и награды</span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+    <div class="wrap article-layout">
+      <aside class="toc" aria-label="Содержание гайда">
+        <p class="toc-title">Содержание</p>
+        <ol>
+          <li><a href="#what">Что такое Эврика?</a></li>
+          <li><a href="#resources">Быстрые ссылки</a></li>
+          <li><a href="#basics">Базовые знания</a></li>
+          <li><a href="#level">Elemental Level</a></li>
+          <li><a href="#magia">Magia Board и макросы</a></li>
+          <li><a href="#tips">Советы</a></li>
+          <li><a href="#anemos">Anemos</a></li>
+          <li><a href="#pagos">Pagos</a></li>
+          <li><a href="#pyros">Pyros</a></li>
+          <li><a href="#hydatos">Hydatos</a></li>
+          <li><a href="#final">Арсенал и финал</a></li>
+          <li><a href="#faq">Вопросы и ответы</a></li>
+          <li><a href="#credits">Авторы</a></li>
+        </ol>
+      </aside>
+
+      <article class="article">
+        <details class="mobile-toc">
+          <summary>Содержание гайда</summary>
+          <ol>
+            <li><a href="#what">Что такое Эврика?</a></li>
+            <li><a href="#resources">Быстрые ссылки</a></li>
+            <li><a href="#basics">Базовые знания</a></li>
+            <li><a href="#level">Elemental Level</a></li>
+            <li><a href="#magia">Magia Board и макросы</a></li>
+            <li><a href="#tips">Советы</a></li>
+            <li><a href="#anemos">Anemos</a></li>
+            <li><a href="#pagos">Pagos</a></li>
+            <li><a href="#pyros">Pyros</a></li>
+            <li><a href="#hydatos">Hydatos</a></li>
+            <li><a href="#final">Арсенал и финал</a></li>
+            <li><a href="#faq">Вопросы и ответы</a></li>
+            <li><a href="#credits">Авторы</a></li>
+          </ol>
+        </details>
+
+<section class="section reveal" id="what">
+  <p class="section-label">01 / Введение</p>
+  <h2>Что такое Эврика?</h2>
+  <p class="lead has-dropcap">Эврика — это 4 инстанса, связанных единой сюжетной линией: Anemos, Pagos, Pyros и Hydatos. Первый инстанс открывается после прохождения 4.0 MSQ Stormblood по квесту «<a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/And_We_Shall_Call_It_Eureka" target="_blank" rel="noopener noreferrer">And We Shall Call It Eureka</a>» в Rhalgr's Reach (X:9.8; Y:12.5). Вход в Эврику расположен в Kugane у NPC Rodney (X:8.5; Y:14.2), ближайший телепорт — Pier#1. Группу можно собрать внутри инстанса или сразу зайти пачкой.</p>
+  <p>В Эврике вас ждут гринд, скрытые квесты, дополнительные способности (помимо ваших классовых), необычные монстры, гигантский альянс-рейд и другие приколы. Здесь также создаются <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Eurekan_Weapons" target="_blank" rel="noopener noreferrer">реликтовое оружие</a> и <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Eurekan_Armor" target="_blank" rel="noopener noreferrer">сет светящейся брони</a>. Список всего лута можно посмотреть <a class="inline" href="https://docs.google.com/spreadsheets/d/1K7fzYfshRoUug2G9NgFn6St_cfODsqt9Sk8yaVVd4HA/edit?gid=847137867#gid=847137867" target="_blank" rel="noopener noreferrer">здесь</a>. Ответы на самые популярные вопросы находятся <a class="inline" href="#faq">внизу</a>.</p>
+
+  <div class="zone-strip" role="list" aria-label="Зоны Эврики и максимальные уровни">
+    <div class="zone" role="listitem">
+      <span>Зона I</span>
+      <strong>Anemos</strong>
+      <em>до 20 уровня</em>
+    </div>
+    <div class="zone" role="listitem">
+      <span>Зона II</span>
+      <strong>Pagos</strong>
+      <em>до 35 уровня</em>
+    </div>
+    <div class="zone" role="listitem">
+      <span>Зона III</span>
+      <strong>Pyros</strong>
+      <em>до 50 уровня</em>
+    </div>
+    <div class="zone" role="listitem">
+      <span>Зона IV</span>
+      <strong>Hydatos</strong>
+      <em>до 60 уровня</em>
+    </div>
+  </div>
+
+  <div class="image-grid">
+    <figure>
+      <img src="/assets/media/eureka/first-time-meme.webp" alt="Мем «Going into Eureka for the first time be like»: персонажи убегают от гигантских монстров" width="800" height="541" loading="lazy">
+      <figcaption>Первый заход в Эврику — примерно так.</figcaption>
+    </figure>
+    <figure>
+      <img src="/assets/media/eureka/armor-sets.webp" alt="Четыре светящихся комплекта брони из Эврики" width="1600" height="708" loading="lazy">
+      <figcaption>Сеты светящейся брони — главная цель долгого фарма.</figcaption>
+    </figure>
+  </div>
+
+  <div class="video-embed">
+    <iframe src="https://www.youtube.com/embed/ddSph13LecE" title="Видеогайд по Эврике" loading="lazy" allowfullscreen></iframe>
+  </div>
+</section>
+
+<section class="section reveal" id="resources">
+  <p class="section-label">02 / Навигация</p>
+  <h2>Быстрые ссылки</h2>
+  <p>Главные внешние ресурсы, памятка и быстрые переходы к разделам гайда.</p>
+  <div class="hub-panel">
+    <a class="hub-row" href="https://ffxiv-eureka.com/" target="_blank" rel="noopener noreferrer">
+      <span class="hub-row-main"><span class="hub-row-num">01</span><span class="hub-row-title">Eureka Tracker</span></span>
+      <span class="hub-row-side"><span class="hub-row-arrow" aria-hidden="true">↗</span></span>
+    </a>
+    <a class="hub-row" href="https://ffxiv-eureka.com/logograms" target="_blank" rel="noopener noreferrer">
+      <span class="hub-row-main"><span class="hub-row-num">02</span><span class="hub-row-title">Logos Actions</span></span>
+      <span class="hub-row-side"><span class="hub-row-arrow" aria-hidden="true">↗</span></span>
+    </a>
+    <a class="hub-row" href="https://ffxiv.consolegameswiki.com/wiki/Eurekan_Weapons" target="_blank" rel="noopener noreferrer">
+      <span class="hub-row-main"><span class="hub-row-num">03</span><span class="hub-row-title">Eurekan Relics</span></span>
+      <span class="hub-row-side"><span class="hub-row-arrow" aria-hidden="true">↗</span></span>
+    </a>
+    <a class="hub-row" href="/assets/media/eureka/cheat-sheet.webp">
+      <span class="hub-row-main"><span class="hub-row-num">04</span><span class="hub-row-title">Всратая памятка</span></span>
+      <span class="hub-row-side"><span class="hub-row-arrow" aria-hidden="true">↗</span></span>
+    </a>
+    <a class="hub-row" href="#anemos">
+      <span class="hub-row-main"><span class="hub-row-num">05</span><span class="hub-row-title">Anemos ↓</span></span>
+      <span class="hub-row-side"><span class="hub-row-arrow" aria-hidden="true">↓</span></span>
+    </a>
+    <a class="hub-row" href="#pagos">
+      <span class="hub-row-main"><span class="hub-row-num">06</span><span class="hub-row-title">Pagos ↓</span></span>
+      <span class="hub-row-side"><span class="hub-row-arrow" aria-hidden="true">↓</span></span>
+    </a>
+    <a class="hub-row" href="#pyros">
+      <span class="hub-row-main"><span class="hub-row-num">07</span><span class="hub-row-title">Pyros ↓</span></span>
+      <span class="hub-row-side"><span class="hub-row-arrow" aria-hidden="true">↓</span></span>
+    </a>
+    <a class="hub-row" href="#hydatos">
+      <span class="hub-row-main"><span class="hub-row-num">08</span><span class="hub-row-title">Hydatos ↓</span></span>
+      <span class="hub-row-side"><span class="hub-row-arrow" aria-hidden="true">↓</span></span>
+    </a>
+    <a class="hub-row" href="#faq">
+      <span class="hub-row-main"><span class="hub-row-num">09</span><span class="hub-row-title">Вопросы и ответы</span></span>
+      <span class="hub-row-side"><span class="hub-row-arrow" aria-hidden="true">↓</span></span>
+    </a>
+  </div>
+</section>
+
+<section class="section reveal" id="basics">
+  <p class="section-label">03 / Перед стартом</p>
+  <h2>Базовые знания</h2>
+  <p>Десять правил, которые лучше запомнить до первого входа в инстанс.</p>
+  <ol class="facts-list">
+    <li>При входе группой вся пати должна находиться в Кугане.</li>
+    <li>Предметы для релика и шмоток можно фармить кем угодно.</li>
+    <li>Elemental Level привязан к самому персонажу — классы можно менять по мере необходимости.</li>
+    <li>В отличие от Бозжи, в Эврике нельзя качать классы: весь получаемый опыт влияет только на Elemental Level внутри Эврики.</li>
+    <li>PT — Pull Time, время пула фейта. Обычно пулят в 27 минут, на дата-центре Лайт — в 25 минут.</li>
+    <li>Чтобы получить лут с фейта, ваш уровень должен соответствовать уровню фейта или быть меньше на 1.</li>
+    <li>Максимально допустимая разница в уровнях между членами группы — 8; при 9+ новички не будут получать опыт.</li>
+    <li>То же самое с опытом фейтов — разница не больше 8 уровней.</li>
+    <li>Самые выгодные мобы для быстрого кача — те, что выше вас на 6 уровней.</li>
+    <li>Чтобы отправить координаты фейта или трупа в чат, кликните правой кнопкой мыши + Ctrl по карте — в чате появится флажок.</li>
+  </ol>
+</section>
+
+<section class="section reveal" id="level">
+  <p class="section-label">04 / Прокачка</p>
+  <h2>Elemental Level</h2>
+  <div class="level-grid">
+    <div class="level-copy">
+      <p>В Эврике боевая система завязана на стихийном взаимодействии, поэтому внутри инстанса действует уникальная система прокачки — элементальная. Elemental Level можно поднять:</p>
+      <ul>
+        <li>убийством мобов, внезапно;</li>
+        <li>выполнением еженедельных заданий на убийство в Challenge Log (одолеть 30/60 мобов разных стихий, одолеть 10/20 погодных спрайтов, одолеть 20/40 ночных Ashkin-мобов);</li>
+        <li>убийством NM'ов (Notorious Monster), иначе говоря, фармом босс-фейтов. Фейты — основной способ прокачки и добычи кристаллов в Эврике. Если ваш EL сильно ниже уровня текущего NM'а (на 3 и ниже), вам дадут гораздо меньше опыта. Лут дают только при таком же уровне или на 1 ниже.</li>
+      </ul>
+    </div>
+    <figure class="article-figure figure-plate level-figure">
+      <img src="/assets/media/eureka/wheel.webp" alt="Схема стихийных взаимодействий: Wind, Fire, Ice и Lightning, Earth, Water" width="530" height="280" loading="lazy">
+      <figcaption>Стихийные связи: атакуйте мобов противоположной стихией.</figcaption>
+    </figure>
+  </div>
+
+  <p>Спавнятся NM'ы после многократного убийства определённых мобов, но иногда есть дополнительные условия: необычная погода (например, Pazuzu появляется только в Gales) или ночное время суток (когда мобы доступны только ночью). Мобов можно убивать заранее, даже если условия для спавна неподходящие — босс появится сразу, как прокнет нужная погода. Игроки часто собирают ЛФГ для пре-фарма, так как некоторые мобы очень жирные и долго убиваются. Количество мобов, необходимое для спавна, известно только Аллаху, но важно не отчаиваться и продолжать долбить. Повторно NM'а можно вызвать только через 2 часа реального времени, поэтому внутри коммунити был создан удобный <a class="inline" href="https://ffxiv-eureka.com" target="_blank" rel="noopener noreferrer">сайт для отслеживания спавна фейтов</a>. Не стесняйтесь при входе в инстанс попросить в <code class="inline-code">/shout</code> трекер текущей локации. Вот <a class="inline" href="https://imgur.com/a/how-to-use-eureka-tracker-8Dk1PSn" target="_blank" rel="noopener noreferrer">инструкция по эксплуатации трекера</a>.</p>
+  <p>Если трекера нет и непонятно, доступен ли босс, можно зафармить мобов в достаточном количестве (50–100 штук) и пойти заниматься своими делами. Босс появится сам по себе, когда откроется его окно. Разумеется, его не должны блокировать другие фейты или погодные условия.</p>
+  <p>Погодные спрайты для Challenge Log появляются в погоду, соответствующую их стихии: ледяные — в снег, водяные — в дождь, ветряные — в бурю и т. д. Вот пример <a class="inline" href="/assets/media/eureka/anemos-elementals.webp">карты Анемоса</a>, где точки спавна элементалей отмечены разными цветами, зависящими от состояния атмосферы. Они не нападают первыми, но реагируют на магию, поэтому кастерам следует быть осторожнее.</p>
+  <p>Ashkin-мобы (aka мертвецы, зомби, ночники и т. д.) появляются в тёмное время суток — с 6 вечера до 6 утра по эорзейскому времени. Их мало, они долго возрождаются и обычно бродят среди простых монстров, из-за чего фарм может показаться муторным. Ашкины нужны для спавна таких боссов, как Bombadeel или Fafnir. Интересен тот факт, что мертвецы агрятся на кровь, т. е. реагируют на персонажей с низким уровнем здоровья.</p>
+
+  <div class="image-grid">
+    <figure>
+      <img src="/assets/media/eureka/elemental-ui.webp" alt="Интерфейс Elemental Level и стихийных показателей в Эврике" width="530" height="300" loading="lazy">
+      <figcaption>Elemental Level, Elemental EXP и стихийные показатели персонажа.</figcaption>
+    </figure>
+    <figure>
+      <img src="/assets/media/eureka/chain-10.webp" alt="Игровой интерфейс с бонусом Chain #10" width="300" height="300" loading="lazy">
+      <figcaption>Цепочка убийств: каждые пять мобов дают дополнительный бонус.</figcaption>
+    </figure>
+  </div>
+
+  <p>Простое убийство полчищ мобов вашего уровня вне лога — наименее эффективный способ прокачки и хорошо работает только в начале. Количество опыта даётся небольшое, хоть и существует система цепочки убийств (вплоть до 30 мобов подряд) с получением дополнительного опыта и наград за мобов в зависимости от локации: Anemos — кристаллы, Pagos — увеличение Eurekan Kettle, Pyros и Hydatos — логограммы для скиллов. Ашкины и спрайты накидывают больше опыта, поэтому включайте их в цепочку.</p>
+  <p>Качаться через мобов нужно только тогда, когда у вас есть группа с танком или пожилой товарищ, и вы можете собирать паки из монстров, превосходящих вас на 6 уровней.</p>
+  <p>Эта и другая информация есть в <a class="inline" href="https://eurekan-academy.fandom.com/wiki/Solo_Leveling" target="_blank" rel="noopener noreferrer">соло левелинг гайде</a> от Eurekan Academy.</p>
+</section>
+
+<section class="section reveal" id="magia">
+  <p class="section-label">05 / Механика</p>
+  <h2>Magia Board и макросы</h2>
+  <p>Magia Board — доска с системой стихийных бонусов, дающая дополнительный урон по мобам противоположной стихии и повышающая защиту от мобов с такой же стихией. Бонус зависит от количества вставленных магицитов — специальных кристаллов. Магициты для доски мы получаем по мере прохождения квестовой линейки Анемоса, всего их пять. Дополнительные два можно купить за редкие материалы с фейтов Пироса и Хидатоса, но в одну стихию можно вставить только 5 штук. Кристаллы за фейты — это опциональная подушка безопасности: у вас всегда будет 2 кристалла в защите, пока основные 5 используются для атаки.</p>
+  <div class="formula-block">1 магицит = +10% · 5 магицитов = +50% урона или митигейта</div>
+
+  <p>Как пользоваться доской? Очень просто: щёлкаете по полоске HP моба правой кнопкой мыши и выбираете <strong>Set Magia Board to Offensive</strong> (чтобы повысить урон) или <strong>Defensive</strong> (чтобы увеличить защиту). Доска крутится автоматически и даёт прирост к нужному атрибуту. Таких «круток» всего 5. Крутки восстанавливаются постепенно или все разом, если вы нажмёте на <strong>Magia Melder</strong> на базе.</p>
+  <p>Доску можно крутить вручную, щёлкая по ней мышкой, либо с помощью специальных макросов:</p>
+  <div class="macro-card">
+    <div class="macro-head">
+      <span>Макросы доски</span>
+      <button class="copy-btn" type="button" data-copy="#magia-commands">Скопировать</button>
+    </div>
+    <pre id="magia-commands"><code>/magiaattack
+/magiadefense
+/magiaauto
+/magiaauto attack
+/magiaauto defense
+/magiaauto off</code></pre>
+  </div>
+  <ul>
+    <li><code class="inline-code">/magiaattack</code> — команда Set Magia Board to Offensive (цель должна быть взята в таргет).</li>
+    <li><code class="inline-code">/magiadefense</code> — команда Set Magia Board to Defensive.</li>
+    <li><code class="inline-code">/magiaauto</code> — автоматический подбор стихии при взятии моба в таргет (только не тыкайте на всех мобов подряд, быстро останетесь без прокруток).</li>
+    <li><code class="inline-code">/magiaauto attack</code> — режим атаки.</li>
+    <li><code class="inline-code">/magiaauto defense</code> — режим защиты.</li>
+    <li><code class="inline-code">/magiaauto off</code> — отключить автопрокрутку.</li>
+  </ul>
+
+  <div class="note note--field">
+    <p class="note-title">Полевая заметка</p>
+    <p>Все 5 кристаллов лучше поместить в одну стихию. Танкам можно немного пошаманить и, например, оставить часть в защите, ориентируясь на стихию в режиме атаки. Подбирайте положение кристаллов под один режим доски, так как при попытке уйти в деф часть кристаллов, конечно, скопируют стихию моба, но остальные уедут дальше по кругу в совершенно иную степь и не дадут никакого бонуса.</p>
+  </div>
+
+  <blockquote>
+    <p>Ползёт по Эврике микота. Целую неделю фармил, не спал и не ел. В предсмертной агонии микота из последних сил шепчет:</p>
+    <p>— Конец мне, конец...</p>
+    <p>Тут же, как в сказке, появляется добрая фея и ласково спрашивает:</p>
+    <p>— Тебе какой?</p>
+  </blockquote>
+  <figure class="article-figure eureka-fairy eureka-narrow">
+    <img src="/assets/media/eureka/anemos-fairy.webp" alt="Светящаяся зелёная фея из Анемоса" width="230" height="262" loading="lazy">
+  </figure>
+</section>
+
+<section class="section reveal" id="tips">
+  <p class="section-label">06 / Практика</p>
+  <h2>Советы</h2>
+  <p>Девять привычек, которые заметно ускоряют прокачку и берегут нервы.</p>
+  <div class="tips-grid">
+    <article class="tip-card">
+      <span class="tip-num">01</span>
+      <h3>Покупайте банки Potion of Harmony на аукционе</h3>
+      <p>Они увеличивают получаемый Elemental опыт на 10% в течение 60/90 минут.</p>
+    </article>
+    <article class="tip-card">
+      <span class="tip-num">02</span>
+      <h3>Ищите феечку</h3>
+      <p>Феечка даёт баф на опыт, урон и автореген на целый час. Не забудьте скинуть координаты феи в чат (ПКМ + Ctrl).</p>
+    </article>
+    <article class="tip-card">
+      <span class="tip-num">03</span>
+      <h3>Держите Eurekan Potion наготове</h3>
+      <p>Специальные банки дают реген на 40 секунд при рекасте в 45 секунд, что гораздо лучше обычных банок на HP.</p>
+    </article>
+    <article class="tip-card">
+      <span class="tip-num">04</span>
+      <h3>Пользуйтесь Magia Board</h3>
+      <p>Не забывайте крутить доску, чтобы наносить больше урона и усиливать защиту в критические моменты.</p>
+    </article>
+    <article class="tip-card">
+      <span class="tip-num">05</span>
+      <h3>Следите за Chain-бонусами</h3>
+      <p>Если решили мочить мобов, убивайте тех, кто запускает цепочку, и старайтесь довести её до 30. Каждые 5 убийств срабатывает экстра-бонус, поэтому добивайте особо жирных мобов / спрайтов / ашкинов на 5, 10, 15 и т. д.</p>
+    </article>
+    <article class="tip-card">
+      <span class="tip-num">06</span>
+      <h3>Приоденьтесь</h3>
+      <p>Если решили застрять в Эврике надолго, добудьте на маркетборде 2 <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Cryptic_Seal" target="_blank" rel="noopener noreferrer">Cryptic Seal</a> (если играете на классе с физ. уроном) или 3 <a class="inline" href="https://ffxiv.consolegameswiki.com/mediawiki/index.php?search=Damascene%20Cloth&amp;title=Special%3ASearch" target="_blank" rel="noopener noreferrer">Damascene Cloth</a> (если вы кастер). Затем обменяйте их на броню у NPC в Кугане — Nostalgic Fellow (X:7.8; Y:14.3). В ней есть Elemental Bonus, который неплохо бустит дамаг и защиту. P. S. Данные предметы падают в Baldesion Arsenal, поэтому для новичка они доступны только на аукционе.</p>
+    </article>
+    <article class="tip-card">
+      <span class="tip-num">07</span>
+      <h3>В случае смерти не вставайте сами</h3>
+      <p>Ждите, пока вас кто-то реснет. Вы можете потерять много опыта и понизить свой EL, если встанете на базе. Кричите в <code class="inline-code">/shout</code> свои координаты с просьбой о воскрешении.</p>
+    </article>
+    <article class="tip-card">
+      <span class="tip-num">08</span>
+      <h3>Не спешите в новую локацию</h3>
+      <p>Если вы прокачались до максимального уровня данной локации (Anemos — 20, Pagos — 35, Pyros — 50), не торопитесь уходить с острова. Качните ещё пару уровней, тогда стартовать в следующей локации будет гораздо легче.</p>
+    </article>
+    <article class="tip-card">
+      <span class="tip-num">09</span>
+      <h3>Не пульте боссов без указания таймера</h3>
+      <p>Местный этикет гласит, что призывателям следует подождать остальных игроков. Геймеры стекаются на фейты со всех уголков Эврики и физически не могут добежать за пару секунд.</p>
+    </article>
+  </div>
+
+  <figure class="article-figure eureka-narrow">
+    <img src="/assets/media/eureka/pull-meme.webp" alt="Мем «For 5 minutes, can you not pull the bosses after they spawn?» с таблицами" width="1000" height="1123" loading="lazy">
+    <figcaption>Тот самый этикет: дайте людям добежать до фейта.</figcaption>
+  </figure>
+</section>
+
+<section class="section reveal" id="anemos">
+  <p class="section-label">07 / Зона I</p>
+  <h2>Anemos</h2>
+  <p>Первая зона Эврики: карта, сюжетные квесты, левелинг, дроп и релик.</p>
+  <div class="hub-panel">
+    <a class="hub-row" href="/assets/media/eureka/anemos-map.webp">
+      <span class="hub-row-main"><span class="hub-row-num">01</span><span class="hub-row-title">Карта Анемоса</span></span>
+      <span class="hub-row-side"><span class="hub-row-arrow" aria-hidden="true">↗</span></span>
+    </a>
+    <a class="hub-row" href="https://www.ffxiv-interactive-eureka-maps.com/#/anemos" target="_blank" rel="noopener noreferrer">
+      <span class="hub-row-main"><span class="hub-row-num">02</span><span class="hub-row-title">Интерактивная карта для поиска мобов</span></span>
+      <span class="hub-row-side"><span class="hub-row-arrow" aria-hidden="true">↗</span></span>
+    </a>
+    <a class="hub-row" href="https://ffxiv.consolegameswiki.com/wiki/Eureka_Anemos_FATEs" target="_blank" rel="noopener noreferrer">
+      <span class="hub-row-main"><span class="hub-row-num">03</span><span class="hub-row-title">Список фейтов</span></span>
+      <span class="hub-row-side"><span class="hub-row-arrow" aria-hidden="true">↗</span></span>
+    </a>
+  </div>
+
+  <h3>Сюжетные квесты</h3>
+  <p>Все квесты нужно принимать и сдавать на базе. Квесты не фиксируются в журнале и не отмечаются на карте, поэтому внимательно следите за тем, какой уровень квеста выполняете. Если забыли, на чём остановились, поговорите с Krile и попытайтесь восстановить картину событий.</p>
+  <ul>
+    <li><strong>1 уровень:</strong> Достаньте один Protean Crystal и отнесите его Krile. Его можно выбить с монстров 1 уровня.</li>
+    <li><strong>3 уровень:</strong> Отправляйтесь по координатам (X:13.5; Y:20.2) и взаимодействуйте с Confluence.</li>
+    <li><strong>5 уровень:</strong> Отыщите Confluence (X:24.4; Y:23.1).</li>
+    <li><strong>13 уровень:</strong> Проверьте очередное возмущение эфира по координатам (X:20.9; Y:13).</li>
+    <li><strong>17 уровень:</strong> Найдите место по координатам (X:32.8; Y:18.3), затем достаньте 99 Anemos Crystal и отдайте их в Aethernet Relay (X:25.5; Y:16.1).</li>
+  </ul>
+  <p>Телепорты (Windtorn Cabin и Abandoned Laboratory) открываются на 9 уровне.</p>
+  <p>Квесты необходимы для прогрессии внутри Эврики и получения камней в магическую доску, так что их выполнение обязательно. Имейте в виду, что лала любит посылать в самую задницу мира, где плотничком обитают высокоуровневые мобы. Будьте осторожны!</p>
+
+  <h3>Левелинг</h3>
+  <p>Убивайте мобов своего уровня или выше, чтобы получать chain-бонус. Максимально профитная разница — 6 лвлов. Старайтесь фокусить тех мобов, которые спавнят Notorious Monsters (уровень фейта на 5 уровней ниже мобов, которые его призывают) или засчитываются в Challenge Log. Стихийные монстры должны быть не ниже вас на 2 уровня, а ашкины и спрайты — такого же уровня или выше. Следите за тем, чтобы на вас всегда висели бафы феи и Potion of Harmony. Координаты фей можно посмотреть на <a class="inline" href="/assets/media/eureka/anemos-fairies.webp">этой карте</a>.</p>
+  <div class="note note--field">
+    <p class="note-title">Не пропускайте фейты!</p>
+    <p>Как только возьмёте 12 уровень, зовите своих перекаченных друзей 20 уровня. Разница между вами будет всего 8 лвлов, и вы сможете бегать вместе.</p>
+  </div>
+
+  <h3>Что интересного по дропу?</h3>
+  <p>С фейтовых сундуков <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Anemos_Lockbox" target="_blank" rel="noopener noreferrer">Anemos Lockbox</a> можно выбить маунта <a class="inline" href="https://ffxiv.gamerescape.com/wiki/Tyrannosaur_Horn" target="_blank" rel="noopener noreferrer">Тираннозавра</a>, <a class="inline" href="https://ffxiv.gamerescape.com/wiki/Red_Mage_Barding" target="_blank" rel="noopener noreferrer">Redmage бардинг</a> на чокобо, несколько миньонов и свитков с музыкой. С фейта «<a class="inline" href="https://ffxiv.gamerescape.com/wiki/The_Shadow_over_Anemos" target="_blank" rel="noopener noreferrer">The Shadow over Anemos</a>» падает <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/The_Prince_of_Anemos%20" target="_blank" rel="noopener noreferrer">миньон-осьминожка</a>, c «<a class="inline" href="https://ffxiv.gamerescape.com/wiki/The_Swarm_Never_Sets" target="_blank" rel="noopener noreferrer">The Swarm Never Sets</a>» — красивая <a class="inline" href="https://ffxiv.gamerescape.com/wiki/Emperor_Hairpin" target="_blank" rel="noopener noreferrer">заколка</a>, c «<a class="inline" href="https://ffxiv.gamerescape.com/wiki/Short_Serket_2" target="_blank" rel="noopener noreferrer">Short Serket 2</a>» — <a class="inline" href="https://ffxiv.gamerescape.com/wiki/Scorpion_Harness" target="_blank" rel="noopener noreferrer">броня Скорпиона из МК</a> и <a class="inline" href="https://ffxiv.gamerescape.com/wiki/Wind-up_Mithra" target="_blank" rel="noopener noreferrer">миньон</a>, с фейта «<a class="inline" href="https://ffxiv.gamerescape.com/wiki/Simurghasbord" target="_blank" rel="noopener noreferrer">Simurghasbord</a>» падают <a class="inline" href="https://ffxiv.gamerescape.com/wiki/Strider_Boots" target="_blank" rel="noopener noreferrer">сапоги</a>, увеличивающие спринт в городах на 10 с; с «<a class="inline" href="https://ffxiv.gamerescape.com/wiki/Wine_and_Honey" target="_blank" rel="noopener noreferrer">Wine and Honey</a>» дропается <a class="inline" href="https://ffxiv.gamerescape.com/wiki/Wind-up_Fafnir" target="_blank" rel="noopener noreferrer">ещё один миньон</a>, с фейта Пазузу — карта для Triple Triad.</p>
+  <figure class="article-figure">
+    <img src="/assets/media/eureka/mount-tyrannosaur.webp" alt="Персонаж в ведьмовской шляпе едет на маунте-тираннозавре в Эврике" width="1400" height="788" loading="lazy">
+    <figcaption>Тираннозавр из Anemos Lockbox — один из самых известных дропов Анемоса.</figcaption>
+  </figure>
+
+  <h3>Релик</h3>
+  <p>Стартуем с классового квеста на 70 лвл, далее идём в Анемос к нашему известному по прошлым реликам другу Герольту (не из Ривии) и базарим с ним. Оружие в Анемосе имеет 4 степени прокачки: за первый уровень попросят 100 Protean Crystal, за 2-ой — 400, за 3-ий — 800, а на четвёртый раз отправят добывать 3 пера Пазузу (босс «<a class="inline" href="https://ffxiv.gamerescape.com/wiki/Wail_in_the_Willows" target="_blank" rel="noopener noreferrer">Wail in the Willows</a>»). Их можно получить 2-мя способами:</p>
+  <ul>
+    <li>Собственно, убить Пазузу. Проблема в том, что спавнится он убийством ночных мобов 25 лвла, а появляется только в погоду Gale, так что крылатый парень не самое частое явление. Но убить его надо всего один раз, он сразу дропнет три пера.</li>
+    <li>Купить у торгаша Expedition Birdwatcher на базе за 300 кристаллов каждое, всего 900.</li>
+  </ul>
+  <p>Protean Crystals можно получить путём обмена Anemos Crystals на 3–5 Протеан у Герольта. Менять он предлагает по 1, 10, 50 кристаллов. Советуем менять по 10, так выгоднее.</p>
+
+  <h3>Броня</h3>
+  <p>А что с доспехами? Для светяшек их придётся качать так же, как оружие? Нет! Броня в Анемосе прокачивается только для того, чтобы у неё появилась возможность покраски. Всё. Фарм светящейся брони начинается в <a class="inline" href="#pyros">Пиросе</a>. Однако помните, что для покупки брони необходимо завершить оружие в первых двух инстансах.</p>
+  <p>Вот мы качнули пушку до максимума, выполнили все квесты и апнули 22–23 лвл. Пора отправляться в морозную и самую противную локацию Эврики — <a class="inline" href="#pagos">Pagos</a>.</p>
+</section>
+
+<section class="section reveal" id="pagos">
+  <p class="section-label">08 / Зона II</p>
+  <h2>Pagos</h2>
+  <div class="hub-panel">
+    <a class="hub-row" href="/assets/media/eureka/pagos-map.webp">
+      <span class="hub-row-main"><span class="hub-row-num">01</span><span class="hub-row-title">Карта Пагоса</span></span>
+      <span class="hub-row-side"><span class="hub-row-arrow" aria-hidden="true">↗</span></span>
+    </a>
+    <a class="hub-row" href="https://www.ffxiv-interactive-eureka-maps.com/#/pagos" target="_blank" rel="noopener noreferrer">
+      <span class="hub-row-main"><span class="hub-row-num">02</span><span class="hub-row-title">Интерактивная карта</span></span>
+      <span class="hub-row-side"><span class="hub-row-arrow" aria-hidden="true">↗</span></span>
+    </a>
+    <a class="hub-row" href="https://ffxiv.consolegameswiki.com/wiki/Eureka_Pagos_FATEs" target="_blank" rel="noopener noreferrer">
+      <span class="hub-row-main"><span class="hub-row-num">03</span><span class="hub-row-title">Список фейтов</span></span>
+      <span class="hub-row-side"><span class="hub-row-arrow" aria-hidden="true">↗</span></span>
+    </a>
+  </div>
+
+  <h3>Дракоша</h3>
+  <p>Дракоша 40 лвла, спит такой и никого не трогает, но стоит пробежать рядом — как он резко просыпается и выписывает билет до таверны. Что же делать? Включаем <strong>шаг</strong> и тихо крадёмся, чтобы моб не проснулся (саунд-агротип). Обратите внимание, что дракоши спят в самых непригодных для этого местах: в узких проходах и на уступах, куда обычно спрыгивают игроки.</p>
+  <p>Рано или поздно во время путешествия по Пагосу вам встретится этот товарищ:</p>
+  <figure class="article-figure eureka-medium eureka-narrow">
+    <img src="/assets/media/eureka/pagos-dragon.webp" alt="Спящий дракон на скале в Пагосе и персонаж рядом" width="600" height="337" loading="lazy">
+  </figure>
+
+  <h3>Заметки</h3>
+  <p><strong>Новые приблуды — Eurekan Kettle и Crystal Forge</strong> (только при наличии Anemos-пушки). Как можно быстрее апните 25 лвл и пройдите сюжетный квест, чтобы получить котелок (чайник) и доступ к волшебной печке. Теперь вы можете копить заряды энергии от убийства монстров и создавать кристаллы для релика. Максимум в чайнике — 9 кристаллов, поэтому своевременно бегайте в печку (X:6; Y:21) и вынимайте Frosted Protean Crystal. После перезахода в инстанс Kettle не сбрасывается, не волнуйтесь. Если у вас нет релика с предыдущего инстанса, вы не сможете разблокировать чайник.</p>
+  <p>В определённые погоду и/или время суток некоторые мобы могут применить способность <strong>Mutation/Adaptation</strong>, чтобы стать крупнее и сильнее. За убийство мутировавшего монстра вы получите гораздо больше опыта и света, и с некоторым шансом дроп в виде <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Cold-warped_Lockbox" target="_blank" rel="noopener noreferrer">необычного сундука</a>. Чем выше лвл моба, тем больше шанс дропа. Условия для трансформации можно посмотреть в <a class="inline" href="https://docs.google.com/spreadsheets/d/1Z3sDux_-UTf9LQ0DYuKvemXKP4DLK4K34Rtn72mAmpY/edit?gid=1696169989#gid=1696169989" target="_blank" rel="noopener noreferrer">этом бестиарии</a> или <a class="inline" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQVGPFzPmHY2qdngC-sZw9NOQuczsdd3Hf9GT4IL-_16s7o19QmsM6H8ciqHL6CU61XlfSoAkdIanN3/pubhtml" target="_blank" rel="noopener noreferrer">другом (с картинками)</a>.</p>
+  <div class="image-grid">
+    <figure>
+      <img src="/assets/media/eureka/pagos-mutation.webp" alt="Скриншоты Mutation:Different, stronger model — у моба новые навыки и, возможно, новая стихия" width="896" height="310" loading="lazy">
+      <figcaption>Mutation: другой, более сильный моб с новыми навыками и, возможно, новой стихией.</figcaption>
+    </figure>
+    <figure>
+      <img src="/assets/media/eureka/pagos-adaptation.webp" alt="Скриншоты Adaptation: Bigger version, same mob, same skills and element" width="896" height="310" loading="lazy">
+      <figcaption>Adaptation: тот же моб, но крупнее и сильнее — навыки и стихия те же.</figcaption>
+    </figure>
+  </div>
+
+  <p>Это очень скалистая локация. Здесь много обрывов и уступов, где придётся прыгать вниз, чтобы пройти к печке или высокоуровневым NM'ам, типа Louhi и Horus. Почти всегда внизу вас будет ждать дракоша. Старайтесь спрыгивать в состоянии шага или позовите опытного друга, который проведёт вас или реснет. Особенно будьте аккуратны с мобами, стоящими у обрывов. Не прыгайте в состоянии боя, если высота падения не гарантирует, что моб отагрится, пока вы летите. Такое возможно только при прыжке с самого верха (например, с обрыва на юге от тп Gravitational Studies или с фейта «Arch Angra Mainyu»).</p>
+  <p>Необычный <strong>Bunny Fate</strong> aka Elemental Conflict — уникальный повторяющийся фейт с кроликами. После его завершения к вам привяжется зайчик, который укажет путь к сундуку с сокровищами. Кликайте по морковке в квестовом инвентаре или под Duty Information, чтобы зайчик говорил, куда вам идти. В пункте назначения вы обнаружите сундук с наградой: бронзовый, серебряный или золотой. Координаты фейтов: (X:17; Y:27) и (X:20; Y:21). Они спавнятся постоянно, буквально сразу после того, как все игроки избавятся от своих зайчиков. В данном инстансе, к сожалению, бесполезны, ибо ничего интересного, кроме <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Copycat_Bulb%20%20" target="_blank" rel="noopener noreferrer">миньона</a> с мизерным шансом дропа, здесь не падает. Лучше пофармить кролей в Пиросе или Хидатосе. За банни-фейты дают мало опыта, так что для прокачки их фармить тоже невыгодно. Стоит отметить, что количество зайчиков на один фейт ограничено — всего 24. Если в инстансе много народу, вы рискуете остаться ни с чем.</p>
+  <figure class="article-figure eureka-medium eureka-narrow">
+    <img src="/assets/media/eureka/pagos-crystals.webp" alt="Иллюстрация: старатель с киркой и кристаллами" width="640" height="309" loading="lazy">
+  </figure>
+
+  <h3>Квестики</h3>
+  <ul>
+    <li><strong>21 уровень:</strong> Исследуйте местность по координатам (X:16.5; Y:28.8), затем вернитесь к Krile. Южный телепорт Vlondette's Retreat доступен сразу.</li>
+    <li><strong>23 уровень:</strong> Отправляйтесь по координатам (X:26.7; Y:30.7) и проверьте местность. На этом же уровне открывается северо-западный телепорт Geothermal Studies.</li>
+    <li><strong>25 уровень:</strong> Найдите магицит по координатам (X:30.9; Y:20.7), затем исследуйте восточный край (X:30.7; Y:21). Заодно подключитесь к северо-восточному телепорту Gravitational Studies.</li>
+    <li><strong>29 уровень:</strong> Поговорите с персонажем Ejika Tsunjika по координатам (X:9.9; Y:21.5).</li>
+    <li><strong>35 уровень:</strong> Осмотрите область по координатам (X:21.8; Y:12.4) и найдите возмущение эфира, опять.</li>
+  </ul>
+  <p>Все квестовые точки отмечены <strong>на карте</strong> жёлтыми крестиками. Фиолетовые метки — это фейты, розовый кружок — финальный босс локации, голубой кружок — печка.</p>
+
+  <h3>Что по дропу?</h3>
+  <p>Хоть Пагос и представляет собой испытание на прочность, тут падают самые дорогостоящие предметы в Эврике — это <a class="inline" href="https://ffxiv.gamerescape.com/wiki/Blitzring" target="_blank" rel="noopener noreferrer">Blitzring</a> с фейта 29 лвла «<a class="inline" href="https://ffxiv.gamerescape.com/wiki/Morte_Arthro" target="_blank" rel="noopener noreferrer">Morte Arthro</a>» и <a class="inline" href="https://ffxiv.gamerescape.com/wiki/Cassie_Earring" target="_blank" rel="noopener noreferrer">Cassie Earring</a> с фейта 35 лвла «<a class="inline" href="https://ffxiv.gamerescape.com/wiki/Cassie_and_the_Copycats" target="_blank" rel="noopener noreferrer">Cassie and the Copycats</a>». Оба итема дают атрибут <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Haste_(Attribute)" target="_blank" rel="noopener noreferrer">Haste</a>, значительно повышающий скорость атаки. Также с «<a class="inline" href="https://ffxiv.gamerescape.com/wiki/Louhi_on_Ice" target="_blank" rel="noopener noreferrer">Louhi on Ice</a>» падает карта Triple Triad. Особая каста извращенцев может запариться и выбить <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Optical_Hat" target="_blank" rel="noopener noreferrer">Optical Hat</a> с фейта 25 лвл «<a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/The_Wobbler_in_Darkness" target="_blank" rel="noopener noreferrer">The Wobbler in Darkness</a>», предварительно скрафтив большой глаз Хакутаку из других глаз поменьше с банни-фейтов. Сундучки в этот раз немного грустнее: <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Pagos_Lockbox" target="_blank" rel="noopener noreferrer">обычный lockbox</a> и <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Cold-warped_Lockbox" target="_blank" rel="noopener noreferrer">с мутированных мобов</a>. Маунтов нет вообще.</p>
+  <p>Если планируете фармить мутирующих мобов ради золотых сундуков, то подойдут Цветочки около печки (ясная погода, любое время), если комбить их с драконом; Губуйки рядом с верхним банни-фейтом (любая погода, ночью); Анубисы у спрыга к Лухи (любая погода, любое время); Амфифытры около Касси (тандерсторм, любое время); Химеры в самой заднице пещеры Лухи (близзардс, любое время); Тираннозавры там же (любая погода, ночью); Гриффины рядом с Касси или Лухи (fair enough, любое время). Уровень мобов разнится от 34 до 40, так что необходимо собрать группу. Дропрейт и шанс мутации везде фиговый, тут уж извините.</p>
+
+  <h3>Релик</h3>
+  <p>В Пагосе у оружия 3 стадии:</p>
+  <ol>
+    <li>Принести Герольту 5 Frosted Protean Crystals с печки (X:6.0; Y:21.5);</li>
+    <li>Принести 10 Frosted Protean Crystals и 500 кристаллов с NM'ов;</li>
+    <li>Добыть 16 Frosted Protean Crystals и 5 кусков льда с <a class="inline" href="https://ffxiv.gamerescape.com/wiki/Louhi_on_Ice" target="_blank" rel="noopener noreferrer">Louhi</a> (фейт надо пройти 3 раза или, как в Анемосе, купить куски льда у Expedition Birdwatcher по 50 кристаллов за каждый).</li>
+  </ol>
+  <p><strong>Как быстро нафармить свет?</strong> Участвовать в фарме Касси и Лухи или воспользоваться читерским методом: наагрить кучу мобов 24–25 уровней вокруг нижнего банни-фейта (лучше в ночь, когда там появляются ашкины и мутируют волчары), затем зайти в саму зону фейта и сделать синк перед их убийством. Ваш уровень опустится до 23, и мобы будут засчитаны по полной программе, как равные вам. Здесь по-прежнему работает прибавка за 5-го, 10-го, 15-го и т. п. монстра. К сожалению, количество получаемого света не прогнозируемо: то ничего не получаешь, то срабатывает exploding star бонус и прилетает сразу несколько кристаллов.</p>
+  <p>Подробнее про свет и бонусы можно узнать в <a class="inline" href="https://eurekan-academy.fandom.com/wiki/Pagos_Light_Farm_Guide" target="_blank" rel="noopener noreferrer">этом гайде</a>.</p>
+
+  <h3>Броня</h3>
+  <p>В Пагосе отсутствует какая-либо возможность приобрести доспехи. Элементальный сет для преобразования в светяшки покупается на следующем острове.</p>
+  <p>Взяли 35+ лвл, продвинули релики — теперь отправляемся в <a class="inline" href="#pyros">Pyros</a>.</p>
+
+  <figure class="article-figure eureka-narrow">
+    <img src="/assets/media/eureka/pagos-miyamoto.webp" alt="Мем с Сигэру Миямото и подписью про задержанную игру" width="500" height="500" loading="lazy">
+  </figure>
+</section>
+
+<section class="section reveal" id="pyros">
+  <p class="section-label">09 / Зона III</p>
+  <h2>Pyros</h2>
+  <div class="hub-panel">
+    <a class="hub-row" href="/assets/media/eureka/pyros-map.webp">
+      <span class="hub-row-main"><span class="hub-row-num">01</span><span class="hub-row-title">Карта Пироса</span></span>
+      <span class="hub-row-side"><span class="hub-row-arrow" aria-hidden="true">↗</span></span>
+    </a>
+    <a class="hub-row" href="https://www.ffxiv-interactive-eureka-maps.com/#/pyros" target="_blank" rel="noopener noreferrer">
+      <span class="hub-row-main"><span class="hub-row-num">02</span><span class="hub-row-title">Интерактивная карта</span></span>
+      <span class="hub-row-side"><span class="hub-row-arrow" aria-hidden="true">↗</span></span>
+    </a>
+    <a class="hub-row" href="https://ffxiv.consolegameswiki.com/wiki/Eureka_Pyros_FATEs" target="_blank" rel="noopener noreferrer">
+      <span class="hub-row-main"><span class="hub-row-num">03</span><span class="hub-row-title">Список фейтов</span></span>
+      <span class="hub-row-side"><span class="hub-row-arrow" aria-hidden="true">↗</span></span>
+    </a>
+  </div>
+
+  <h3>Особенности</h3>
+  <p>В Пиросе появляются специальные скиллы — <strong>Logos Actions</strong>, которые можно получить, скармливая логограммы NPC Drake. Они работают так же, как Duty Action в некоторых инстансах. Логограммы выбиваются из монстров, падают с фейтов и сундучков либо покупаются на ауке. Сами скиллы делятся на пассивные бафы (Wisdom) и активные способности. На 38 уровне сюжетки откроется возможность носить 2 логос-экшена одновременно. Сами экшены смотрите <a class="inline" href="https://ffxiv-eureka.com/logograms" target="_blank" rel="noopener noreferrer">тут</a>.</p>
+  <figure class="article-figure eureka-medium">
+    <img src="/assets/media/eureka/pyros-logos-craft.webp" alt="Интерфейс Logos Manipulator с окнами Umbral Array и Astral Array" width="776" height="482" loading="lazy">
+    <figcaption>Logos Manipulator: рецепт комбинации логограмм помещается в окно Astral.</figcaption>
+  </figure>
+  <p>Чтобы скрафтить 1 скилл, его рецепт (комбинацию) нужно поместить в правое Astral окно. Если накидать по рецепту в оба окна, то и получите 2 скилла разом. Обычно слева в Umbral Array крафтят Wisdom, а справа в Astral — атакующую или защитную способность. Это не принципиально.</p>
+  <p>Вот <a class="inline" href="/assets/media/eureka/pyros-logos-two-slots.gif">гифка</a>, которая показывает, как помещать 2 скилла в один слот.</p>
+  <figure class="article-figure eureka-medium">
+    <img src="/assets/media/eureka/pyros-logos-two-slots.gif" alt="Анимация: как поместить два рецепта логос-экшенов в один слот" width="860" height="419" loading="lazy">
+    <figcaption>Как помещать 2 скилла в один слот.</figcaption>
+  </figure>
+
+  <p>Вас непременно заинтересует скилл <strong>Reflect</strong>, который предлагает альтернативный и очень быстрый вариант прокачки. Рефлект отражает ВСЕ магические атаки по вашему персонажу обратно в атакующего. Пахнет изи-фармом, смекаете? Находим элементалей или монстров с магической автоатакой на 6 уровней выше нашего EL, заранее прожимаем рефлект (во избежание лишних проблем) и агрим спрайтов любым спеллом или повторным наложением рефлекта. Бедняги начнут плавиться, огребая от собственных атак и отсыпая кучу опыта. Важно помнить, что рефлект висит только 10 секунд, и желательно его обновлять за 2–3 секунды до конца, тогда точно не умрёте. Как только привыкнете, можете снять со своего персонажа всю экипировку, чтобы урон по вам был больше и фарм шёл быстрее. Важный момент: спрайты стоят среди обычных монстров с физической атакой, так что будьте аккуратны при фарме обнажённым. Как только достигните 38–39 уровня, телепортируйтесь на северо-западный Aetheryte и начинайте гриндить мобов Pure White Flame, они стоят там пачками. Это пример моба с магической автой.</p>
+  <p>Здесь, как и в Пагосе, можно фармить свет, но это необязательно, т. к. кристаллы используются только для добавления субстатов в релик. Печка расположена на самом севере карты (X:22.3; Y:6.0). Если решите подобрать статы, вот вам несколько советов: для начала откройте все 5 строчек мнем (именно строчек, а не разных статов), это минимум 5 рероллов. Эврика синхронизирует шмот до 300 илвл, при котором потолок первого атрибута — 114, а последующих — 84, поэтому не пытайтесь выроллить 200+ крита. Всё больше 114 и 84 уйдёт в молоко. И помните, что вы всегда можете отказаться от полученного результата, если просто выйдете из Mnemeworks Station.</p>
+  <p>Банни-фейты: «<a class="inline" href="https://ffxiv.gamerescape.com/wiki/We%27re_All_Mad_Here" target="_blank" rel="noopener noreferrer">We're All Mad Here</a>» и «<a class="inline" href="https://ffxiv.gamerescape.com/wiki/Uncommon_Nonsense" target="_blank" rel="noopener noreferrer">Uncommon Nonsense</a>».</p>
+
+  <h3>Квестики</h3>
+  <p><strong>35 уровень:</strong> Проведайте нерабочий телепорт внутри базы, поговорите с Gerolt и его напарником Drake. Вам выдадут предмет Logogram, который нужно использовать в устройстве Logos Manipulator. Потом найдите Confluence (X:27.7; Y:27.1).</p>
+  <p>Южный телепорт Dragon Star Observatory открывается на 37 уровне.</p>
+  <p><strong>38 уровень:</strong> Отправляйтесь по координатам (X:18.6; Y:30.6) за предметом Promising Scrap. Вернитесь на базу, поговорите с Krile и отыщите возмущение эфира по координатам (X:23.8; Y:17).</p>
+  <p>На 39 уровне можно подключиться к центральному телепорту The Firing Chamber.</p>
+  <p><strong>40 уровень:</strong> Найдите возмущение эфира по координатам (X:17.2; Y:11.6).</p>
+  <p>На 41 уровне открывается самый дальний телепорт Carbonatite Quarry.</p>
+  <p><strong>45 уровень:</strong> Следуйте за Krile, вам покажут несколько сюжетных заставок.</p>
+  <p><strong>50 уровень:</strong> Осмотрите область по координатам (X:34; Y:7.3) и найдите возмущение эфира. Затем по координатам (X:14.6; Y:37.7) доберитесь до нужной точки.</p>
+
+  <h3>Награды и дроп</h3>
+  <p>Весь нужный дроп переезжает к зайцам. В простых сундуках с мобов остаётся сущий хлам, хотя из мутированного можно вытащить миньона, бардинг и эмоцию: <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Pyros_Lockbox" target="_blank" rel="noopener noreferrer">дроп с обычного сундука</a> и <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Heat-warped_Lockbox" target="_blank" rel="noopener noreferrer">дроп с мутированного</a>. На зайцах фармим логограммы для скиллов, <a class="inline" href="https://ffxiv.gamerescape.com/wiki/Modern_Aesthetics_-_Form_and_Function" target="_blank" rel="noopener noreferrer">причёску</a> и <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Eldthurs_(Mount)" target="_blank" rel="noopener noreferrer">маунта</a>.</p>
+  <p>Также с 3-х фейтов падают куски для улучшения Magia Board:</p>
+  <ul>
+    <li>Lamebrix's Dice (с фейта «<a class="inline" href="https://ffxiv.gamerescape.com/wiki/Thirty_Whacks" target="_blank" rel="noopener noreferrer">Thirty Whacks</a>»);</li>
+    <li>Ying-Yang's Tissue (фейт «<a class="inline" href="https://ffxiv.gamerescape.com/wiki/Haunter_of_the_Dark" target="_blank" rel="noopener noreferrer">Haunter of the Dark</a>»);</li>
+    <li>Skoll's Claw («<a class="inline" href="https://ffxiv.gamerescape.com/wiki/Heavens%27_Warg" target="_blank" rel="noopener noreferrer">Heavens' Warg</a>»).</li>
+  </ul>
+  <p>Если вам повезло их добыть, то идём к NPC Expedition Engineer (X:15.8, Y:23.6) и обмениваем все три предмета на 6-ой кристалл.</p>
+  <figure class="article-figure eureka-medium eureka-narrow">
+    <img src="/assets/media/eureka/pyros-mount.webp" alt="Маунт Элдтурс — огненный зверь, на котором едет персонаж" width="530" height="298" loading="lazy">
+    <figcaption>Элдтурс — маунт с кроличьих сундуков Пироса.</figcaption>
+  </figure>
+  <p>Для фарма золотых сундуков подойдут любые мобы выше 50 уровня (Минотавры в тандер, Цветочные тётки днём, Фабрикейтед сигмы ночью). Самое время использовать логос-экшены — они сильно помогут при сборе больших паков. Если у вас хорошая пачка, то пробуйте бить Гигантопитекусов 55 лвла на северо-востоке карты. Они мутируют в Умбрал винд, и у них самый высокий дропрейт.</p>
+
+  <h3>Релик</h3>
+  <p>У релика здесь тоже 3 стадии:</p>
+  <ul>
+    <li>Добыть 150 кристаллов Пироса и открыть 10 скиллов;</li>
+    <li>Затем 200 кристаллов и 20 скиллов;</li>
+    <li>Принести ещё 300 кристаллов и 5 огней с Пенни (фейт «<a class="inline" href="https://ffxiv.gamerescape.com/wiki/Lost_Epic" target="_blank" rel="noopener noreferrer">Lost Epic</a>»). Тут, как и в прошлых локах, можно не убивать босса, а купить огни у торгаша около ворот на базе по 50 кристаллов за штуку.</li>
+  </ul>
+  <p>Кристаллы для реролла статов копятся сами по себе, так что не парьтесь.</p>
+
+  <h3>Наконец броня-светяшка?</h3>
+  <p>Доступ к элементальному сету (пока без подсветки) открывается после получения всех 50 скиллов в Пиросе. Тогда у NPC Expedition Artisan появится броня стоимостью в 40 кристаллов за каждый элемент экипировки. До светящейся она улучшается на следующем острове за другие кристаллы. Да, не всё так просто!</p>
+
+  <h3>Билды для фарма</h3>
+  <div class="note note--warn">
+    <p class="note-title">Внимание!</p>
+    <p>Руссо транслерито!</p>
+  </div>
+  <p>Универсальный вариант — накладывать Протект и Шелл для повышения защиты. У них бесконечные заряды, и бафы можно раздать всем игрокам в Эврике.</p>
+  <p>Один из самых важных и полезных логосов — <strong>Спирит оф Ремемберед</strong>. Это саморес с дополнительным бонусом к HP и точности. Шанс срабатывания в случае смерти равен 70%.</p>
+  <ul>
+    <li><strong>Танкам</strong> рекомендуется пить Виздом Мартиалиста на урон и использовать Бладбаф для вампиризма. Если нужно танковать больнючих мобов, то вместо Мартиалиста лучше взять Гардиана или более дорогой Индомитабл (1800 против 2000 защиты). У Индомитабла много приколов, но его максимальный потенциал раскрывается в Хидатосе и требует определённых <a class="inline" href="https://docs.google.com/document/d/1pmObLvJ_ZMgQkEf1BA7IedYZFNLcaRI6xaP72wlNCyI/edit" target="_blank" rel="noopener noreferrer">знаний</a>. Если отхил не нужен, то подойдут Дабл Эдж (при условии, что сопутствующий урон не кладёт вас на лопатки, и вы не дрк или пал, т. к. у них много магического урона) либо аоешная Катастрофа. Катастрофу, разумеется, нужно применять под инвулом. Если хочется поиграть через Катастрофу онли, то пригодится Рапид Рекаст для снижения её кулдауна. Катастрофой так же можно набивать или поддерживать стаки Индомитабла.</li>
+    <li><strong>ДПСам</strong> лучше взять соответствующий Виздом на дамаг (самый дешёвый вариант — Скирмишер) либо Плейтбирер для снижения входящего урона. Дополнением станут Дабл Эдж, если вы мили, или Мэджик Бёрст, если кастер. Физ. рдд пусть думают сами (нет каких-то имбовых вариантов, либо Игл Ашот, либо Спирит Дарт). Всегда можно захватить пару лишних Кьюров или Райзов, если у вас нет хила, зато есть мёртвые товарищи. Если хотите фармить соло, то под Бладбафом и Плейтбирером себя шикарно чувствуют драгуны и риперы из-за майминг-шмота. Для них даже есть <a class="inline" href="https://docs.google.com/document/d/1SNZjZnT0vs1qMFhUBd7ClRluYctZ6BjBNlkxeaD3pFA/edit" target="_blank" rel="noopener noreferrer">отдельный гайд</a>. Тем не менее, это всё ещё не вары.</li>
+    <li><strong>Хилы</strong> обычно берут Виздом Эфирвивера или Темплара, смотря что предстоит: дамажить или хилить. В качестве сборки могут послужить Мэджик Бёрст (кастерский вариант), Феинт (против воздушных мобов с высоким показателем уклонения), Баниш III (увеличивает урон по ашкинам на 25%) или Брэйвери (если есть, кого бафать на урон).</li>
+  </ul>
+
+  <div class="video-embed">
+    <iframe src="https://www.youtube.com/embed/NNqb2crDaug" title="Видеогайд по Пиросу: логос-экшены и билды" loading="lazy" allowfullscreen></iframe>
+  </div>
+</section>
+
+<section class="section reveal" id="hydatos">
+  <p class="section-label">10 / Зона IV</p>
+  <h2>Hydatos</h2>
+  <p>Итак, осталась последняя по списку, но не по значимости локация — Hydatos.</p>
+  <div class="hub-panel">
+    <a class="hub-row" href="/assets/media/eureka/hydatos-map.webp">
+      <span class="hub-row-main"><span class="hub-row-num">01</span><span class="hub-row-title">Карта Хидатоса</span></span>
+      <span class="hub-row-side"><span class="hub-row-arrow" aria-hidden="true">↗</span></span>
+    </a>
+    <a class="hub-row" href="https://youtu.be/7PxuE1v-EE8" target="_blank" rel="noopener noreferrer">
+      <span class="hub-row-main"><span class="hub-row-num">02</span><span class="hub-row-title">Видео-гайд по Арсеналу</span></span>
+      <span class="hub-row-side"><span class="hub-row-arrow" aria-hidden="true">↗</span></span>
+    </a>
+    <a class="hub-row" href="https://ffxiv.consolegameswiki.com/wiki/Eureka_Hydatos_FATEs" target="_blank" rel="noopener noreferrer">
+      <span class="hub-row-main"><span class="hub-row-num">03</span><span class="hub-row-title">Список фейтов</span></span>
+      <span class="hub-row-side"><span class="hub-row-arrow" aria-hidden="true">↗</span></span>
+    </a>
+  </div>
+
+  <h3>Важные моменты</h3>
+  <p>Продолжаем качаться рефлектом. Для первых уровней подойдут мамметы в северо-западном углу карты (X:3; Y:14). Будьте осторожны: их аое наносит физический урон, а ночью они мутируют и сами начинают бить физой — атакуйте только днём! Последние уровни докачиваем спрайтами (X:32; Y:28). Не пытайтесь бить автоатакой, можете убиться об самого себя. И не вешайте первый рефлект прямо рядом с ними, т. к. спрайты за километр агрятся на применение магии (в т. ч. логос-экшена) и могут ваншотнуть ещё до наложения рефлекта.</p>
+  <figure class="article-figure eureka-medium eureka-narrow">
+    <img src="/assets/media/eureka/hydatos-mammets-meme.webp" alt="Мем «The mammets when 6pm Eorzea time: my brain on autopilot reflect farming»" width="640" height="360" loading="lazy">
+  </figure>
+  <p>Зайцы тут только на 50 лвл («<a class="inline" href="https://ffxiv.gamerescape.com/wiki/Drink_Me" target="_blank" rel="noopener noreferrer">Drink me</a>»).</p>
+  <p>Здесь можно собрать 3 <a class="inline" href="https://ffxiv.gamerescape.com/wiki/Aethertight_Flask" target="_blank" rel="noopener noreferrer">Aethertight Flask</a> для расширения сумки, в которой хранятся логос-экшены. Полезное обновление для тех, кто часто использует логосы или планирует поход в рейд. Фласки добываются с заячьих сильвер-честов и обмениваются у NPC Expedition Alchemist.</p>
+  <p>Когда в инстансе есть 8 игроков 60 уровня, каждые 30 минут погода меняется на Умбральную Турбулентность и появляется фейт <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/I_Don%27t_Want_to_Believe" target="_blank" rel="noopener noreferrer">I Don't Want to Believe</a>. Убийство Овни даёт ключ для использования телепорта в <a class="inline" href="https://finalfantasy.fandom.com/wiki/The_Baldesion_Arsenal" target="_blank" rel="noopener noreferrer">Baldesion Arsenal</a>, а ещё халявные 10 кристаллов.</p>
+  <p>Саппорт-фейт «<a class="inline" href="https://ffxiv.gamerescape.com/wiki/The_Baldesion_Arsenal:_Expedition_Support" target="_blank" rel="noopener noreferrer">The Baldesion Arsenal: Expedition Support</a>» для Baldesion Arsenal спавнится только тогда, когда БА кто-то проходит. Фейт даёт 30 кристаллов (что очень много), так что если не попали в БА, то пройдите хотя бы фейт. Обратите внимание, что данный фейт инстапуллят (т. е. никого не ждут), так что заранее бегите к месту его спавна. Выполнение фейта необходимо для убийства <a class="inline" href="https://finalfantasy.fandom.com/wiki/Absolute_Virtue" target="_blank" rel="noopener noreferrer">Absolute Virtue</a> и успешного прохождения Арсенала, поэтому игроков заблаговременно предупреждают и скидывают координаты в чат. Если увидите, что внутри Хидатоса находится куча людей со статусом «In Duty», можете спросить: «When soup?» или «Is soup done?».</p>
+  <div class="macro-card">
+    <div class="macro-head">
+      <span>Макрос для чата: зов на саппорт-фейт</span>
+      <button class="copy-btn" type="button" data-copy="#hydatos-macro">Скопировать</button>
+    </div>
+    <pre id="hydatos-macro"><code>/p John Wick is in great danger, and he needs your help to kill the blue armpits having Absolute Virtue. &lt;se.1&gt; &lt;wait.3&gt;
+/p But to do This, he needs a Dispel, and a couple of pog gamers to go to Eureka Hydatos ( 19.0 , 28.9 ). &lt;se.7&gt; &lt;wait.3&gt;
+/p To help him, all he needs is your presence there, and John Wick does not wait. Fate will be pulled same second it spawns. &lt;se.8&gt; &lt;wait.3&gt;
+/p You gotta be quick so that John Wick can secure the bag and achieve the EPIC... VICTORY... ROYALE &lt;se.6&gt;</code></pre>
+  </div>
+
+  <h3>Квестики</h3>
+  <p><strong>50 уровень:</strong> Поболтайте со всеми NPC.</p>
+  <p><strong>51 уровень:</strong> Отправляйтесь в область The Central Columns (X:20.3; Y:24.8), затем к Val River и отыщите на юге Pooled Aether (X:25.7; Y:30.7). Затем вернитесь в Central Columns и поговорите с Krile. Не забудьте активировать юго-западный телепорт Unverified Research.</p>
+  <p><strong>54 уровень:</strong> Отправляйтесь в область The Western Columns (X:10.6; Y:29.6), потом к West Val River и отыщите ещё один Pooled Aether (X:6.5; Y:15.7). Он находится на вершине горы, забирайтесь по ней с юга (X:7; Y:17).</p>
+  <p>На 55 уровне открывается восточный телепорт The Dormitory.</p>
+  <p><strong>57 уровень:</strong> Отправляйтесь в The Eastern Columns, где вас будет ожидать Krile. Затем отыщите Pooled Aether в East Val River Bank (X:30; Y:14).</p>
+  <p><strong>60 уровень:</strong> Поговорите с Krile (X:31.3; Y:27.2) и отправляйтесь в Aetherbridge Foundation (X:24; Y:30.6). В зале исследуйте все объекты Scattered Tomes. После завершения катсцен возвращайтесь на базу, где вам станет доступно задание для открытия Baldesion Arsenal.</p>
+
+  <h3>Ближе к дропу</h3>
+  <p>Как уже было упомянуто, в серебряном сундуке с банни-фейта можно найти очень нужную <a class="inline" href="https://ffxiv.gamerescape.com/wiki/Aethertight_Flask" target="_blank" rel="noopener noreferrer">Aethertight Flask</a>, которая добавляет слот для хранения заготовленных скиллов (максимум до 6). С золотого сундука может выпасть <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Eurekan_Petrel" target="_blank" rel="noopener noreferrer">маунт</a>, но обычно падают логограммы (самые дорогие из них — Protective). С мобов, как всегда, дропаются <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Hydatos_Lockbox" target="_blank" rel="noopener noreferrer">простые сундуки</a> и <a class="inline" href="https://ffxiv.consolegameswiki.com/wiki/Moisture-warped_Lockbox" target="_blank" rel="noopener noreferrer">мутированные</a>. Материалы для крафта Aetheric Stabilizer (Hydatos Crystal, Aetherially Conductive Plate и Sharlayan Aether Oil) можете выкидывать, для прохождения Арсенала они вам не понадобятся.</p>
+  <figure class="article-figure eureka-medium eureka-narrow">
+    <img src="/assets/media/eureka/hydatos-mount.webp" alt="Персонаж верхом на летающем маунте Eurekan Petrel" width="530" height="298" loading="lazy">
+    <figcaption>Eurekan Petrel — редкий маунт с золотого сундука Хидатоса.</figcaption>
+  </figure>
+  <p>Материалы для 7-ого камешка в Magia Board:</p>
+  <ul>
+    <li>Ceto's Claw (падает с фейта «<a class="inline" href="https://ffxiv.gamerescape.com/wiki/Stone-cold_Killer" target="_blank" rel="noopener noreferrer">Stone-Cold Killer</a>»);</li>
+    <li>Molech's Horn (с фейта «<a class="inline" href="https://ffxiv.gamerescape.com/wiki/Bullheaded_Berserker" target="_blank" rel="noopener noreferrer">Bullheaded Berserker</a>»);</li>
+    <li>Goldemar's Horn (с фейта «<a class="inline" href="https://ffxiv.gamerescape.com/wiki/Duty-free" target="_blank" rel="noopener noreferrer">Duty-Free</a>»).</li>
+  </ul>
+  <p>Если у вас пока нет магицита из Пироса, ничего страшного. Вставлять дополнительные магициты можно в любом порядке!</p>
+
+  <h3>Золотые сундуки</h3>
+  <p>Одинокие булочки могут круглосуточно фармить золотые сундуки на Горпоккурах (любая погода, днём) и Вал Молях (любая погода, ночью) на севере карты; либо воспользоваться специальным <a class="inline" href="https://eureka.fernehalwes.org/" target="_blank" rel="noopener noreferrer">трекером мутаций</a> и попытать удачи на мобах 62+ уровня. Шанс мутации везде очень высок.</p>
+  <p>Если у вас хорошо экипированная пачка, тогда:</p>
+  <ul>
+    <li>Пайсты 64 лвл днём;</li>
+    <li>Горгульи 65 лвл ночью;</li>
+    <li>Виверны 65 лвл ночью;</li>
+    <li>Зебу 65 лвл в снег.</li>
+  </ul>
+
+  <h3>Релик</h3>
+  <p>Вот тут придётся засесть надолго, ибо количество кристаллов с NM'ов оставляет желать лучшего. У релика всего 4 фазы: 50 кристаллов, 100 кристаллов, опять 100 кристаллов, 100 кристаллов (да, всего 350) и 5 чешуек с фейта «<a class="inline" href="https://ffxiv.gamerescape.com/wiki/Crystalline_Provenance" target="_blank" rel="noopener noreferrer">Crystalline Provenance</a>». Здесь купить чешую у торгаша нельзя, так что придётся пройти фейт минимум 2 раза.</p>
+
+  <h3>А вот и броня-светяшка!</h3>
+  <p>Пора получать светяшки! Достаём броню, купленную в Пиросе, идём к NPC Expedition Artisan и улучшаем тело и штаны за 50 кристаллов (в сумме 100), а шапку, наручи и сапоги — по 30 кристаллов за каждую часть сета. Тем не менее, чтобы начать улучшение, необходимо разблокировать 56 Logos Actions.</p>
+
+  <div class="video-embed">
+    <iframe src="https://www.youtube.com/embed/8OMmmnKHF80" title="Видеогайд по Хидатосу: билды для Арсенала" loading="lazy" allowfullscreen></iframe>
+  </div>
+
+  <h3>Билды</h3>
+  <p>Подробнее о логос-экшенах написано в разделе <a class="inline" href="#pyros">Пироса</a>.</p>
+  <p>Чтоб не думать лишнего, можно тупо использовать билды для *спойлер* Арсенала <a class="inline" href="https://eurekan-academy.fandom.com/wiki/BA_Logos_Newbie_Guide" target="_blank" rel="noopener noreferrer">отсюда</a>. Если вы из тех людей, кто лениво фармит кроликов или вообще стоит афк, используйте Брифтейкер для повышения скорости перемещения на маунте. Очень помогает с поиском сокровищ и в случае, если вы прослакали пинг на саппорт-фейт.</p>
+  <p>Главное, не забывайте о защите при фарме мобов для высокоуровневых NM'ов, т. к. пчёлы для гидры развешивают сотню дотов, а змеи около Сето любят спамить всякими аоешками.</p>
+  <div class="image-grid image-grid--3">
+    <figure>
+      <img src="/assets/media/eureka/logos-build-tank.webp" alt="Шпаргалка по логос-экшенам для танка" width="1047" height="846" loading="lazy">
+      <figcaption>Танк</figcaption>
+    </figure>
+    <figure>
+      <img src="/assets/media/eureka/logos-build-healer-bravery.webp" alt="Шпаргалка по логос-экшенам для хила: Bravery Duty" width="810" height="654" loading="lazy">
+      <figcaption>Хил: Bravery Duty</figcaption>
+    </figure>
+    <figure>
+      <img src="/assets/media/eureka/logos-build-healer-refresh.webp" alt="Шпаргалка по логос-экшенам для хила: Refresh Duty" width="1047" height="846" loading="lazy">
+      <figcaption>Хил: Refresh Duty</figcaption>
+    </figure>
+    <figure>
+      <img src="/assets/media/eureka/logos-build-dps-skirmisher.webp" alt="Шпаргалка по логос-экшенам для ДПС: Wisdom of the Skirmisher и Wisdom of the Elder" width="810" height="654" loading="lazy">
+      <figcaption>ДПС: Skirmisher / Elder</figcaption>
+    </figure>
+    <figure>
+      <img src="/assets/media/eureka/logos-build-dps-duelist.webp" alt="Шпаргалка по логос-экшенам для ДПС: Wisdom of the Skirmisher и Wisdom of the Duelist" width="1047" height="846" loading="lazy">
+      <figcaption>ДПС: Skirmisher / Duelist</figcaption>
+    </figure>
+    <figure>
+      <img src="/assets/media/eureka/logos-build-dps-fiendhunter.webp" alt="Шпаргалка по логос-экшенам для ДПС: Wisdom of the Skirmisher и Wisdom of the Fiendhunter" width="1047" height="846" loading="lazy">
+      <figcaption>ДПС: Skirmisher / Fiendhunter</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section reveal" id="final">
+  <p class="section-label">11 / После Хидатоса</p>
+  <h2>Арсенал и финал</h2>
+  <p>Вот и всё, наши броня и релик готовы — можно забыть про Эврику! «Как всё, а где броня +2 с элементальными статами и мега крутая пушка Physeos? А маунт ОЗМА?» — спросите вы. Что ж, я просто оставлю <a class="inline" href="https://ffxiv-eureka.com/BA-visual-guide.pdf" target="_blank" rel="noopener noreferrer">визуальный гайд</a> и <a class="inline" href="https://docs.google.com/spreadsheets/d/1O4nTEg3W9FO9cK4NA0YpCocVWpw6x8mRWGgPS9DIFys/edit#gid=1563602331" target="_blank" rel="noopener noreferrer">список нужных логограм</a> здесь и пожелаю вам удачи в Арсенале…</p>
+  <figure class="article-figure eureka-narrow">
+    <img src="/assets/media/eureka/tea-meme.gif" alt="Анимированный мем: персонаж пьёт чай с подписью «But that's none of my business»" width="640" height="418" loading="lazy">
+  </figure>
+  <p>P. S. Броня +2 и Physeos-пушки внешкой не отличаются от тех, что мы получили в самом Хидатосе.</p>
+  <p>P. P. S. Для улучшения всего сета потребуется 100 фрагментов на пушку и около 100 фрагментов на броню, это минимум 7–8 проходок Арсенала.</p>
+  <div class="hub-panel">
+    <a class="hub-row" href="https://docs.google.com/spreadsheets/d/1WD_jXdCrQDjzKS0vvqumlmIcSzq4nAnkQBnp7XuUK68/edit?gid=1371846925#gid=1371846925" target="_blank" rel="noopener noreferrer">
+      <span class="hub-row-main"><span class="hub-row-num">★</span><span class="hub-row-title">Расписание BA ранов и список дискордов</span></span>
+      <span class="hub-row-side"><span class="hub-row-arrow" aria-hidden="true">↗</span></span>
+    </a>
+  </div>
+</section>
+
+<section class="section reveal" id="faq">
+  <p class="section-label">12 / Коротко</p>
+  <h2>Вопросы и ответы</h2>
+  <div class="faq">
+    <details>
+      <summary>Как понять, что фейт в кулдауне?</summary>
+      <div class="faq-body"><p>А никак. :) Если истребили сотню мобов и ничего не произошло, попробуйте вернуться через час или полтора. Босс появится сразу, как откроется его окно, в течение 2 часов с момента призыва фейта.</p></div>
+    </details>
+    <details>
+      <summary>2 часа считаются с момента призыва?</summary>
+      <div class="faq-body"><p>Да, с призыва. Не с убийства.</p></div>
+    </details>
+    <details>
+      <summary>Исчезает ли фейт, требующий определённую погоду, после смены этой погоды на другую?</summary>
+      <div class="faq-body"><p>Нет, фейт остаётся до конца своего таймера.</p></div>
+    </details>
+    <details>
+      <summary>Как часто меняется погода?</summary>
+      <div class="faq-body"><p>Всего 3 раза за сутки: в полночь, в 8 утра и 4 дня. По эорзейскому времени, разумеется. В реальном времени — примерно каждые 24 минуты.</p></div>
+    </details>
+    <details>
+      <summary>Можно ли призвать один и тот же фейт несколько раз?</summary>
+      <div class="faq-body"><p>Да, фейт может быть призван заново через 2 часа вне зависимости от того, открыт или закрыт инстанс. Начать пре-фарм можно хоть во время ожидания других игроков.</p></div>
+    </details>
+    <details>
+      <summary>Стоит ли фармить локацию одному / вдвоём или лучше выйти, если никого больше нет?</summary>
+      <div class="faq-body"><p>Инстанс подстраивается под количество игроков внутри. Больше людей — жирнее боссы. Если вы уверены в своих силах и не испытываете дискомфорта при фарме соло или малой группой, то лучше остаться, чтоб не ждать людей и пулить боссов сразу. Скорее всего, боссы будут падать быстрее, чем когда в инстансе 30 человек, из которых часть в фейтах не участвует.</p></div>
+    </details>
+    <details>
+      <summary>Как призвать несколько Касси / Крабов / Сколлов подряд?</summary>
+      <div class="faq-body"><p>Попросите всех игроков выйти из инстанса, чтобы он закрылся, и перезайдите. Будет создан новый инстанс, и вы сможете призвать фейт заново. Повторяйте до тех пор, пока не изменится погода или вы не устанете фармить.</p></div>
+    </details>
+    <details>
+      <summary>Сколько длится ночь?</summary>
+      <div class="faq-body"><p>Ночь длится 35 минут, как и день. Подробнее можно узнать в статье про <a class="inline" href="https://finalfantasy.fandom.com/wiki/Day_and_night_cycle#Final_Fantasy_XIV" target="_blank" rel="noopener noreferrer">игровое время</a>.</p></div>
+    </details>
+    <details>
+      <summary>Может ли босс, который призывается ночными монстрами, появиться днём?</summary>
+      <div class="faq-body"><p>Да, может. Например, вы успели заагрить ашкина в последнюю минуту ночи и добили его при первых лучах солнца, либо какой-то другой фейт заблокировал спавн.</p></div>
+    </details>
+    <details>
+      <summary>Фейт может заблокировать появление другого фейта?</summary>
+      <div class="faq-body"><p>И да, и нет, но обычно да. В Пагосе, например, только Снежная королева НЕ блокирует другие фейты. Таким образом, не надо спавнить всякую фигню, когда народ фармит Касси или Пенни.</p></div>
+    </details>
+    <details>
+      <summary>Увеличивает ли мутация боссов получаемые опыт и свет (Корова и Братья в Пагосе)?</summary>
+      <div class="faq-body"><p>Нет, награда за фейт всегда фиксированная, в том числе свет. Не верьте пепегам.</p></div>
+    </details>
+    <details>
+      <summary>Как работают бонусы света?</summary>
+      <div class="faq-body"><p>Это очень страшная тема про устаревшие <a class="inline" href="https://docs.google.com/document/d/17gepl9O0EQwJ_snkP9fSLl15j9sFvrwkdZQ_C1VJJ2c/edit#heading=h.af3v5zng8kur" target="_blank" rel="noopener noreferrer">гайды</a> и непонятные <a class="inline" href="https://docs.google.com/spreadsheets/d/1W2q9Ix1R2S_xUaRyjgXVmx0M1AYtvweGq5J3Aa7gMUM/edit?gid=1725158477#gid=1725158477" target="_blank" rel="noopener noreferrer">таблицы</a>. Если вкратце: мобы высокого уровня с трансформацией и под чейном — хорошо, низкоуровневые без трансформации и без чейна — плохо.</p></div>
+    </details>
+    <details>
+      <summary>Отличаются ли награды из сундуков на разных банни-фейтах в одном инстансе?</summary>
+      <div class="faq-body"><p>Нет, награды внутри инстанса одинаковые.</p></div>
+    </details>
+    <details>
+      <summary>Можно ли телепортироваться с зайчиком?</summary>
+      <div class="faq-body"><p>Можно.</p></div>
+    </details>
+    <details>
+      <summary>Что будет, если не выкапывать сундук с сокровищем?</summary>
+      <div class="faq-body"><p>Вы будете объявлены врагом народа. Новый фейт с зайчиками не заспавнится, пока ваш кролик не исчезнет (там вешается баф-таймер в 14 минут).</p></div>
+    </details>
+    <details>
+      <summary>Насколько профитно носить Касси серёжку / Блитцринг / крафтовый гир 70 уровня с пентамелдом?</summary>
+      <div class="faq-body"><p>Зависит от вашего билда и плейстайла. При сборе в классический крит ничего из этого не нужно. Чтобы разогнать директ-хит, танкам и хилам придётся пентамелдить Imperial Jade бижу 290 илвла. Если планируете сделать из какого-нибудь вара или саммонера пулемётчика, то пригодятся любые предметы со статом Haste, даже Optical Hat. Посчитать статы и примерный урон можно на <a class="inline" href="https://etro.gg/" target="_blank" rel="noopener noreferrer">etro</a>, но калькулятор не распознает хасту на шмотках Эврики.</p></div>
+    </details>
+    <details>
+      <summary>А вот я видел, как кто-то носил *итем нейм* и фул крафт бижу с *материями нейм*!</summary>
+      <div class="faq-body"><p>Разбор илвл-синка, капа атрибутов и важности тех или иных параметров тянет на отдельный гайд. Если до конца не понимаете, как это работает, надевайте вещи 430+ илвла и не парьтесь. От грамотного использования логос-экшенов толку будет больше, и вообще самым важным статом остаётся элементальный бонус с пушки и +2 доспехов.</p></div>
+    </details>
+    <details>
+      <summary>Работает ли логос Rapid Recast, сокращающий рекаст абилок, на другие логосы, типа Catastrophe (мега взрыв с кулдауном в 180 секунд)?</summary>
+      <div class="faq-body"><p>Да, работает.</p></div>
+    </details>
+    <details>
+      <summary>Можно ли порезать урон Катастрофы по себе?</summary>
+      <div class="faq-body"><p>Если сумеете порезать 999 999 урона, то да. При полном танковском прожиме всё равно сносит 900к. Плюс это чистый урон, так что магические порезки не работают.</p></div>
+    </details>
+    <details>
+      <summary>Можно ли увеличить урон Катастрофы по мобам?</summary>
+      <div class="faq-body"><p>Да, работают любые бафы на урон, типа мартиалиста, бафа вара, карт астролога и т. д.</p></div>
+    </details>
+  </div>
+
+  <figure class="article-figure eureka-narrow">
+    <img src="/assets/media/eureka/faq-friends-meme.webp" alt="Мем «Out of your friends which one are you?» с четырьмя архетипами игроков Эврики" width="1080" height="1062" loading="lazy">
+  </figure>
+</section>
+
+<section class="section reveal" id="credits">
+  <p class="section-label">13 / Авторы</p>
+  <h2>Авторы</h2>
+    <div class="author-grid">
+        <article class="author-card">
+          <img class="author-avatar" src="/assets/media/eureka/author-aulendil.webp" alt="Аватар AULENDIL MAYAR" width="84" height="96" loading="lazy">
+          <div class="author-body">
+            <p class="author-role">Автор</p>
+            <h3 class="author-name">AULENDIL MAYAR</h3>
+            <p class="author-note">Батя-призыватель фейтов, ударный прораб и любитель игры «на мужика».</p>
+          </div>
+        </article>
+        <article class="author-card">
+          <img class="author-avatar" src="/assets/media/eureka/coauthor-mind-dweller.webp" alt="Аватар MIND DWELLER" width="84" height="96" loading="lazy">
+          <div class="author-body">
+            <p class="author-role">Соавтор</p>
+            <h3 class="author-name">MIND DWELLER</h3>
+            <p class="author-note">Переписала половину гайда, докопалась до каждого моба и накидала смешнявок.</p>
+          </div>
+        </article>
+  </div>
+  <p>Гайд опубликован сообществом UFO. Final Fantasy XIV — торговая марка Square Enix; материалы сайта не являются официальными и собраны игроками для игроков.</p>
+</section>
+      </article>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="/" aria-label="UFO Database — на главную">
+            <img class="brand-logo" src="/assets/img/logo-ufo.png" alt="" width="46" height="46">
+            <span class="brand-text">
+              <strong>UFO</strong>
+              <small>Database</small>
+            </span>
+          </a>
+          <p>Неофициальный русскоязычный справочник по Final Fantasy XIV. Собрано сообществом UFO с серверов Louisoix, Cerberus, Spriggan, Phantom, Twintania и Zodiark.</p>
+        </div>
+        <div>
+          <p class="footer-title">Гайд</p>
+          <ul class="footer-links">
+            <li><a href="#what">Что такое Эврика?</a></li>
+            <li><a href="#basics">Базовые знания</a></li>
+            <li><a href="#anemos">Anemos</a></li>
+            <li><a href="#faq">Вопросы и ответы</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">Сообщество</p>
+          <ul class="footer-links">
+            <li><a href="/">На главную</a></li>
+            <li><a href="/about">О нас</a></li>
+            <li><a href="#top">Наверх ↑</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 UFO Database</span>
+        <a href="#top">Вернуться к началу ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/page.js" defer></script>
+
+</body>
+</html>

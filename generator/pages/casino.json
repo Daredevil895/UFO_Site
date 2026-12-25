@@ -1,0 +1,56 @@
+{
+  "layout": "guide",
+  "slug": "casino",
+  "output": "site-next/casino/index.html",
+  "asset_base": "/assets/",
+  "favicon": "icons/favicon.ico",
+  "title": "Казино — UFO Database",
+  "description": "Gold Saucer и заработок MGP в Final Fantasy XIV: гайды, рабочие способы, инструменты и памятка.",
+  "theme_color": "#090C14",
+  "eyebrow": "Основы · Gold Saucer",
+  "heading": "Казино",
+  "lead": "The Manderville Gold Saucer: как заработать свой первый миллион MGP.",
+  "hero": {
+    "image": "media/casino/hero.webp",
+    "alt": "Обложка Gold Saucer: иллюстрация с персонажами казино Final Fantasy XIV",
+    "width": 1385,
+    "height": 822,
+    "aspect": "1385 / 822",
+    "caption": "The Manderville Gold Saucer"
+  },
+  "hero_actions": [],
+  "quick": {
+    "title": "Быстрый старт",
+    "note": "От первых MGP до турниров и гайдов",
+    "items": [
+      {
+        "href": "#first-million",
+        "title": "Первый миллион",
+        "desc": "Fashion Report и Mini Cactpot"
+      },
+      {
+        "href": "#jumbo-lov",
+        "title": "Jumbo и LoV",
+        "desc": "Крупные выплаты и минионы"
+      },
+      {
+        "href": "#more-mgp",
+        "title": "Больше MGP",
+        "desc": "Гейты, гонки, челленджи и карты"
+      },
+      {
+        "href": "#vip-hall",
+        "title": "ВИП-зал",
+        "desc": "Турниры и трекинг достижений"
+      }
+    ]
+  },
+  "footer_links": [
+    "first-million",
+    "more-mgp",
+    "vip-hall",
+    "guides"
+  ],
+  "body": "pages/casino.body.html",
+  "og_image": "media/casino/hero.webp"
+}

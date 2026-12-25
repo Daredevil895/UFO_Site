@@ -1,0 +1,132 @@
+/* Тёмная тема чтения для выбранного варианта «Полевой журнал наблюдателя». */
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #0A101A;
+  --surface: #101927;
+  --line: rgba(166, 192, 226, 0.14);
+  --ink: #F2F6FC;
+  --text: #C7D2E3;
+  --muted: #8D9CB3;
+
+  --accent: #6FCCE4;
+  --accent-bright: #7ADCF5;
+  --accent-soft: rgba(107, 214, 240, 0.075);
+  --hot: #FF9382;
+  --hot-soft: rgba(255, 147, 130, 0.08);
+  --note-line: rgba(166, 192, 226, 0.24);
+
+  --shadow: 0 22px 48px rgba(0, 0, 0, 0.38);
+  --card-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.035);
+
+  --code-bg: #050A12;
+  --code-ink: #E2EEFB;
+  --code-muted: #8194AE;
+  --code-line: rgba(166, 192, 226, 0.13);
+  --code-ok: #7EE3BC;
+
+  --selection-bg: #6FCCE4;
+  --selection-ink: #05121C;
+  --focus: #7ADCF5;
+}
+
+html[data-theme="dark"] .theme-switch button[aria-pressed="true"] {
+  background: #7ADCF5;
+  color: #05121C;
+}
+
+html[data-theme="dark"] body.theme-journal {
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(900px 520px at 86% 520px, rgba(51, 121, 181, 0.1), transparent 70%),
+    radial-gradient(760px 460px at 8% 980px, rgba(81, 96, 200, 0.07), transparent 72%),
+    radial-gradient(rgba(220, 232, 250, 0.035) 1px, transparent 1px);
+  background-size: auto, auto, 22px 22px;
+  background-repeat: no-repeat, no-repeat, repeat;
+}
+
+html[data-theme="dark"] .theme-journal .quick-links {
+  background: none;
+}
+
+html[data-theme="dark"] .theme-journal .section-kicker,
+html[data-theme="dark"] .theme-journal .quick-num,
+html[data-theme="dark"] .theme-journal .quick-arrow,
+html[data-theme="dark"] .theme-journal .section-label,
+html[data-theme="dark"] .theme-journal .zone span,
+html[data-theme="dark"] .theme-journal .tip-num {
+  color: #7ADCF5;
+}
+
+html[data-theme="dark"] .theme-journal .section-label::after {
+  background: linear-gradient(90deg, var(--line), transparent);
+}
+
+html[data-theme="dark"] .theme-journal .quick-card {
+  background: linear-gradient(180deg, rgba(22, 35, 55, 0.72), rgba(15, 24, 38, 0.92));
+  box-shadow: var(--card-shadow);
+}
+
+html[data-theme="dark"] .theme-journal .quick-card:hover {
+  border-color: rgba(122, 220, 245, 0.5);
+  background: linear-gradient(180deg, rgba(26, 43, 67, 0.82), rgba(16, 26, 42, 0.95));
+  box-shadow: 0 22px 44px rgba(0, 0, 0, 0.38);
+}
+
+html[data-theme="dark"] .theme-journal .zone {
+  background: linear-gradient(180deg, rgba(20, 33, 52, 0.9), rgba(15, 24, 38, 0.96));
+}
+
+html[data-theme="dark"] .theme-journal .zone:hover {
+  border-color: rgba(122, 220, 245, 0.45);
+}
+
+html[data-theme="dark"] .theme-journal .facts-list li {
+  background: linear-gradient(180deg, rgba(19, 31, 49, 0.9), rgba(15, 24, 38, 0.95));
+  color: #C9D4E5;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03);
+}
+
+html[data-theme="dark"] .theme-journal .note--field {
+  background: rgba(15, 25, 40, 0.88);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22);
+}
+
+html[data-theme="dark"] .theme-journal .note--warn {
+  background: rgba(78, 35, 32, 0.34);
+}
+
+html[data-theme="dark"] .theme-journal .figure-plate {
+  --figure-bg: #060B13;
+  --figure-caption: #93A5BE;
+  border-color: var(--line);
+  background: linear-gradient(180deg, #0B1320, #060B13);
+  box-shadow: 0 22px 44px rgba(0, 0, 0, 0.32);
+}
+
+html[data-theme="dark"] .theme-journal .article-figure--wide img {
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.34);
+}
+
+html[data-theme="dark"] .theme-journal .macro-card {
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.28);
+}
+
+html[data-theme="dark"] .theme-journal .tip-card {
+  background: linear-gradient(180deg, rgba(20, 33, 52, 0.86), rgba(15, 24, 38, 0.95));
+}
+
+html[data-theme="dark"] .theme-journal .tip-card:hover {
+  border-color: rgba(122, 220, 245, 0.45);
+  box-shadow: 0 20px 42px rgba(0, 0, 0, 0.36);
+}
+
+html[data-theme="dark"] .theme-journal .faq details:hover {
+  border-color: rgba(166, 192, 226, 0.28);
+}
+
+html[data-theme="dark"] .theme-journal .faq details[open] {
+  --faq-open-line: rgba(122, 220, 245, 0.45);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.25);
+}

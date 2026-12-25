@@ -1,0 +1,27 @@
+# Static site block for site-next/.
+# Uses the Cloudflare Origin wildcard cert and works behind Cloudflare Proxy (Full strict).
+# Install into /etc/caddy/Caddyfile alongside existing site blocks, then: systemctl reload caddy
+
+ufo.daredevil895.top {
+	tls /etc/caddy/certs/origin.pem /etc/caddy/certs/origin.key
+
+	root * /srv/ufo-site/site-next
+	encode zstd gzip
+
+	@assets path /assets/*
+	header @assets Cache-Control "public, max-age=3600"
+
+	@notAssets not path /assets/*
+	header @notAssets Cache-Control "no-cache"
+
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "SAMEORIGIN"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		Permissions-Policy "geolocation=(), microphone=(), camera=()"
+		-Server
+	}
+
+	file_server
+}

@@ -1,0 +1,42 @@
+{
+  "layout": "hub",
+  "slug": "story",
+  "output": "site-next/story/index.html",
+  "asset_base": "/assets/",
+  "favicon": "icons/favicon.ico",
+  "title": "Сюжет — UFO Database",
+  "description": "Story & MSQ: переводы, пересказы и видео по сюжету Final Fantasy XIV — от 1.0 до Endwalker.",
+  "theme_color": "#090C14",
+  "eyebrow": "Нет, UFO не скипает сюжетку",
+  "heading": "Story & MSQ",
+  "lead": "Ваш New Game+ оператор",
+  "footer_section_title": "Эпохи",
+  "footer_links": [
+    {
+      "label": "Final Fantasy 1.0",
+      "href": "#ff-1"
+    },
+    {
+      "label": "A Realm Reborn",
+      "href": "#arr"
+    },
+    {
+      "label": "Heavensward",
+      "href": "#heavensward"
+    },
+    {
+      "label": "Stormblood",
+      "href": "#stormblood"
+    },
+    {
+      "label": "Shadowbringers",
+      "href": "#shadowbringers"
+    },
+    {
+      "label": "Endwalker",
+      "href": "#endwalker"
+    }
+  ],
+  "body": "pages/story.body.html",
+  "og_image": "img/og-default.webp"
+}

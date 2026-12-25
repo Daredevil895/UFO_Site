@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Эврика! — UFO Database</title>
+  <meta name="description" content="Прототип страницы гайда «Эврика» для нового фронтенда UFO Database: выбранное направление «Полевой журнал наблюдателя» со светлой и тёмной темой чтения.">
+  <meta name="theme-color" content="#090C14">
+  <link rel="icon" href="assets/img/logo-ufo.png">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/theme-journal.css">
+  <link rel="stylesheet" href="assets/css/theme-journal-dark.css">
+  <script>
+    (function () {
+      var theme = 'light';
+      try {
+        var saved = window.localStorage.getItem('ufo-reading-theme');
+        if (saved === 'dark' || saved === 'light') theme = saved;
+      } catch (e) {}
+      document.documentElement.dataset.theme = theme;
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+</head>
+<body class="theme-journal">
+  <a class="skip-link" href="#content">К содержанию</a>
+  <div class="read-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="UFO Database — наверх">
+        <img class="brand-logo" src="assets/img/logo-ufo.png" alt="" width="46" height="46">
+        <span class="brand-text">
+          <strong>UFO</strong>
+          <small>Database</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#top" aria-current="true">Основы</a>
+        <a href="#level">PVE</a>
+        <a href="#magia">Ссылки</a>
+        <a href="#what">Сюжет</a>
+        <a href="#tips">Теории</a>
+        <a href="#faq">О нас</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="theme-switch" role="group" aria-label="Тема чтения">
+          <button type="button" data-theme-choice="light" aria-pressed="true" aria-label="Светлая тема">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/>
+            </svg>
+            <span class="theme-switch-label">Светлая</span>
+          </button>
+          <button type="button" data-theme-choice="dark" aria-pressed="false" aria-label="Тёмная тема">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"/>
+            </svg>
+            <span class="theme-switch-label">Тёмная</span>
+          </button>
+        </div>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">
+          <span class="menu-toggle-bars" aria-hidden="true"></span>
+          <span>Меню</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильная навигация" hidden>
+      <a href="#top">Основы</a>
+      <a href="#level">PVE</a>
+      <a href="#magia">Ссылки</a>
+      <a href="#what">Сюжет</a>
+      <a href="#tips">Теории</a>
+      <a href="#faq">О нас</a>
+    </nav>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="stars stars--far" data-parallax="0.05"></div>
+        <div class="stars stars--near" data-parallax="0.1"></div>
+        <div class="hero-glow" data-parallax="0.14"></div>
+        <div class="orbit orbit--one" data-parallax="0.07"></div>
+        <div class="orbit orbit--two" data-parallax="0.12"></div>
+      </div>
+
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Основы · Гайд</p>
+          <h1>Эврика!</h1>
+          <p class="hero-lead">Хотите почувствовать дух MMO старой школы с бесконечным гриндом? Желаете получить ништяки, о существовании которых большинство даже не догадывается? Мечтаете о светящейся броне? Тогда этот гайд для вас!</p>
+          <ul class="hero-meta" aria-label="Кратко о гайде">
+            <li>4 инстанса</li>
+            <li>Anemos → Hydatos</li>
+            <li>7 разделов</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#what">Читать гайд</a>
+            <a class="btn btn-ghost" href="#quick">Быстрые ссылки</a>
+          </div>
+        </div>
+
+        <figure class="hero-art" data-parallax="0.045">
+          <span class="hero-art-tag" aria-hidden="true">Сектор 04</span>
+          <img src="assets/img/eureka-hero.webp" alt="Пять персонажей медитируют на светящихся сферах над водой" width="1600" height="709" fetchpriority="high">
+          <figcaption>
+            <span>Anemos · Pagos · Pyros · Hydatos</span>
+            <span>Fig. 01</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="quick-links" id="quick" aria-labelledby="quick-title">
+      <div class="wrap">
+        <div class="quick-head">
+          <p class="section-kicker" id="quick-title">Начать с главного</p>
+          <p class="quick-note">Четыре коротких перехода по гайду</p>
+        </div>
+        <div class="quick-grid">
+          <a class="quick-card" href="#what">
+            <span class="quick-num">01</span>
+            <strong>С чего начать</strong>
+            <span class="quick-desc">Вход, четыре зоны и уровни</span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="#level">
+            <span class="quick-num">02</span>
+            <strong>Прокачка EL</strong>
+            <span class="quick-desc">Фейты, погода и спрайты</span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="#magia">
+            <span class="quick-num">03</span>
+            <strong>Магическая доска</strong>
+            <span class="quick-desc">Стихии, магициты и макросы</span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="#tips">
+            <span class="quick-num">04</span>
+            <strong>Советы</strong>
+            <span class="quick-desc">Шесть привычек, экономящих время</span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap article-layout">
+      <aside class="toc" aria-label="Содержание гайда">
+        <p class="toc-title">Содержание</p>
+        <ol>
+          <li><a href="#what">Что такое Эврика?</a></li>
+          <li><a href="#basics">Базовые знания</a></li>
+          <li><a href="#level">Elemental Level</a></li>
+          <li><a href="#magia">Магия и макросы</a></li>
+          <li><a href="#tips">Советы</a></li>
+          <li><a href="#loot">Маунт и дроп</a></li>
+          <li><a href="#faq">Вопросы и ответы</a></li>
+        </ol>
+      </aside>
+
+      <article class="article">
+        <details class="mobile-toc">
+          <summary>Содержание гайда</summary>
+          <ol>
+            <li><a href="#what">Что такое Эврика?</a></li>
+            <li><a href="#basics">Базовые знания</a></li>
+            <li><a href="#level">Elemental Level</a></li>
+            <li><a href="#magia">Магия и макросы</a></li>
+            <li><a href="#tips">Советы</a></li>
+            <li><a href="#loot">Маунт и дроп</a></li>
+            <li><a href="#faq">Вопросы и ответы</a></li>
+          </ol>
+        </details>
+
+        <section class="section reveal" id="what">
+          <p class="section-label">01 / Введение</p>
+          <h2>Что такое Эврика?</h2>
+          <p class="lead has-dropcap">Эврика — это четыре инстанса, связанных единой сюжетной линией: Anemos, Pagos, Pyros и Hydatos. Первый открывается после прохождения 4.0 MSQ Stormblood по квесту «And We Shall Call It Eureka» в Rhalgr’s Reach (X:9.8; Y:12.5). Вход расположен в Кугане у NPC Rodney (X:8.5; Y:14.2), ближайший телепорт — Pier #1.</p>
+          <p>Внутри вас ждут Elemental Level, Магическая доска, погодные условия, редкие монстры и отдельная ветка реликвий. Группу можно собрать прямо в инстансе или зайти пачкой — главное, чтобы все были в Кугане.</p>
+
+          <div class="zone-strip" role="list" aria-label="Зоны Эврики и максимальные уровни">
+            <div class="zone" role="listitem">
+              <span>Зона I</span>
+              <strong>Anemos</strong>
+              <em>до 20 уровня</em>
+            </div>
+            <div class="zone" role="listitem">
+              <span>Зона II</span>
+              <strong>Pagos</strong>
+              <em>до 35 уровня</em>
+            </div>
+            <div class="zone" role="listitem">
+              <span>Зона III</span>
+              <strong>Pyros</strong>
+              <em>до 50 уровня</em>
+            </div>
+            <div class="zone" role="listitem">
+              <span>Зона IV</span>
+              <strong>Hydatos</strong>
+              <em>до 60 уровня</em>
+            </div>
+          </div>
+
+          <div class="note note--field">
+            <p class="note-title">Совет новичку</p>
+            <p>Не пытайтесь пройти Эврику в одиночку. Здесь почти всё завязано на пати, фейты и таймеры — начните с <a class="inline" href="#basics">базовых правил</a>, а трекер фейтов держите открытым во второй вкладке.</p>
+          </div>
+        </section>
+
+        <section class="section reveal" id="basics">
+          <p class="section-label">02 / Перед стартом</p>
+          <h2>Базовые знания</h2>
+          <p>Шесть правил, которые лучше запомнить до первого входа в инстанс.</p>
+          <ol class="facts-list">
+            <li>При входе группой вся пати должна находиться в Кугане.</li>
+            <li>Elemental Level привязан к персонажу — классы можно менять по мере необходимости.</li>
+            <li>PT (Pull Time) — время пула фейта. Обычно это 27 минут, на дата-центре Light — 25.</li>
+            <li>Лут с фейта доступен, если ваш уровень совпадает с уровнем фейта или ниже на 1.</li>
+            <li>Максимальная разница уровней в группе — 8. При 9+ новички не получают опыт.</li>
+            <li>Самые выгодные мобы для быстрого кача — те, что выше вас на 6 уровней.</li>
+          </ol>
+        </section>
+
+        <section class="section reveal" id="level">
+          <p class="section-label">03 / Прокачка</p>
+          <h2>Elemental Level</h2>
+          <div class="level-grid">
+            <div class="level-copy">
+              <p>Боевая система в Эврике завязана на стихийном взаимодействии, поэтому опыт получает только Elemental Level, а не класс. Его повышают убийство мобов, еженедельные задачи Challenge Log и фейты Notorious Monster.</p>
+              <p>Фейты — основной способ прокачки и добычи кристаллов. Если ваш EL ниже уровня NM на 3 и больше, опыта дадут гораздо меньше; лут — только при разнице не больше 1.</p>
+              <p>Погодные спрайты появляются в подходящую погоду: ледяные — в снег, водяные — в дождь, ветряные — в бурю. Ashkin выходят ночью, с 18:00 до 06:00 по эорзейскому времени.</p>
+            </div>
+            <figure class="article-figure figure-plate level-figure">
+              <img src="assets/img/eureka-wheel.webp" alt="Схема стихийных взаимодействий: Wind, Fire, Ice и Lightning, Earth, Water" width="530" height="280" loading="lazy">
+              <figcaption>Стихийные связи: атакуйте мобов противоположной стихией.</figcaption>
+            </figure>
+          </div>
+          <div class="note note--warn">
+            <p class="note-title">Важно</p>
+            <p>Смерть в инстансе не отнимает опыт сама по себе — но если встать на базе, вы потеряете часть Elemental XP и можете понизить уровень.</p>
+          </div>
+        </section>
+
+        <section class="section reveal" id="magia">
+          <p class="section-label">04 / Механика</p>
+          <h2>Магия: доска и макросы</h2>
+          <p>Magia Board даёт бонус к урону по мобам противоположной стихии и защиту от «своей». Один магицит добавляет 10%, пять — 50%. Переключайте доску правой кнопкой мыши по полоске HP моба или командами.</p>
+
+          <div class="macro-card">
+            <div class="macro-head">
+              <span>Макросы доски</span>
+              <button class="copy-btn" type="button" data-copy="#magia-commands">Скопировать</button>
+            </div>
+            <pre id="magia-commands"><code>/magiaattack
+/magiadefense
+/magiaauto</code></pre>
+          </div>
+
+          <p>Команда <code class="inline-code">/magiaattack</code> переводит доску в атаку, <code class="inline-code">/magiadefense</code> — в защиту, а <code class="inline-code">/magiaauto</code> подбирает стихию автоматически при взятии цели в таргет.</p>
+
+          <div class="note note--field">
+            <p class="note-title">Полевая заметка</p>
+            <p>Все пять магицитов лучше вставить в одну стихию. При переключении в защиту кристаллы, не совпавшие с нужной стихией, уедут дальше по кругу и бонуса не дадут.</p>
+          </div>
+
+          <p>Магициты для доски выдаются по ходу квестовой линейки Анемоса; ещё два можно купить за редкие материалы с фейтов Пироса и Хидатоса. В одну стихию помещается не больше пяти камней.</p>
+        </section>
+
+        <section class="section reveal" id="tips">
+          <p class="section-label">05 / Практика</p>
+          <h2>Советы</h2>
+          <p>Шесть привычек, которые заметно ускоряют прокачку и берегут нервы.</p>
+          <div class="tips-grid">
+            <article class="tip-card">
+              <span class="tip-num">01</span>
+              <h3>Potion of Harmony</h3>
+              <p>Покупайте банки на аукционе: +10% к получаемому Elemental опыту на 60–90 минут.</p>
+            </article>
+            <article class="tip-card">
+              <span class="tip-num">02</span>
+              <h3>Ищите феечку</h3>
+              <p>Баф на опыт, урон и автореген на целый час. Координаты феи скидывайте в чат: ПКМ + Ctrl по карте.</p>
+            </article>
+            <article class="tip-card">
+              <span class="tip-num">03</span>
+              <h3>Не вставайте сами</h3>
+              <p>Ждите воскрешения: подъём на базе отнимает опыт и может понизить Elemental Level.</p>
+            </article>
+            <article class="tip-card">
+              <span class="tip-num">04</span>
+              <h3>Не спешите уходить с острова</h3>
+              <p>Набейте пару уровней сверх максимума зоны — стартовать в следующей локации будет заметно легче.</p>
+            </article>
+            <article class="tip-card">
+              <span class="tip-num">05</span>
+              <h3>Держите Eurekan Potion наготове</h3>
+              <p>Реген 40 секунд при рекасте 45 секунд — заметно выгоднее обычных банок на HP.</p>
+            </article>
+            <article class="tip-card">
+              <span class="tip-num">06</span>
+              <h3>Следите за Chain-бонусами</h3>
+              <p>Доводите цепочку до 30 убийств: каждые пять мобов дают дополнительный опыт и награды.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section reveal" id="loot">
+          <p class="section-label">06 / Награды</p>
+          <h2>Маунт и дроп</h2>
+          <figure class="article-figure article-figure--wide">
+            <img src="assets/img/eureka-mount.webp" alt="Персонаж в ведьмовской шляпе едет на маунте-тираннозавре в Эврике" width="1400" height="788" loading="lazy">
+            <figcaption>Тираннозавр из Anemos Lockbox — один из самых известных дропов Анемоса.</figcaption>
+          </figure>
+          <p>С фейтовых сундуков <strong>Anemos Lockbox</strong> можно выбить маунта Тираннозавра, бардинг на чокобо, миньонов и свитки с музыкой. С Пазузу падает карта для Triple Triad, а с Simurghasbord — сапоги, ускоряющие спринт в городах на 10 секунд.</p>
+          <p>Реликвии начинаются с классового квеста 70 уровня: оружие в Анемосе улучшается у Герольда за Protean Crystals и перья Пазузу. Броня же прокачивается только ради возможности покраски — светящийся сет начинается уже в Пиросе.</p>
+        </section>
+
+        <section class="section reveal" id="faq">
+          <p class="section-label">07 / Коротко</p>
+          <h2>Вопросы и ответы</h2>
+          <div class="faq">
+            <details open>
+              <summary>Можно ли качать классы внутри Эврики?</summary>
+              <div class="faq-body">
+                <p>Нет. Весь получаемый опыт идёт только в Elemental Level, а классы можно свободно менять по мере необходимости.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Обязательно ли делать сюжетные квесты?</summary>
+              <div class="faq-body">
+                <p>Да. Они нужны для прогрессии по локациям и выдачи магицитов для Магической доски — без них далеко не уехать.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Что будет, если встать на базе?</summary>
+              <div class="faq-body">
+                <p>Вы потеряете часть Elemental XP и можете понизить уровень. Лучше дождаться воскрешения и скинуть координаты в <code class="inline-code">/shout</code>.</p>
+              </div>
+            </details>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="UFO Database — наверх">
+            <img class="brand-logo" src="assets/img/logo-ufo.png" alt="" width="46" height="46">
+            <span class="brand-text">
+              <strong>UFO</strong>
+              <small>Database</small>
+            </span>
+          </a>
+          <p>Неофициальный русскоязычный справочник по Final Fantasy XIV. Собрано сообществом UFO с серверов Louisoix, Cerberus, Spriggan, Phantom, Twintania и Zodiark.</p>
+        </div>
+        <div>
+          <p class="footer-title">Гайд</p>
+          <ul class="footer-links">
+            <li><a href="#what">Что такое Эврика?</a></li>
+            <li><a href="#level">Elemental Level</a></li>
+            <li><a href="#magia">Магия и макросы</a></li>
+            <li><a href="#faq">Вопросы и ответы</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">Сообщество</p>
+          <ul class="footer-links">
+            <li><a href="#quick">Быстрые ссылки</a></li>
+            <li><a href="#tips">Советы</a></li>
+            <li><a href="#top">Наверх ↑</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 UFO Database · Прототип страницы</span>
+        <a href="#top">Вернуться к началу ↑</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="assets/js/page.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+{
+  "layout": "guide",
+  "slug": "newbie",
+  "output": "site-next/newbie/index.html",
+  "asset_base": "/assets/",
+  "favicon": "icons/favicon.ico",
+  "theme_color": "#090C14",
+  "title": "Советы новичкам — UFO Database",
+  "description": "Ответы на вопросы новичков Final Fantasy XIV: покупка игры и подписка, выбор класса, сюжет, прокачка, экипировка и гламуры.",
+  "eyebrow": "Основы · ЧаВо",
+  "heading": "Новичкам",
+  "lead": "Ответы на вопросы, которые задаёт себе каждый новичок в Final Fantasy XIV: покупка игры, подписка, выбор класса, сюжет и первые шаги.",
+  "hero_actions": [],
+  "quick": {
+    "title": "Начать с главного",
+    "note": "Шесть переходов по вопросам новичков",
+    "items": [
+      {
+        "href": "#start",
+        "title": "С чего начать",
+        "desc": "Игра, подписка и язык"
+      },
+      {
+        "href": "#first-steps",
+        "title": "Первые шаги",
+        "desc": "Класс, компания, данжи"
+      },
+      {
+        "href": "#progress",
+        "title": "Прогрессия",
+        "desc": "Гир и прокачка"
+      },
+      {
+        "href": "#play-well",
+        "title": "Как играть хорошо",
+        "desc": "Ротации и интерфейс"
+      },
+      {
+        "href": "#glamour-money",
+        "title": "Гламуры и деньги",
+        "desc": "Экономика и внешний вид"
+      },
+      {
+        "href": "#misc",
+        "title": "Мелкие вопросы",
+        "desc": "Миньоны и чек-лист"
+      }
+    ]
+  },
+  "footer_links": [
+    "start",
+    "first-steps",
+    "progress",
+    "misc"
+  ],
+  "body": "pages/newbie.body.html",
+  "og_image": "img/og-default.webp",
+  "hero": {
+    "image": "media/newbie/dark-screen.gif",
+    "alt": "Мем: экран Final Fantasy XIV резко темнеет — «ЧаВо, я куда-то нажал, и всё потемнело»",
+    "width": 500,
+    "height": 281,
+    "aspect": "500 / 281",
+    "caption": "ЧаВо, я куда-то нажал, и всё потемнело"
+  }
+}

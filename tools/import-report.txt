@@ -1,0 +1,40 @@
+UFO_Site — отчёт одноразового импорта с Tilda
+====================================================
+Источник: https://ufodatabase.tilda.ws (sitemap.xml)
+Дата импорта (UTC): 2026-12-15 20:27:11
+Скрипт sync.py после импорта удалён по решению проекта; повторные запуски не предусмотрены.
+
+Страниц: 29 -> site/index.html + site/<slug>/index.html
+Страницы: index, guidespve, hudguides, craftgathering, fashion, sidequests, extremes, about, minions, casino, eureka, treasurehunt, relics, hunt, newbie, housing, macro, sightseeing, grandcompany, story, extremes2, submarines, bozja, pro-relics, battlecontent, collectables, fates, stats, occult
+
+Что сделано:
+- Tilda-промо-футер «Made on Tilda» (включая комментарий-маркер для его возврата скриптом) и счётчик tilda-stat вырезаны со всех страниц.
+- Скрипты tilda-fallback (neo.tildacdn.com / neo.tildaapi.com) и tilda-events (клик-трекинг) удалены; dns-prefetch/preconnect и data-tilda-event-name убраны.
+- Все ассеты Tilda (картинки, CSS, JS, шрифты KaTeX, favicon) скачаны в site/assets/vendor/ и URL переписаны на локальные.
+- Активные динамические загрузки в JS переписаны на локальные файлы: KaTeX (/stats), спиннер видео-обложки, tilda-undercut.
+- Roboto перенесён с Google Fonts в site/assets/fonts/ (woff2 + roboto.css).
+- Внешние hotlink-картинки скачаны в site/assets/external/; битые проверены через Wayback Machine.
+- canonical, og:url, og:image/itemprop, sitemap.xml и robots.txt переведены на https://ufo.example.com (плейсхолдер).
+- meta robots=nofollow сохранён как на Tilda; robots.txt очищен от Tilda-правил.
+- 11 YouTube-встроек на 4 страницах (bozja — 1, eureka — 3, hunt — 1, occult — 6) оставлены как встройки YouTube; внешние ссылки не тронуты.
+
+Скачано:
+- Tilda-ассеты: 653 файлов (+60 доп. из CSS/JS), 199.0 МБ
+- Локальные копии для динамических загрузчиков: 3 файла (katex.min.js, tilda-undercut, spinner-white.gif)
+- Шрифты Roboto (woff2): 9 файлов
+- Внешние картинки: 34 шт., 47.9 МБ
+- Итого site/: 250.4 МБ
+
+Битые внешние URL картинок (не скачаны; оставлены как на Tilda; в HTML это внешние ссылки <a href>, а не <img>):
+- [eureka] https://64.media.tumblr.com/35a591e376ea6f292c79eafb923fa6b4/tumblr_inline_phru58N0Nd1uc0bug_1280.jpg  (dead)
+- [extremes] https://cdn.discordapp.com/attachments/877693990693126155/1015057766756401242/unknown.png  (dead)
+
+Проверка HTML/CSS/XML/TXT: внешних URL на tildacdn / tildaapi / fonts.googleapis / fonts.gstatic / ufodatabase.tilda.ws / tilda.cc не осталось.
+
+В локальных JS остались строковые URL Tilda (мёртвый код/фолбэки, 2):
+- assets/vendor/static/js/tilda-scripts-3.0.min.js: https://tilda.cc
+- assets/vendor/static/js/tilda-scripts-3.0.min.js: https://tilda.cc/registration/
+
+Примечания:
+- Все ссылки внутри страниц ведут на чистые URL (/eureka, /hunt, ...); структура site/<slug>/index.html.
+- Домен-плейсхолдер https://ufo.example.com заменяется скриптом deploy/set-domain.sh при деплое.

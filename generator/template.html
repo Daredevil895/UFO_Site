@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${title}</title>
+  <meta name="description" content="${description}">
+  <meta name="robots" content="nofollow">
+  <link rel="canonical" href="${canonical_url}">
+  <meta property="og:title" content="${title}">
+  <meta property="og:description" content="${description}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="${canonical_url}">
+${og_image_tag}
+  <meta name="theme-color" content="${theme_color}">
+  <link rel="icon" href="${asset_base}${favicon}">
+  <link rel="stylesheet" href="${asset_base}css/fonts.css">
+  <link rel="stylesheet" href="${asset_base}css/base.css">
+  <link rel="stylesheet" href="${asset_base}css/theme-journal.css">
+  <link rel="stylesheet" href="${asset_base}css/theme-journal-dark.css">
+${page_styles}
+${extra_head}
+  <script>
+    (function () {
+      var theme = 'light';
+      try {
+        var saved = window.localStorage.getItem('ufo-reading-theme');
+        if (saved === 'dark' || saved === 'light') theme = saved;
+      } catch (e) {}
+      document.documentElement.dataset.theme = theme;
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+</head>
+<body class="theme-journal">
+  <a class="skip-link" href="#content">К содержанию</a>
+  <div class="read-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="${site_name} — на главную">
+        <img class="brand-logo" src="${asset_base}img/logo-ufo.png" alt="" width="46" height="46">
+        <span class="brand-text">
+          <strong>${brand_primary}</strong>
+          <small>${brand_secondary}</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+${nav_desktop}
+      </nav>
+
+      <div class="header-actions">
+        <div class="theme-switch" role="group" aria-label="Тема чтения">
+          <button type="button" data-theme-choice="light" aria-pressed="true" aria-label="Светлая тема">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/>
+            </svg>
+            <span class="theme-switch-label">Светлая</span>
+          </button>
+          <button type="button" data-theme-choice="dark" aria-pressed="false" aria-label="Тёмная тема">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"/>
+            </svg>
+            <span class="theme-switch-label">Тёмная</span>
+          </button>
+        </div>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">
+          <span class="menu-toggle-bars" aria-hidden="true"></span>
+          <span>Меню</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильная навигация" hidden>
+${nav_mobile}
+    </nav>
+  </header>
+
+  <main id="content">
+${main}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="/" aria-label="${site_name} — на главную">
+            <img class="brand-logo" src="${asset_base}img/logo-ufo.png" alt="" width="46" height="46">
+            <span class="brand-text">
+              <strong>${brand_primary}</strong>
+              <small>${brand_secondary}</small>
+            </span>
+          </a>
+          <p>${footer_note}</p>
+        </div>
+        <div>
+          <p class="footer-title">${footer_guide_title}</p>
+          <ul class="footer-links">
+${footer_guide_links}
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">Сообщество</p>
+          <ul class="footer-links">
+${footer_community_links}
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>${footer_bottom}</span>
+        <a href="#top">${footer_back}</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="${asset_base}js/page.js" defer></script>
+${extra_scripts}
+</body>
+</html>

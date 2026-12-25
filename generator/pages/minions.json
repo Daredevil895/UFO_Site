@@ -1,0 +1,55 @@
+{
+  "layout": "guide",
+  "slug": "minions",
+  "output": "site-next/minions/index.html",
+  "asset_base": "/assets/",
+  "favicon": "icons/favicon.ico",
+  "title": "Миньоны — UFO Database",
+  "description": "Полезные ресурсы для коллекционеров: трекеры миньонов, гайды по получению и взаимодействию с миньонами в Final Fantasy XIV.",
+  "eyebrow": "Зоология UFO",
+  "heading": "Мой маленький миньон",
+  "lead": "Gonna catch 'em all!",
+  "hero": {
+    "image": "media/minions/hero.webp",
+    "alt": "Коллекция миньонов Final Fantasy XIV",
+    "width": 1500,
+    "height": 521,
+    "aspect": "1500 / 521",
+    "caption": "Миньоны · Final Fantasy XIV"
+  },
+  "hero_actions": [],
+  "quick": {
+    "title": "Начать с главного",
+    "note": "Ресурсы для коллекционеров",
+    "items": [
+      {
+        "href": "#collections",
+        "title": "Коллекции",
+        "desc": "Трекеры миньонов с фильтрацией"
+      },
+      {
+        "href": "#by-patch",
+        "title": "Сортировка по патчам",
+        "desc": "Гайды от A Realm Reborn до Dawntrail"
+      },
+      {
+        "href": "#by-method",
+        "title": "По методу получения",
+        "desc": "Крафт, ретейнеры, данжи и контейнеры"
+      },
+      {
+        "href": "#interactions",
+        "title": "Взаимодействие с миньонами",
+        "desc": "Реддиты про реплики и титул Mammeteer"
+      }
+    ]
+  },
+  "footer_links": [
+    "collections",
+    "by-patch",
+    "by-method",
+    "interactions"
+  ],
+  "body": "pages/minions.body.html",
+  "og_image": "media/minions/hero.webp"
+}

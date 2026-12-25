@@ -1,0 +1,282 @@
+{
+  "name": "UFO Database",
+  "domain": "ufo.daredevil895.top",
+  "brand": [
+    "UFO",
+    "Database"
+  ],
+  "nav": [
+    {
+      "label": "Основы",
+      "href": "",
+      "children": [
+        {
+          "label": "Советы новичкам",
+          "href": "/newbie",
+          "icon": "sprout"
+        },
+        {
+          "label": "Крутые сайдквесты",
+          "href": "/sidequests",
+          "icon": "scroll-text"
+        },
+        {
+          "label": "Крафт и сбор",
+          "href": "/craftgathering",
+          "icon": "hammer"
+        },
+        {
+          "label": "Гранд Компани",
+          "href": "/grandcompany",
+          "icon": "shield"
+        },
+        {
+          "label": "Релики",
+          "href": "/relics",
+          "icon": "gem"
+        },
+        {
+          "label": "Гламуры",
+          "href": "/fashion",
+          "icon": "shirt"
+        },
+        {
+          "label": "Миньоны",
+          "href": "/minions",
+          "icon": "paw-print"
+        },
+        {
+          "label": "Казино",
+          "href": "/casino",
+          "icon": "dices"
+        },
+        {
+          "label": "Карты сокровищ",
+          "href": "/treasurehunt",
+          "icon": "map"
+        },
+        {
+          "label": "Хаусинг",
+          "href": "/housing",
+          "icon": "house"
+        },
+        {
+          "label": "Подлодки",
+          "href": "/submarines",
+          "icon": "anchor"
+        },
+        {
+          "label": "Макросы",
+          "href": "/macro",
+          "icon": "terminal"
+        },
+        {
+          "label": "Sightseeing Log",
+          "href": "/sightseeing",
+          "icon": "telescope"
+        }
+      ]
+    },
+    {
+      "label": "PVE",
+      "href": "",
+      "children": [
+        {
+          "label": "Выпрямление рук",
+          "href": "/guidespve",
+          "icon": "swords"
+        },
+        {
+          "label": "Энкаунтеры",
+          "href": "/battlecontent",
+          "icon": "target"
+        },
+        {
+          "label": "Редкие фейты",
+          "href": "/fates",
+          "icon": "sparkles"
+        },
+        {
+          "label": "Хант трейны",
+          "href": "/hunt",
+          "icon": "radar"
+        },
+        {
+          "label": "Дип данжи",
+          "href": "https://steamcommunity.com/sharedfiles/filedetails/?id=3530318784",
+          "icon": "door-open"
+        },
+        {
+          "label": "Эврика",
+          "href": "/eureka",
+          "icon": "waves"
+        },
+        {
+          "label": "Бозжа",
+          "href": "/bozja",
+          "icon": "flag"
+        },
+        {
+          "label": "Оккульт Кресент",
+          "href": "/occult",
+          "icon": "moon"
+        },
+        {
+          "label": "Игровые статы",
+          "href": "/stats",
+          "icon": "calculator"
+        }
+      ]
+    },
+    {
+      "label": "Ссылки",
+      "href": "",
+      "children": [
+        {
+          "label": "Обзор цен маркета",
+          "href": "https://universalis.app/",
+          "icon": "chart-line"
+        },
+        {
+          "label": "База данных итемов",
+          "href": "https://www.garlandtools.org/db/",
+          "icon": "database"
+        },
+        {
+          "label": "Трекер S-ок и фейтов",
+          "href": "https://faloop.app/",
+          "icon": "map-pin"
+        },
+        {
+          "label": "Куда слить валюту",
+          "href": "https://ffxivteamcraft.com/currency-spending",
+          "icon": "coins"
+        },
+        {
+          "label": "FF Collect",
+          "href": "https://ffxivcollect.com/",
+          "icon": "trophy"
+        },
+        {
+          "label": "Lalachievements",
+          "href": "https://lalachievements.com/",
+          "icon": "award"
+        },
+        {
+          "label": "Faux Hollows",
+          "href": "https://docs.google.com/spreadsheets/d/1mUyCzlzDmdXMwaSTUgWXtEA45oJNn-iB4_bVM43zf58/edit#gid=2064513493",
+          "icon": "gamepad-2"
+        },
+        {
+          "label": "Покраска чокобо",
+          "href": "https://ffxivchocobo.com/",
+          "icon": "palette"
+        },
+        {
+          "label": "FF Logs",
+          "href": "https://www.fflogs.com/",
+          "icon": "bar-chart-3"
+        }
+      ]
+    },
+    {
+      "label": "Сюжет",
+      "href": "",
+      "children": [
+        {
+          "label": "Перевод и пересказ",
+          "href": "/story",
+          "icon": "book-open"
+        },
+        {
+          "label": "Перевод новелл",
+          "href": "https://vk.com/@fromfinalfantasyfan",
+          "icon": "feather"
+        },
+        {
+          "label": "Статьи от FFXIV Unite",
+          "href": "https://vk.com/@ffxivunite",
+          "icon": "newspaper"
+        },
+        {
+          "label": "О драконах",
+          "href": "https://vk.com/wall-92596910_2134",
+          "icon": "flame"
+        },
+        {
+          "label": "Рыцари Ишгарда",
+          "href": "https://vk.com/wall-92596910_7806",
+          "icon": "shield"
+        },
+        {
+          "label": "Легаси версия",
+          "href": "https://vk.com/wall-92596910_5120",
+          "icon": "archive"
+        }
+      ]
+    },
+    {
+      "label": "Теории",
+      "href": "",
+      "children": [
+        {
+          "label": "Фанатские теории",
+          "href": "https://www.reddit.com/r/ffxiv/comments/3n28il/any_good_fantheories_for_ffxiv/",
+          "icon": "lightbulb"
+        },
+        {
+          "label": "Пролом 4-ой стены",
+          "href": "https://www.reddit.com/r/ffxiv/comments/3d9xhu/foreshadowing_or_just_me_over_thinking_it/",
+          "icon": "brick-wall"
+        },
+        {
+          "label": "Конспирологический айсберг",
+          "href": "https://www.reddit.com/r/ffxiv/comments/hs0fi5/the_iceberg_of_final_fantasy_14_secrets_and/",
+          "icon": "mountain-snow"
+        },
+        {
+          "label": "Его объяснение",
+          "href": "https://www.reddit.com/r/ffxiv/comments/hskzt7/explanation_of_the_terms_in_the_iceberg_of_final/",
+          "icon": "message-square-text"
+        },
+        {
+          "label": "Мультивселенная FF",
+          "href": "https://www.reddit.com/r/FanTheories/comments/23lus8/all_final_fantasy_games_exist_in_a_tightly/",
+          "icon": "orbit"
+        },
+        {
+          "label": "Айсберг оптимизации",
+          "href": "https://www.reddit.com/r/ffxiv/comments/jmzjtk/the_ffxiv_optimization_iceberg/",
+          "icon": "cpu"
+        }
+      ]
+    },
+    {
+      "label": "О нас",
+      "href": "/about",
+      "children": []
+    },
+    {
+      "label": "На главную",
+      "href": "/",
+      "children": []
+    }
+  ],
+  "footer_note": "Неофициальный русскоязычный справочник по Final Fantasy XIV. Собрано сообществом UFO с серверов Louisoix, Cerberus, Spriggan, Phantom, Twintania и Zodiark.",
+  "footer_community": [
+    {
+      "label": "На главную",
+      "href": "/"
+    },
+    {
+      "label": "О нас",
+      "href": "/about"
+    },
+    {
+      "label": "Наверх ↑",
+      "href": "#top"
+    }
+  ],
+  "footer_bottom": "© 2026 UFO Database",
+  "footer_back": "Вернуться к началу ↑"
+}

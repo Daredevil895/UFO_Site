@@ -1,0 +1,55 @@
+{
+  "layout": "guide",
+  "slug": "sightseeing",
+  "output": "site-next/sightseeing/index.html",
+  "asset_base": "/assets/",
+  "favicon": "icons/favicon.ico",
+  "title": "Sightseeing Log — UFO Database",
+  "description": "Висты и ссылки на гайды: где найти места из Sightseeing Log в Final Fantasy XIV по всем дополнениям.",
+  "eyebrow": "Исследователи UFO",
+  "heading": "Sightseeing Log",
+  "lead": "Где? Ищем места из сайтсинг-лога.",
+  "hero": {
+    "image": "media/sightseeing/hero.webp",
+    "alt": "Sightseeing Log в Final Fantasy XIV",
+    "width": 1600,
+    "height": 412,
+    "aspect": "1600 / 412",
+    "caption": "Sightseeing Log · Final Fantasy XIV"
+  },
+  "hero_actions": [],
+  "quick": {
+    "title": "Начать с главного",
+    "note": "Висты по дополнениям",
+    "items": [
+      {
+        "href": "#basics",
+        "title": "С чего начать",
+        "desc": "База знаний и трекер погоды"
+      },
+      {
+        "href": "#arr",
+        "title": "A Realm Reborn",
+        "desc": "Таблица, видео и прогноз погоды"
+      },
+      {
+        "href": "#endwalker",
+        "title": "Endwalker",
+        "desc": "Координаты, гайды и Radz-at-Han"
+      },
+      {
+        "href": "#dawntrail",
+        "title": "Dawntrail",
+        "desc": "Все координаты и Hunu'iliy Tower"
+      }
+    ]
+  },
+  "footer_links": [
+    "basics",
+    "arr",
+    "heavensward",
+    "dawntrail"
+  ],
+  "body": "pages/sightseeing.body.html",
+  "og_image": "media/sightseeing/hero.webp"
+}

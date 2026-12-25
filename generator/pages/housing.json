@@ -1,0 +1,28 @@
+{
+  "layout": "hub",
+  "slug": "housing",
+  "output": "site-next/housing/index.html",
+  "asset_base": "/assets/",
+  "favicon": "icons/favicon.ico",
+  "title": "Хаусинг — UFO Database",
+  "description": "Хаусинг в Final Fantasy XIV: гайды по покупке дома, каталоги мебели, дизайн-проекты и готовые решения.",
+  "theme_color": "#090C14",
+  "eyebrow": "Основы · Housing",
+  "heading": "Хаусинг",
+  "lead": "Домовладение и дизайн интерьера в Final Fantasy XIV: где купить дом, из чего собрать обстановку и где искать вдохновение.",
+  "hero": {
+    "image": "media/housing/hero.webp",
+    "alt": "Уютная комната с белым креслом-мешком, растениями, мольбертом и мягкими игрушками",
+    "width": 1600,
+    "height": 682,
+    "aspect": "1600 / 682",
+    "caption": "Интерьер · Final Fantasy XIV"
+  },
+  "footer_section_title": "Разделы",
+  "footer_links": [
+    "property",
+    "design"
+  ],
+  "body": "pages/housing.body.html",
+  "og_image": "media/housing/hero.webp"
+}

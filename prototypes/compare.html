@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Прототипы страницы «Эврика» — UFO Database</title>
+  <link rel="icon" href="assets/img/logo-ufo.png">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <style>
+    :root {
+      --bg: #101218;
+      --surface: #171A22;
+      --surface-2: #1D212B;
+      --line: rgba(232, 238, 248, 0.11);
+      --ink: #F3F5F9;
+      --text: #C5CEDA;
+      --muted: #8793A6;
+      --cyan: #72D7F0;
+      --gold: #E0B565;
+      --wine: #B85C7E;
+      --sans: "Golos Text", system-ui, sans-serif;
+      --display: "Unbounded", "Golos Text", sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, monospace;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(900px 500px at 85% -5%, rgba(64, 142, 184, 0.15), transparent 65%),
+        var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 17px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; }
+    .wrap { width: min(1180px, 100% - 48px); margin-inline: auto; }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .topbar strong { color: var(--ink); font-weight: 600; }
+    .topbar .tag {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .intro { padding: 70px 0 44px; max-width: 880px; }
+    .kicker {
+      margin: 0 0 18px;
+      color: var(--cyan);
+      font-family: var(--mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0 0 22px;
+      color: var(--ink);
+      font-family: var(--display);
+      font-size: clamp(2.3rem, 5.4vw, 4.4rem);
+      font-weight: 650;
+      line-height: 1.02;
+      letter-spacing: -0.045em;
+      text-wrap: balance;
+    }
+    .intro .lead {
+      max-width: 44em;
+      margin: 0;
+      color: #B8C3D3;
+      font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+      line-height: 1.58;
+    }
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: linear-gradient(180deg, rgba(27, 32, 43, 0.9), rgba(21, 25, 34, 0.95));
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+      overflow: hidden;
+    }
+    .feature {
+      display: grid;
+      grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+      margin-bottom: 22px;
+    }
+    .feature-copy { padding: clamp(26px, 3.4vw, 44px); }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 20px;
+      padding: 5px 10px;
+      border: 1px solid rgba(114, 215, 240, 0.3);
+      border-radius: 999px;
+      background: rgba(114, 215, 240, 0.08);
+      color: var(--cyan);
+      font-family: var(--mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+    .badge::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+    .num {
+      margin: 0 0 8px;
+      color: var(--muted);
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    h2 {
+      margin: 0 0 16px;
+      color: var(--ink);
+      font-family: var(--display);
+      font-size: clamp(1.55rem, 2.5vw, 2.15rem);
+      font-weight: 600;
+      line-height: 1.12;
+      letter-spacing: -0.035em;
+    }
+    .card--codex h2 { font-family: "Literata", Georgia, serif; letter-spacing: -0.02em; }
+    .desc { margin: 0 0 18px; color: #B3BFD0; font-size: 15.5px; line-height: 1.58; }
+    .traits { margin: 0 0 22px; padding: 0; list-style: none; }
+    .traits li {
+      position: relative;
+      padding: 7px 0 7px 18px;
+      border-top: 1px solid var(--line);
+      color: #C6D0DF;
+      font-size: 14.5px;
+      line-height: 1.45;
+    }
+    .traits li:last-child { border-bottom: 1px solid var(--line); }
+    .traits li::before {
+      content: "";
+      position: absolute;
+      left: 2px;
+      top: 15px;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent, var(--cyan));
+    }
+    .palette { display: flex; gap: 8px; margin: 0 0 26px; }
+    .swatch {
+      width: 26px;
+      height: 26px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 50%;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 18px;
+      border-radius: 11px;
+      background: var(--btn-bg, var(--cyan));
+      color: var(--btn-ink, #071018);
+      font-size: 14.5px;
+      font-weight: 650;
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28); }
+    .btn span { font-family: var(--mono); }
+    .feature-media {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding: 18px 18px 18px 0;
+    }
+    .shot {
+      display: block;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: #0A0D14;
+    }
+    .shot img { width: 100%; transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1); }
+    .shot:hover img { transform: scale(1.015); }
+    .shot-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 104px;
+      gap: 12px;
+      align-items: stretch;
+    }
+    .shot-row .shot img { height: 100%; object-fit: cover; object-position: top; }
+    .alt-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      margin-bottom: 46px;
+    }
+    .alt-card { display: flex; flex-direction: column; }
+    .alt-card .shot { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; }
+    .alt-card .shot-row { padding: 12px 18px 0; grid-template-columns: minmax(0, 1fr) 92px; gap: 10px; }
+    .alt-body { padding: 24px 26px 28px; display: flex; flex-direction: column; align-items: flex-start; flex: 1; }
+    .alt-body .palette { margin-bottom: 20px; }
+    .alt-body .btn { margin-top: auto; }
+    .card--dark { --accent: #7ADCF5; --btn-bg: #6FCCE4; --btn-ink: #05121C; }
+    .card--codex { --accent: #E0B565; --btn-bg: #D9AE63; --btn-ink: #261827; }
+    .card--codex { background: linear-gradient(180deg, rgba(41, 29, 39, 0.92), rgba(27, 20, 29, 0.97)); }
+    .outro {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+      padding: 30px 0 58px;
+      border-top: 1px solid var(--line);
+    }
+    .outro h3 {
+      margin: 0 0 10px;
+      color: var(--ink);
+      font-family: var(--display);
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+    }
+    .outro p { margin: 0; color: var(--muted); font-size: 14.5px; line-height: 1.58; }
+    footer {
+      padding: 24px 0 34px;
+      border-top: 1px solid var(--line);
+      color: #778398;
+      font-size: 12.5px;
+    }
+    @media (max-width: 960px) {
+      .feature { grid-template-columns: 1fr; }
+      .feature-media { padding: 0 18px 18px; }
+      .outro { grid-template-columns: 1fr; gap: 20px; }
+    }
+    @media (max-width: 720px) {
+      .wrap { width: min(1180px, 100% - 32px); }
+      .intro { padding: 46px 0 32px; }
+      .alt-grid { grid-template-columns: 1fr; }
+      .shot-row { grid-template-columns: minmax(0, 1fr) 88px; }
+      .feature-media { padding: 0 12px 12px; }
+      .feature-copy { padding: 24px 20px 22px; }
+      .alt-body { padding: 20px 20px 24px; }
+      .topbar { font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap topbar">
+    <span><strong>UFO Database</strong> · прототип нового фронтенда</span>
+    <span class="tag">Выбрано: Полевой журнал · 2 альтернативы</span>
+  </div>
+
+  <main class="wrap">
+    <section class="intro">
+      <p class="kicker">Дизайн-прототип · страница «Эврика!»</p>
+      <h1>Одна страница.<br>Три визуальных языка.</h1>
+      <p class="lead">Для сравнения взята обычная содержательная страница гайда: герой, быстрые ссылки, оглавление, длинный текст, врезки, блок макросов, советы, изображения, FAQ и футер. Контент и структура у всех трёх вариантов одинаковые. <strong style="color:#F3F5F9;font-weight:600">Вариант A выбран и обновлён:</strong> превью в герое стало крупнее и ярче, без затемнения, а основу для чтения можно переключить на тёмную.</p>
+    </section>
+
+    <article class="card feature card--journal">
+      <div class="feature-copy">
+        <p class="badge">Выбрано</p>
+        <p class="num">Вариант A · обновлён</p>
+        <h2>Полевой журнал наблюдателя</h2>
+        <p class="desc">Космос остаётся атмосферой, но не мешает читать. Тёмный звёздный герой с крупным ярким превью сменяется спокойной «бумагой»; тему чтения можно переключить на тёмную.</p>
+        <ul class="traits">
+          <li>Большое яркое превью в герое — без затемнения и на весь экран</li>
+          <li>Переключатель темы чтения: светлая бумага или тёмный фон</li>
+          <li>Golos Text для текста, Unbounded для заголовков, JetBrains Mono для макросов</li>
+          <li>Бирюзовый акцент и коралловый только для важных предупреждений</li>
+        </ul>
+        <div class="palette" aria-label="Палитра варианта">
+          <span class="swatch" style="background:#090C14" title="#090C14"></span>
+          <span class="swatch" style="background:#F5F2EA" title="#F5F2EA"></span>
+          <span class="swatch" style="background:#0B6F8C" title="#0B6F8C"></span>
+          <span class="swatch" style="background:#5BC8E8" title="#5BC8E8"></span>
+          <span class="swatch" style="background:#C8443F" title="#C8443F"></span>
+        </div>
+        <a class="btn" href="field-journal.html">Открыть страницу <span>→</span></a>
+      </div>
+      <div class="feature-media">
+        <a class="shot" href="field-journal.html" aria-label="Открыть вариант «Полевой журнал наблюдателя»">
+          <img src="assets/previews/journal-top.webp" alt="Первый экран варианта «Полевой журнал наблюдателя»" width="960" height="600">
+        </a>
+        <div class="shot-row">
+          <a class="shot" href="field-journal.html" aria-label="Тёмная тема чтения в варианте «Полевой журнал наблюдателя»">
+            <img src="assets/previews/journal-dark.webp" alt="Тёмная тема чтения в варианте «Полевой журнал наблюдателя»" width="960" height="600" loading="lazy">
+          </a>
+          <a class="shot" href="field-journal.html" aria-label="Мобильная версия «Полевой журнал наблюдателя»">
+            <img src="assets/previews/journal-mobile.webp" alt="Мобильный первый экран варианта «Полевой журнал наблюдателя»" width="390" height="844" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <section class="alt-grid" aria-label="Альтернативные варианты">
+      <article class="card alt-card card--dark">
+        <a class="shot" href="dark-observatory.html" aria-label="Открыть вариант «Тёмная обсерватория»">
+          <img src="assets/previews/dark-top.webp" alt="Первый экран варианта «Тёмная обсерватория»" width="960" height="600">
+        </a>
+        <div class="shot-row">
+          <a class="shot" href="dark-observatory.html" aria-label="Статья в варианте «Тёмная обсерватория»">
+            <img src="assets/previews/dark-article.webp" alt="Статья с оглавлением в варианте «Тёмная обсерватория»" width="960" height="600" loading="lazy">
+          </a>
+          <a class="shot" href="dark-observatory.html" aria-label="Мобильная версия «Тёмная обсерватория»">
+            <img src="assets/previews/dark-mobile.webp" alt="Мобильный первый экран варианта «Тёмная обсерватория»" width="390" height="844" loading="lazy">
+          </a>
+        </div>
+        <div class="alt-body">
+          <p class="num">Вариант B</p>
+          <h2>Тёмная обсерватория</h2>
+          <p class="desc">Эволюция текущего тёмного настроения, но без «чёрного квадрата»: глубокий сине-чёрный, мягкие стеклянные карточки, крупный арт на весь герой и один холодный акцент.</p>
+          <ul class="traits">
+            <li>Целиком тёмная тема для тех, кто не хочет светлого сайта</li>
+            <li>Полноэкранный герой с артом и параллаксом</li>
+            <li>Меньше контраста, чем в старом тёмном сайте</li>
+            <li>Компромисс: атмосферно, но длинные тексты читаются тяжелее светлых</li>
+          </ul>
+          <div class="palette" aria-label="Палитра варианта">
+            <span class="swatch" style="background:#070B13" title="#070B13"></span>
+            <span class="swatch" style="background:#101927" title="#101927"></span>
+            <span class="swatch" style="background:#6FCCE4" title="#6FCCE4"></span>
+            <span class="swatch" style="background:#C7D2E3" title="#C7D2E3"></span>
+            <span class="swatch" style="background:#FF9382" title="#FF9382"></span>
+          </div>
+          <a class="btn" href="dark-observatory.html">Открыть страницу <span>→</span></a>
+        </div>
+      </article>
+
+      <article class="card alt-card card--codex">
+        <a class="shot" href="game-codex.html" aria-label="Открыть вариант «Игровой кодекс»">
+          <img src="assets/previews/codex-top.webp" alt="Первый экран варианта «Игровой кодекс»" width="960" height="600">
+        </a>
+        <div class="shot-row">
+          <a class="shot" href="game-codex.html" aria-label="Статья в варианте «Игровой кодекс»">
+            <img src="assets/previews/codex-article.webp" alt="Статья с оглавлением в варианте «Игровой кодекс»" width="960" height="600" loading="lazy">
+          </a>
+          <a class="shot" href="game-codex.html" aria-label="Мобильная версия «Игровой кодекс»">
+            <img src="assets/previews/codex-mobile.webp" alt="Мобильный первый экран варианта «Игровой кодекс»" width="390" height="844" loading="lazy">
+          </a>
+        </div>
+        <div class="alt-body">
+          <p class="num">Вариант C</p>
+          <h2>Игровой кодекс</h2>
+          <p class="desc">Тёплый пергамент, сливовый бархат, золото и антиква. Больше фэнтези и «книги гильдии», меньше космоса; ближе к атмосфере самой Final Fantasy XIV.</p>
+          <ul class="traits">
+            <li>Literata для заголовков и лидов, Golos Text для основного текста</li>
+            <li>Буквица, двойные рамки, карточки с орнаментом</li>
+            <li>Самый «игровой» и тёплый из трёх вариантов</li>
+            <li>Компромисс: декоративнее и дальше от бренда UFO</li>
+          </ul>
+          <div class="palette" aria-label="Палитра варианта">
+            <span class="swatch" style="background:#211525" title="#211525"></span>
+            <span class="swatch" style="background:#F1E8D8" title="#F1E8D8"></span>
+            <span class="swatch" style="background:#8A3455" title="#8A3455"></span>
+            <span class="swatch" style="background:#D9AE63" title="#D9AE63"></span>
+            <span class="swatch" style="background:#3C303E" title="#3C303E"></span>
+          </div>
+          <a class="btn" href="game-codex.html">Открыть страницу <span>→</span></a>
+        </div>
+      </article>
+    </section>
+
+    <section class="outro" aria-label="Что общего и как выбрать">
+      <div>
+        <h3>Что общего</h3>
+        <p>Один и тот же материал, одинаковые URL-принципы и структура: липкая шапка, герой, быстрые ссылки, оглавление с подсветкой активного раздела, врезки, макросы с копированием, советы, FAQ и футер.</p>
+      </div>
+      <div>
+        <h3>Что работает во всех трёх</h3>
+        <p>Параллакс только в герое и отключается при reduced-motion, мягкое появление секций, мобильное меню и содержание, копирование макросов, аккордеон FAQ, адаптив под 390 px.</p>
+      </div>
+      <div>
+        <h3>Выбранное направление</h3>
+        <p>«Полевой журнал наблюдателя»: крупное яркое превью в тёмном герое, спокойная светлая основа для чтения и переключатель «Светлая / Тёмная» в шапке. Тёмная тема сохраняет тот же герой и меняет только фон чтения.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">Прототипы лежат в <code>UFO_Site/prototypes/</code>, не подключены к рабочему сайту и используют только локальные шрифты и изображения. У альтернативных страниц внизу остался переключатель между вариантами; выбранная страница — без служебной панели.</div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,69 @@
+{
+  "layout": "guide",
+  "slug": "fates",
+  "output": "site-next/fates/index.html",
+  "asset_base": "/assets/",
+  "favicon": "icons/favicon.ico",
+  "theme_color": "#090C14",
+  "title": "Редкие фейты — UFO Database",
+  "description": "Редкие FATE в Final Fantasy XIV с ценными наградами: A Realm Reborn, Heavensward, Stormblood, Shadowbringers, Endwalker и Dawntrail.",
+  "eyebrow": "PVE · Special Fates",
+  "heading": "Редкие фейты",
+  "lead": "Про редкие фейты с прикольными наградами. У большинства боссов есть кулдаун — пингуйте и зовите игроков поблизости.",
+  "hero": {
+    "image": "media/fates/hero.webp",
+    "alt": "Босс редкого FATE в сиянии космоса",
+    "width": 1200,
+    "height": 675,
+    "aspect": "1200 / 675",
+    "caption": "Special Fates · Final Fantasy XIV"
+  },
+  "hero_actions": [],
+  "quick": {
+    "title": "По дополнениям",
+    "note": "Редкие фейты по эпохам игры",
+    "items": [
+      {
+        "href": "#arr",
+        "title": "A Realm Reborn",
+        "desc": "Один, бегемот, цепочки"
+      },
+      {
+        "href": "#heavensward",
+        "title": "Heavensward",
+        "desc": "Драконы и тележки"
+      },
+      {
+        "href": "#stormblood",
+        "title": "Stormblood",
+        "desc": "Иксион и Датаки"
+      },
+      {
+        "href": "#shadowbringers",
+        "title": "Shadowbringers",
+        "desc": "Архаотения и лягушки"
+      },
+      {
+        "href": "#endwalker",
+        "title": "Endwalker",
+        "desc": "Дайвадипа и омикроны"
+      },
+      {
+        "href": "#dawntrail",
+        "title": "Dawntrail",
+        "desc": "Капибара и бурундук"
+      }
+    ]
+  },
+  "footer_links": [
+    "arr",
+    "heavensward",
+    "stormblood",
+    "dawntrail"
+  ],
+  "styles": [
+    "css/pages/fates.css"
+  ],
+  "body": "pages/fates.body.html",
+  "og_image": "media/fates/hero.webp"
+}
