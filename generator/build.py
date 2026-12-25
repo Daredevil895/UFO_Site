@@ -158,6 +158,8 @@ def render_hero(meta: dict, layout: str, toc: list[tuple[str, str]]) -> str:
         links = "\n".join(rendered_actions)
         actions_html = f'\n          <div class="hero-actions">\n{links}\n          </div>'
 
+    eyebrow = meta.get("eyebrow", "")
+    eyebrow_html = f'          <p class="eyebrow">{esc(eyebrow)}</p>\n' if eyebrow else ""
     heading_html = esc(meta["heading"])
     if max((len(word) for word in meta["heading"].split()), default=0) > 9:
         heading_html = f'<span class="h1-fit">{heading_html}</span>'
@@ -174,7 +176,7 @@ def render_hero(meta: dict, layout: str, toc: list[tuple[str, str]]) -> str:
         '      </div>\n\n'
         '      <div class="wrap hero-inner">\n'
         '        <div class="hero-copy">\n'
-        f'          <p class="eyebrow">{esc(meta.get("eyebrow", ""))}</p>\n'
+        f'{eyebrow_html}'
         f'          <h1>{heading_html}</h1>\n'
         f'          <p class="hero-lead">{esc(meta["lead"])}</p>{meta_html}{actions_html}\n'
         f'        </div>{art_block}\n'

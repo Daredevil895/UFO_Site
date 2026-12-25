@@ -7,51 +7,15 @@
   "theme_color": "#090C14",
   "title": "Советы новичкам — UFO Database",
   "description": "Ответы на вопросы новичков Final Fantasy XIV: покупка игры и подписка, выбор класса, сюжет, прокачка, экипировка и гламуры.",
-  "eyebrow": "Основы · ЧаВо",
   "heading": "Новичкам",
   "lead": "Ответы на вопросы, которые задаёт себе каждый новичок в Final Fantasy XIV: покупка игры, подписка, выбор класса, сюжет и первые шаги.",
   "hero_actions": [],
-  "quick": {
-    "title": "Начать с главного",
-    "note": "Шесть переходов по вопросам новичков",
-    "items": [
-      {
-        "href": "#start",
-        "title": "С чего начать",
-        "desc": "Игра, подписка и язык"
-      },
-      {
-        "href": "#first-steps",
-        "title": "Первые шаги",
-        "desc": "Класс, компания, данжи"
-      },
-      {
-        "href": "#progress",
-        "title": "Прогрессия",
-        "desc": "Гир и прокачка"
-      },
-      {
-        "href": "#play-well",
-        "title": "Как играть хорошо",
-        "desc": "Ротации и интерфейс"
-      },
-      {
-        "href": "#glamour-money",
-        "title": "Гламуры и деньги",
-        "desc": "Экономика и внешний вид"
-      },
-      {
-        "href": "#misc",
-        "title": "Мелкие вопросы",
-        "desc": "Миньоны и чек-лист"
-      }
-    ]
-  },
   "footer_links": [
     "start",
     "first-steps",
     "progress",
-    "misc"
+    "misc",
+    "authors"
   ],
   "body": "pages/newbie.body.html",
   "og_image": "img/og-default.webp",
