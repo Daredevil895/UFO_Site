@@ -142,11 +142,19 @@
   gap: 12px;
 }
 
-.btn-discord::after {
-  content: none;
+.btn.btn-discord,
+.btn.btn-discord:hover {
+  padding-inline: 24px;
+  white-space: nowrap;
 }
 
-.btn-discord .btn-icon {
+.btn.btn-discord::after,
+.btn.btn-discord:hover::after {
+  content: none;
+  display: none;
+}
+
+.btn.btn-discord .btn-icon {
   flex: 0 0 auto;
   width: 20px;
   height: 20px;
@@ -249,32 +257,25 @@
 
 /* ---------- Page blocks below the hero ---------- */
 
-.home-party,
-.home-credits,
-.home-community-copy {
+.home-credits {
   margin-top: 0;
 }
 
-.home-party p,
 .home-credits p {
   margin: 0;
   color: var(--text);
 }
 
-.home-party p {
-  font-size: 1.25rem;
+.home-party,
+.home-community-copy {
+  margin: 0;
+  color: var(--text);
+  font-size: 1.4rem;
   line-height: 1.6;
 }
 
 .home-figure {
   margin: 22px 0 0;
-}
-
-.home-community-copy p {
-  margin: 0;
-  color: var(--text);
-  font-size: 1.05rem;
-  line-height: 1.6;
 }
 
 .home-actions {
@@ -295,4 +296,10 @@
   border: 1px solid var(--line);
   border-radius: var(--img-radius, 14px);
   background: #0C121C;
+}
+
+@media (max-width: 460px) {
+  .home-actions .btn {
+    flex: 1 1 100%;
+  }
 }
